@@ -1,0 +1,209 @@
+{
+  "country_name": "Greece",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Athens",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Greek",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "93% Christianity 90% Greek Orthodoxy ( official ) 3% other Christian 4% No religion 2% Islam 1% Others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_parliament",
+        "children": [
+          {
+            "label": "Nikitas Kaklamanis",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Hellenic Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_declaration",
+        "children": [
+          {
+            "label": "1 January 1822",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognition",
+        "children": [
+          {
+            "label": "3 February 1830",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "third_hellenic_republic",
+        "children": [
+          {
+            "label": "24 July 1974",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "11 June 1975",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "131,957 km 2 (50,949 sq mi) ( 95th )",
+            "children": []
+          },
+          {
+            "label": "$466.945 billion ( 54th )",
+            "children": []
+          },
+          {
+            "label": "$282.019 billion ( 50th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1.51 (2015)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "10,372,335 (1 January 2025) ( 90th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "10,432,481",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "78.9/km 2 (204.4/sq mi) ( 136th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$44,985 ( 48th )",
+            "children": []
+          },
+          {
+            "label": "$27,170 ( 45th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "31.8 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.908 very high ( 34th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +03:00 ( EEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "country_name": "Qatar",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Doha",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Arabic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "49% Arab 43% South Asian 21.8% Indian 12.5% Bangladeshi 4.7% Pakistani 4.35% Sri Lankan 7% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "65.5% Islam ( official ) 15.1% Hinduism 14.2% Christianity 3.3% Buddhism 1.9% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary authoritarian semi-constitutional monarchy",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "emir",
+        "children": [
+          {
+            "label": "Tamim bin Hamad",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "deputy_emir",
+        "children": [
+          {
+            "label": "Abdullah bin Hamad",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Consultative Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "qatar_national_day",
+        "children": [
+          {
+            "label": "18 December 1878",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "11,581 km 2 (4,471 sq mi) ( 158th )",
+            "children": []
+          },
+          {
+            "label": "$378.080 billion ( 60th )",
+            "children": []
+          },
+          {
+            "label": "$222.780 billion ( 54th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "3,214,609 ( 134th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "2,846,118",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "264/km 2 (683.8/sq mi) ( 52th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$121,610 ( 4th )",
+            "children": []
+          },
+          {
+            "label": "$71,650 ( 9th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "35.1 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.886 very high ( 43rd )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

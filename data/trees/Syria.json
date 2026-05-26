@@ -1,0 +1,200 @@
+{
+  "country_name": "Syria",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Damascus",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Arabic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognized_national_languages",
+        "children": [
+          {
+            "label": "Kurdish",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "spoken_languages",
+        "children": [
+          {
+            "label": "Predominantly Arabic List Kurdish Turkish Neo-Aramaic Syriac Circassian Chechen Armenian Greek Domari",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "80–90% Arabs 9–10% Kurds 1–10% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "94.17% Islam 79.19% Sunni 14.1% Shia 10–13% Alawites 3.84% Christianity 1.99% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic under a provisional government",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "People's Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "first_syrian_republic",
+        "children": [
+          {
+            "label": "14 May 1930",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "part_of_the_united_arab_republic",
+        "children": [
+          {
+            "label": "22 February 1958 – 28 September 1961",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "baathist_syria",
+        "children": [
+          {
+            "label": "8 March 1963 – 8 December 2024",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "185,180 km 2 (71,500 sq mi) ( 87th )",
+            "children": []
+          },
+          {
+            "label": "$50.28 billion",
+            "children": []
+          },
+          {
+            "label": "$9.8 billion",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1.1",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "26,019,711 ( 56th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "118.3/km 2 (306.4/sq mi) ( 70th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2021 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$3,300",
+            "children": []
+          },
+          {
+            "label": "$800",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2022 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "26.6 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.564 medium ( 162nd )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

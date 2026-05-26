@@ -1,0 +1,393 @@
+{
+  "country_name": "Vatican City",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Vatican",
+            "children": []
+          },
+          {
+            "label": "City",
+            "children": []
+          },
+          {
+            "label": "city",
+            "children": []
+          },
+          {
+            "label": "state",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Vatican City ( city-state )"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Italian",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Italian"
+        ]
+      },
+      {
+        "label": "national_language",
+        "children": [
+          {
+            "label": "Italian",
+            "children": []
+          },
+          {
+            "label": "de",
+            "children": []
+          },
+          {
+            "label": "facto",
+            "children": []
+          },
+          {
+            "label": "Latin",
+            "children": []
+          },
+          {
+            "label": "de",
+            "children": []
+          },
+          {
+            "label": "jure",
+            "children": []
+          },
+          {
+            "label": "at",
+            "children": []
+          },
+          {
+            "label": "Holy",
+            "children": []
+          },
+          {
+            "label": "See",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Italian ( de facto ) Latin ( de jure at Holy See )"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "Catholicism",
+            "children": []
+          },
+          {
+            "label": "state",
+            "children": []
+          },
+          {
+            "label": "religion",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Catholicism ( state religion )"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Theocratic",
+            "children": []
+          },
+          {
+            "label": "elective",
+            "children": []
+          },
+          {
+            "label": "absolute",
+            "children": []
+          },
+          {
+            "label": "monarchy",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Theocratic elective absolute monarchy"
+        ]
+      },
+      {
+        "label": "sovereign_entity",
+        "children": [
+          {
+            "label": "Holy",
+            "children": []
+          },
+          {
+            "label": "See",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Holy See"
+        ]
+      },
+      {
+        "label": "pope",
+        "children": [
+          {
+            "label": "Leo",
+            "children": []
+          },
+          {
+            "label": "XIV",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Leo XIV"
+        ]
+      },
+      {
+        "label": "president_of_the_governorate",
+        "children": [
+          {
+            "label": "Raffaella",
+            "children": []
+          },
+          {
+            "label": "Petrini",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Raffaella Petrini"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Pontifical",
+            "children": []
+          },
+          {
+            "label": "Commission",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Pontifical Commission"
+        ]
+      },
+      {
+        "label": "lateran_treaty",
+        "children": [
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "February",
+            "children": []
+          },
+          {
+            "label": "1929",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "11 February 1929"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "49",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "19",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "195th",
+            "children": []
+          },
+          {
+            "label": "14",
+            "children": []
+          },
+          {
+            "label": "859",
+            "children": []
+          },
+          {
+            "label": "970",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.49 km 2 (0.19 sq mi) ( 195th )",
+          "€14,859,970"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "882",
+            "children": []
+          },
+          {
+            "label": "237th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "882 ( 237th )"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "800",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "662",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "7th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1,800/km 2 (4,662.0/sq mi) ( 7th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2021",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2021 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "19",
+            "children": []
+          },
+          {
+            "label": "450",
+            "children": []
+          },
+          {
+            "label": "22",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "€19,450.22"
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "CEST",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "UTC +2 ( CEST )"
+        ]
+      }
+    ]
+  }
+}

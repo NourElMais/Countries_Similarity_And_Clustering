@@ -1,0 +1,155 @@
+{
+  "country_name": "Germany",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Berlin",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "German",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Bundestag Bundesrat",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "357,022 km 2 (137,847 sq mi) ( 63rd )",
+            "children": []
+          },
+          {
+            "label": "$6.154 trillion ( 6th )",
+            "children": []
+          },
+          {
+            "label": "$5.014 trillion ( 3rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1.27",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "q2_estimate",
+        "children": [
+          {
+            "label": "83,491,249",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "82,719,540 ( 19th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "233/km 2 (603.5/sq mi) ( 63rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$73,553 ( 23rd )",
+            "children": []
+          },
+          {
+            "label": "$59,925 ( 19th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "29.4 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.959 very high ( 5th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +2 ( CEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

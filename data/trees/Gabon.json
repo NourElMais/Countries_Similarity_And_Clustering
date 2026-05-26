@@ -1,0 +1,227 @@
+{
+  "country_name": "Gabon",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Libreville",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "French",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "regional_languages",
+        "children": [
+          {
+            "label": "List English Spanish French Portuguese Fang Mbete Myene Nzebi Punu Teke Vili",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "Fang Punu Nzebi Teke Myene Kota Vili Mbama and 42 others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "80.2% Christianity 10.8% Islam 7.0% no religion 1.1% traditional faiths 0.9% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "vice_president_of_the_government",
+        "children": [
+          {
+            "label": "Hermann Immongault",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "administrated_under_the_french_congo",
+        "children": [
+          {
+            "label": "1882-1910",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "granted",
+        "children": [
+          {
+            "label": "17 August 1960",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "coup_detat",
+        "children": [
+          {
+            "label": "17–19 February 1964",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "coup_detat",
+        "children": [
+          {
+            "label": "30 August 2023",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "267,668 km 2 (103,347 sq mi) ( 76th )",
+            "children": []
+          },
+          {
+            "label": "$57.054 billion ( 130th )",
+            "children": []
+          },
+          {
+            "label": "$21.455 billion ( 131st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "3.76%",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "2,397,368 ( 146th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "7.9/km 2 (20.5/sq mi) ( 216th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$24,739 ( 79th )",
+            "children": []
+          },
+          {
+            "label": "$9,303 ( 90th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "38 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.733 high ( 108th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

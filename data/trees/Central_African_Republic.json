@@ -1,0 +1,191 @@
+{
+  "country_name": "Central African Republic",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Bangui",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "French Sango (co-official)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognised_national_languages",
+        "children": [
+          {
+            "label": "Sango",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "Baggara Arabs Baka Banda Bayaka Fula Gula Gbaya Kara Kresh Mbaka Mandja Ngbandi Runga Sara Vidiri Wodaabe Yakoma Yulu Kanuri Zande other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "73.2% Christianity 13.9% Islam 12.0% traditional faiths 0.9% other / none",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_national_assembly",
+        "children": [
+          {
+            "label": "Simplice Sarandji",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "from_france",
+        "children": [
+          {
+            "label": "13 August 1960",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "coronation_of_bokassa_i",
+        "children": [
+          {
+            "label": "4 December 1977",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "bokassa_is_overthrow_and_republic_restored",
+        "children": [
+          {
+            "label": "21 September 1979",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "622,984 km 2 (240,535 sq mi) ( 44th )",
+            "children": []
+          },
+          {
+            "label": "$7.940 billion ( 170th )",
+            "children": []
+          },
+          {
+            "label": "$3.710 billion ( 182nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "5,650,957 ( 119th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "8.6/km 2 (22.3/sq mi) ( 221st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2026 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$1,390 ( 190th )",
+            "children": []
+          },
+          {
+            "label": "$650 ( 191st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2026 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "43 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.414 low ( 191st )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

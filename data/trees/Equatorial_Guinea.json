@@ -1,0 +1,209 @@
+{
+  "country_name": "Equatorial Guinea",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Ciudad de la Paz",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Bata",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Spanish French Portuguese",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognised_regional_languages",
+        "children": [
+          {
+            "label": "List Fang Bube Annobonese Creole Kombe Kwasio",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "85.7% Fang 6.5% Bubi 3.6% Ndowe 1.6% Annobon 1.1% Bujeba 1.1% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "88.7% Christianity 5.0% no religion 4.0% Islam 1.7% traditional faiths 0.6% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic under an authoritarian hereditary dictatorship",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Joaquín Asong Owono Mbang",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "Chamber of Deputies",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "declared",
+        "children": [
+          {
+            "label": "12 October 1968",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "equatorial_guinea_coup_detat",
+        "children": [
+          {
+            "label": "3 August 1979",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "28,050 km 2 (10,830 sq mi) ( 141st )",
+            "children": []
+          },
+          {
+            "label": "$33.001 billion ( 149th )",
+            "children": []
+          },
+          {
+            "label": "$12.680 billion ( 149th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "1,795,834 ( 154th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "67/km 2 (173.5/sq mi) ( 147th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$20,017 ( 92nd )",
+            "children": []
+          },
+          {
+            "label": "$7,750 ( 95th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.674 medium ( 133rd )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

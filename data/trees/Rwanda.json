@@ -1,0 +1,263 @@
+{
+  "country_name": "Rwanda",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Kigali",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Kinyarwanda English French Swahili",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "national_language",
+        "children": [
+          {
+            "label": "Kinyarwanda",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "working_language",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "100% Banyarwanda 85% Hutu 14% Tutsi 1% Twa",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "93.8% Christianity 3.0% no religion 2.2% Islam 1.0% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary semi-presidential republic under an authoritarian dictatorship",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "speaker_of_the_chamber_of_deputies",
+        "children": [
+          {
+            "label": "Gertrude Kazarwa",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "Chamber of Deputies",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "part_of_german_east_africa",
+        "children": [
+          {
+            "label": "1897–1916",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "part_of_ruandaurundi",
+        "children": [
+          {
+            "label": "1916–1962",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "rwandan_revolution",
+        "children": [
+          {
+            "label": "1959–1961",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic_declared",
+        "children": [
+          {
+            "label": "28 January 1961",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "admitted_to_the_un",
+        "children": [
+          {
+            "label": "18 September 1962",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "26 May 2003",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "26,338 km 2 (10,169 sq mi) ( 144th )",
+            "children": []
+          },
+          {
+            "label": "$58.120 billion ( 129th )",
+            "children": []
+          },
+          {
+            "label": "$14.789 billion ( 144th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "6.3",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "14,104,969 ( 76th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "13,206,731",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "578/km 2 (1,497.0/sq mi) ( 21st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$4,100 ( 159th )",
+            "children": []
+          },
+          {
+            "label": "$1,040 ( 170th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "39.4 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.578 medium ( 159th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

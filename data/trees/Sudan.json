@@ -1,0 +1,227 @@
+{
+  "country_name": "Sudan",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Khartoum",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Arabic English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "70% Sudanese Arab 5.9% Beja 2.5% Nuba 2% Fur 2% Egyptian 1.3% Nubian 16.3% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "97% Sunni Islam 3% Christianity",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal republic under a military junta",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_transitional_sovereignty_council",
+        "children": [
+          {
+            "label": "Abdel Fattah al-Burhan",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "vicepresident_of_the_transitional_sovereignty_council",
+        "children": [
+          {
+            "label": "Malik Agar",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Transitional Legislative Authority",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "turcoegyptian_sudan",
+        "children": [
+          {
+            "label": "1820",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "mahdist_state",
+        "children": [
+          {
+            "label": "1885",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "angloegyptian_condominium",
+        "children": [
+          {
+            "label": "1899",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "democratic_republic_of_sudan",
+        "children": [
+          {
+            "label": "25 May 1969",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic_of_sudan",
+        "children": [
+          {
+            "label": "6 April 1985",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "secession_of_south_sudan",
+        "children": [
+          {
+            "label": "9 July 2011",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "draft_constitutional_declaration_effective",
+        "children": [
+          {
+            "label": "20 August 2019",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "1,886,068 km 2 (728,215 sq mi) ( 15th )",
+            "children": []
+          },
+          {
+            "label": "$117.77 billion ( 98th )",
+            "children": []
+          },
+          {
+            "label": "$31.510 billion ( 109th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "51,767,437 ( 30th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "21.3/km 2 (55.2/sq mi) ( 202nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$2,034 ( 175th )",
+            "children": []
+          },
+          {
+            "label": "$624 ( 182nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "34.2 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.511 low ( 176th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

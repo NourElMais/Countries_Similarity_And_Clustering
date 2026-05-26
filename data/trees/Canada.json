@@ -1,0 +1,232 @@
+{
+  "country_name": "Canada",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Ottawa",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Toronto",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "English French",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal parliamentary constitutional monarchy",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "monarch",
+        "children": [
+          {
+            "label": "Charles III",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "House of Commons",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "balfour_declaration",
+        "children": [
+          {
+            "label": "November 15, 1926",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "statute_of_westminster",
+        "children": [
+          {
+            "label": "December 11, 1931",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "patriation",
+        "children": [
+          {
+            "label": "April 17, 1982",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total_area",
+        "children": [
+          {
+            "label": "9,984,670 km 2 (3,855,100 sq mi) ( 2nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "11.76 (2015)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total_land_area",
+        "children": [
+          {
+            "label": "9,093,507 km 2 (3,511,023 sq mi)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "q4_estimate",
+        "children": [
+          {
+            "label": "41,575,585 ( 37th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "36,991,981",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "4.2/km 2 (10.9/sq mi) ( 230th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "$2.723 trillion ( 16th )",
+            "children": []
+          },
+          {
+            "label": "$2.284 trillion ( 10th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$65,500 ( 30th )",
+            "children": []
+          },
+          {
+            "label": "$54,935 ( 23rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "29.2 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.939 very high ( 16th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC −2.5 to −7",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

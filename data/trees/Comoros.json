@@ -1,0 +1,227 @@
+{
+  "country_name": "Comoros",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Moroni",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Comorian French Arabic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "97.1% Comorians 1.6% Makua 1.3% Others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_assembly",
+        "children": [
+          {
+            "label": "Moustadroine Abdou",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Assembly of the Union",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "discovery_by_portuguese_explorers",
+        "children": [
+          {
+            "label": "1503",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ngazidja_ndzuwani_mwali_under_french_rule",
+        "children": [
+          {
+            "label": "1886",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "territory_under_french_madagascar",
+        "children": [
+          {
+            "label": "9 April 1908",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "overseas_territory",
+        "children": [
+          {
+            "label": "27 October 1946",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "state_of_comoros",
+        "children": [
+          {
+            "label": "22 December 1961",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "federal_islamic_republic_of_comoros",
+        "children": [
+          {
+            "label": "1 October 1978",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "union_of_the_comoros",
+        "children": [
+          {
+            "label": "23 December 2001",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "17 May 2009",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "2,035 km 2 (786 sq mi) ( 170th )",
+            "children": []
+          },
+          {
+            "label": "$3.432 billion",
+            "children": []
+          },
+          {
+            "label": "$1.364 billion",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "883,075 ( 159th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "457/km 2 (1,183.6/sq mi) ( 27th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2023 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$3,463",
+            "children": []
+          },
+          {
+            "label": "$1,377",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2023 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "45.3 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.603 medium ( 152nd )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

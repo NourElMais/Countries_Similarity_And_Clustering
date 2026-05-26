@@ -1,0 +1,182 @@
+{
+  "country_name": "Bahrain",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Manama",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_language_and_national_language",
+        "children": [
+          {
+            "label": "Arabic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "53.2% Arabs 43.4% South Asians 1.4% Africans 1.1% North Americans 0.1% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "74.0% Islam ( official ) 26.0% non-Muslim",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary semi-constitutional monarchy under an authoritarian government",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "crown_prince_and_prime_minister",
+        "children": [
+          {
+            "label": "Salman bin Hamad Al Khalifa",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Consultative Council",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "Council of Representatives",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "786.8 km 2 (303.8 sq mi) ( 173rd )",
+            "children": []
+          },
+          {
+            "label": "$118.060 billion ( 98th )",
+            "children": []
+          },
+          {
+            "label": "$49.190 billion ( 95th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "1,463,265 ( 149th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "1,501,635",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "1,864/km 2 (4,827.7/sq mi) ( 6th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2026 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$71,460 ( 23rd )",
+            "children": []
+          },
+          {
+            "label": "$29,780 ( 40th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2026 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.899 very high ( 38th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

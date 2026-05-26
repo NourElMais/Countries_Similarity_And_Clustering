@@ -1,0 +1,236 @@
+{
+  "country_name": "Pakistan",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Islamabad",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Karachi",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Urdu English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "native_languages",
+        "children": [
+          {
+            "label": "Over 77 languages",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "96.3% Islam ( official ) 2.2% Hinduism 1.4% Christianity 0.1% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal parliamentary Islamic republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "declaration",
+        "children": [
+          {
+            "label": "23 March 1940",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognized_dominion",
+        "children": [
+          {
+            "label": "14 August 1947",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic",
+        "children": [
+          {
+            "label": "23 March 1956",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "last_territorys_acquisition",
+        "children": [
+          {
+            "label": "8 December 1958",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "eastern_territory_withdrawn",
+        "children": [
+          {
+            "label": "16 December 1971",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "14 August 1973",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "881,913 km 2 (340,509 sq mi) ( 33rd )",
+            "children": []
+          },
+          {
+            "label": "$1.67 trillion ( 27th )",
+            "children": []
+          },
+          {
+            "label": "$410.5 billion ( 42nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "2.86",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "241,499,431 ( 5th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "273.8/km 2 (709.1/sq mi) ( 56th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$6,950 ( 148th )",
+            "children": []
+          },
+          {
+            "label": "$1,710 ( 160th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "29.6 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.544 low ( 168th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

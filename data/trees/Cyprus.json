@@ -1,0 +1,205 @@
+{
+  "country_name": "Cyprus",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Nicosia",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Greek Turkish",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "minority_languages",
+        "children": [
+          {
+            "label": "Armenian Cypriot Arabic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "vernaculars",
+        "children": [
+          {
+            "label": "Cypriot Greek Cypriot Turkish",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "Greek Cypriots Turkish Cypriots Armenian Cypriots Maronite Cypriots",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion_including_northern_cyprus",
+        "children": [
+          {
+            "label": "72.3% Christianity 25.0% Islam 1.9% no religion 0.8% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "vicepresident",
+        "children": [
+          {
+            "label": "Vacant",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_house_of_representatives",
+        "children": [
+          {
+            "label": "Annita Demetriou",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "House of Representatives",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "londonzurich_agreements",
+        "children": [
+          {
+            "label": "19 February 1959",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "$61.501 billion ( 126th )",
+            "children": []
+          },
+          {
+            "label": "$39.943 billion ( 102nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.11",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "923,272",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "123.4 /km 2 (319.6/sq mi) ( 82nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$65,304 ( 28th )",
+            "children": []
+          },
+          {
+            "label": "$42,413 ( 28th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "29.4 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.913 very high ( 32nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +03:00 ( EEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

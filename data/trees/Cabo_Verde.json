@@ -1,0 +1,164 @@
+{
+  "country_name": "Cabo Verde",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Praia",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Portuguese",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognized_national_languages",
+        "children": [
+          {
+            "label": "Cape Verdean Creole",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "81.7% Christianity 72.5% Catholicism 9.2% other Christian 15.6% no religion 1.3% Islam 1.2% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary semi-presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "granted",
+        "children": [
+          {
+            "label": "5 July 1975",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "4,033 km 2 (1,557 sq mi) ( 166th )",
+            "children": []
+          },
+          {
+            "label": "$5.717 billion ( 170th )",
+            "children": []
+          },
+          {
+            "label": "$2.598 billion ( 181st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "491,233 ( 172nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "130/km 2 (336.7/sq mi) ( 89th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2023 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$9,909 ( 125th )",
+            "children": []
+          },
+          {
+            "label": "$4,502 ( 117th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2023 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "42.4 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.668 medium ( 135th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

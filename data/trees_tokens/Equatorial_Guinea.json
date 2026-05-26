@@ -1,0 +1,651 @@
+{
+  "country_name": "Equatorial Guinea",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Ciudad",
+            "children": []
+          },
+          {
+            "label": "de",
+            "children": []
+          },
+          {
+            "label": "la",
+            "children": []
+          },
+          {
+            "label": "Paz",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Ciudad de la Paz"
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Bata",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Bata"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Spanish",
+            "children": []
+          },
+          {
+            "label": "French",
+            "children": []
+          },
+          {
+            "label": "Portuguese",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Spanish French Portuguese"
+        ]
+      },
+      {
+        "label": "recognised_regional_languages",
+        "children": [
+          {
+            "label": "List",
+            "children": []
+          },
+          {
+            "label": "Fang",
+            "children": []
+          },
+          {
+            "label": "Bube",
+            "children": []
+          },
+          {
+            "label": "Annobonese",
+            "children": []
+          },
+          {
+            "label": "Creole",
+            "children": []
+          },
+          {
+            "label": "Kombe",
+            "children": []
+          },
+          {
+            "label": "Kwasio",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "List Fang Bube Annobonese Creole Kombe Kwasio"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "85",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "Fang",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Bubi",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "Ndowe",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "Annobon",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "Bujeba",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "85.7% Fang 6.5% Bubi 3.6% Ndowe 1.6% Annobon 1.1% Bujeba 1.1% others"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "88",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "no",
+            "children": []
+          },
+          {
+            "label": "religion",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "traditional",
+            "children": []
+          },
+          {
+            "label": "faiths",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "88.7% Christianity 5.0% no religion 4.0% Islam 1.7% traditional faiths 0.6% others"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "presidential",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          },
+          {
+            "label": "under",
+            "children": []
+          },
+          {
+            "label": "an",
+            "children": []
+          },
+          {
+            "label": "authoritarian",
+            "children": []
+          },
+          {
+            "label": "hereditary",
+            "children": []
+          },
+          {
+            "label": "dictatorship",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary presidential republic under an authoritarian hereditary dictatorship"
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Joaqu",
+            "children": []
+          },
+          {
+            "label": "n",
+            "children": []
+          },
+          {
+            "label": "Asong",
+            "children": []
+          },
+          {
+            "label": "Owono",
+            "children": []
+          },
+          {
+            "label": "Mbang",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Joaquín Asong Owono Mbang"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Parliament"
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Senate"
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "Chamber",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "Deputies",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Chamber of Deputies"
+        ]
+      },
+      {
+        "label": "declared",
+        "children": [
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "October",
+            "children": []
+          },
+          {
+            "label": "1968",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "12 October 1968"
+        ]
+      },
+      {
+        "label": "equatorial_guinea_coup_detat",
+        "children": [
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "August",
+            "children": []
+          },
+          {
+            "label": "1979",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "3 August 1979"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "28",
+            "children": []
+          },
+          {
+            "label": "050",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "10",
+            "children": []
+          },
+          {
+            "label": "830",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "141st",
+            "children": []
+          },
+          {
+            "label": "33",
+            "children": []
+          },
+          {
+            "label": "001",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "149th",
+            "children": []
+          },
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "680",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "149th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "28,050 km 2 (10,830 sq mi) ( 141st )",
+          "$33.001 billion ( 149th )",
+          "$12.680 billion ( 149th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "negligible"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "795",
+            "children": []
+          },
+          {
+            "label": "834",
+            "children": []
+          },
+          {
+            "label": "154th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1,795,834 ( 154th )"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "67",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "173",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "147th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "67/km 2 (173.5/sq mi) ( 147th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "20",
+            "children": []
+          },
+          {
+            "label": "017",
+            "children": []
+          },
+          {
+            "label": "92nd",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "750",
+            "children": []
+          },
+          {
+            "label": "95th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$20,017 ( 92nd )",
+          "$7,750 ( 95th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "674",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "133rd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.674 medium ( 133rd )"
+        ]
+      }
+    ]
+  }
+}

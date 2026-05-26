@@ -1,0 +1,631 @@
+{
+  "country_name": "Trinidad and Tobago",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Port",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "Spain",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Port of Spain"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "English"
+        ]
+      },
+      {
+        "label": "vernacular_languages",
+        "children": [
+          {
+            "label": "Trinidad",
+            "children": []
+          },
+          {
+            "label": "and",
+            "children": []
+          },
+          {
+            "label": "Tobago",
+            "children": []
+          },
+          {
+            "label": "creole",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Trinidad and Tobago creole"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "35",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "Indian",
+            "children": []
+          },
+          {
+            "label": "34",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "African",
+            "children": []
+          },
+          {
+            "label": "22",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "Mixed",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "unspecified",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "35.4% Indian 34.2% African 22.8% Mixed 1.3% other 6.2% unspecified"
+        ]
+      },
+      {
+        "label": "religion_census",
+        "children": [
+          {
+            "label": "55",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "18",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Hinduism",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "Other",
+            "children": []
+          },
+          {
+            "label": "13",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "Irreligion",
+            "children": []
+          },
+          {
+            "label": "Not",
+            "children": []
+          },
+          {
+            "label": "stated",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "55.2% Christianity 18.2% Hinduism 5.0% Islam 8.3% Other 13.3% Irreligion /Not stated"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "parliamentary",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary parliamentary republic"
+        ]
+      },
+      {
+        "label": "house_speaker",
+        "children": [
+          {
+            "label": "Jagdeo",
+            "children": []
+          },
+          {
+            "label": "Singh",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Jagdeo Singh"
+        ]
+      },
+      {
+        "label": "senate_president",
+        "children": [
+          {
+            "label": "Wade",
+            "children": []
+          },
+          {
+            "label": "Mark",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Wade Mark"
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Ronnie",
+            "children": []
+          },
+          {
+            "label": "Boodoosingh",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Ronnie Boodoosingh"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Parliament"
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Senate"
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "House",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "Representatives",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "House of Representatives"
+        ]
+      },
+      {
+        "label": "joined_the_caribbean_community_at_the_treaty_of_chaguaramas",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "August",
+            "children": []
+          },
+          {
+            "label": "1973",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1 August 1973"
+        ]
+      },
+      {
+        "label": "republic",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "August",
+            "children": []
+          },
+          {
+            "label": "1976",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1 August 1976"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "131",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "981",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "164th",
+            "children": []
+          },
+          {
+            "label": "43",
+            "children": []
+          },
+          {
+            "label": "658",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "126th",
+            "children": []
+          },
+          {
+            "label": "27",
+            "children": []
+          },
+          {
+            "label": "887",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "107th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "5,131 km 2 (1,981 sq mi) ( 164th )",
+          "$43.658 billion ( 126th )",
+          "$27.887 billion ( 107th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "negligible"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "512",
+            "children": []
+          },
+          {
+            "label": "779",
+            "children": []
+          },
+          {
+            "label": "154th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1,512,779 ( 154th )"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "294",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "761",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "34th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "294/km 2 (761.5/sq mi) ( 34th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2023",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2023 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "30",
+            "children": []
+          },
+          {
+            "label": "718",
+            "children": []
+          },
+          {
+            "label": "58th",
+            "children": []
+          },
+          {
+            "label": "19",
+            "children": []
+          },
+          {
+            "label": "621",
+            "children": []
+          },
+          {
+            "label": "47th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$30,718 ( 58th )",
+          "$19,621 ( 47th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2023",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2023 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "39",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "39.0 medium inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "807",
+            "children": []
+          },
+          {
+            "label": "very",
+            "children": []
+          },
+          {
+            "label": "high",
+            "children": []
+          },
+          {
+            "label": "72nd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.807 very high ( 72nd )"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,583 @@
+{
+  "country_name": "North Korea",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Pyongyang",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Pyongyang"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Korean",
+            "children": []
+          },
+          {
+            "label": "Munhwa",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Korean ( Munhwaŏ )"
+        ]
+      },
+      {
+        "label": "official_script",
+        "children": [
+          {
+            "label": "Chos",
+            "children": []
+          },
+          {
+            "label": "n",
+            "children": []
+          },
+          {
+            "label": "g",
+            "children": []
+          },
+          {
+            "label": "l",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Chosŏn'gŭl"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "73",
+            "children": []
+          },
+          {
+            "label": "no",
+            "children": []
+          },
+          {
+            "label": "religion",
+            "children": []
+          },
+          {
+            "label": "13",
+            "children": []
+          },
+          {
+            "label": "Chondoism",
+            "children": []
+          },
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "Shamanism",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Buddhism",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "73% no religion 13% Chondoism 12% Shamanism 1.5% Buddhism 0.5% other"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "communist",
+            "children": []
+          },
+          {
+            "label": "state",
+            "children": []
+          },
+          {
+            "label": "under",
+            "children": []
+          },
+          {
+            "label": "a",
+            "children": []
+          },
+          {
+            "label": "totalitarian",
+            "children": []
+          },
+          {
+            "label": "hereditary",
+            "children": []
+          },
+          {
+            "label": "dictatorship",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary communist state under a totalitarian hereditary dictatorship"
+        ]
+      },
+      {
+        "label": "wpk_general_secretary_and_sac_president",
+        "children": [
+          {
+            "label": "Kim",
+            "children": []
+          },
+          {
+            "label": "Jong",
+            "children": []
+          },
+          {
+            "label": "Un",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Kim Jong Un"
+        ]
+      },
+      {
+        "label": "premier",
+        "children": [
+          {
+            "label": "Pak",
+            "children": []
+          },
+          {
+            "label": "Thae",
+            "children": []
+          },
+          {
+            "label": "song",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Pak Thae-song"
+        ]
+      },
+      {
+        "label": "spa_standing_committee_chairman_and_sac_first_vice_president",
+        "children": [
+          {
+            "label": "Choe",
+            "children": []
+          },
+          {
+            "label": "Ryong",
+            "children": []
+          },
+          {
+            "label": "hae",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Choe Ryong-hae"
+        ]
+      },
+      {
+        "label": "spa_chairman",
+        "children": [
+          {
+            "label": "Vacant",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Vacant"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Supreme",
+            "children": []
+          },
+          {
+            "label": "People",
+            "children": []
+          },
+          {
+            "label": "s",
+            "children": []
+          },
+          {
+            "label": "Assembly",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Supreme People's Assembly"
+        ]
+      },
+      {
+        "label": "surrender_of_japan",
+        "children": [
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "September",
+            "children": []
+          },
+          {
+            "label": "1945",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2 September 1945"
+        ]
+      },
+      {
+        "label": "soviet_administration_north_of_the_38th_parallel",
+        "children": [
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "October",
+            "children": []
+          },
+          {
+            "label": "1945",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "3 October 1945"
+        ]
+      },
+      {
+        "label": "1st_provisional_government",
+        "children": [
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "February",
+            "children": []
+          },
+          {
+            "label": "1946",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "8 February 1946"
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "27",
+            "children": []
+          },
+          {
+            "label": "December",
+            "children": []
+          },
+          {
+            "label": "1972",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "27 December 1972"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "120",
+            "children": []
+          },
+          {
+            "label": "538",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "46",
+            "children": []
+          },
+          {
+            "label": "540",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "98th",
+            "children": []
+          },
+          {
+            "label": "15",
+            "children": []
+          },
+          {
+            "label": "416",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "32",
+            "children": []
+          },
+          {
+            "label": "036",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "120,538 km 2 (46,540 sq mi) ( 98th )",
+          "$15.416 billion",
+          "$32.036 billion"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "11",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.11"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "26",
+            "children": []
+          },
+          {
+            "label": "298",
+            "children": []
+          },
+          {
+            "label": "666",
+            "children": []
+          },
+          {
+            "label": "54th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "26,298,666 ( 54th )"
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "24",
+            "children": []
+          },
+          {
+            "label": "052",
+            "children": []
+          },
+          {
+            "label": "231",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "24,052,231"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "212",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "549",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "68th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "212/km 2 (549.1/sq mi) ( 68th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2023",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2023 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "600",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "261",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$600",
+          "$1,261"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2024",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2024 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "16",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "low",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "16.6 low inequality"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,903 @@
+{
+  "country_name": "Ethiopia",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "afar",
+        "children": [
+          {
+            "label": "Itiyoppiya",
+            "children": []
+          },
+          {
+            "label": "Federalih",
+            "children": []
+          },
+          {
+            "label": "Demokrasih",
+            "children": []
+          },
+          {
+            "label": "Ummuno",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Itiyoppiya Federalih Demokrasih Ummuno"
+        ]
+      },
+      {
+        "label": "oromo",
+        "children": [
+          {
+            "label": "Rippabliikii",
+            "children": []
+          },
+          {
+            "label": "Federaalawaa",
+            "children": []
+          },
+          {
+            "label": "Dimokraatawaa",
+            "children": []
+          },
+          {
+            "label": "Itoophiyaa",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Rippabliikii Federaalawaa Dimokraatawaa Itoophiyaa"
+        ]
+      },
+      {
+        "label": "somali",
+        "children": [
+          {
+            "label": "Jamhuuriyadda",
+            "children": []
+          },
+          {
+            "label": "Dimuqraadiga",
+            "children": []
+          },
+          {
+            "label": "Federaalka",
+            "children": []
+          },
+          {
+            "label": "Itoobiya",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Jamhuuriyadda Dimuqraadiga Federaalka Itoobiya"
+        ]
+      },
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Addis",
+            "children": []
+          },
+          {
+            "label": "Ababa",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Addis Ababa"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Afar",
+            "children": []
+          },
+          {
+            "label": "Amharic",
+            "children": []
+          },
+          {
+            "label": "Oromo",
+            "children": []
+          },
+          {
+            "label": "Somali",
+            "children": []
+          },
+          {
+            "label": "Tigrinya",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Afar Amharic Oromo Somali Tigrinya"
+        ]
+      },
+      {
+        "label": "regional_languages",
+        "children": [
+          {
+            "label": "Harari",
+            "children": []
+          },
+          {
+            "label": "Sidama",
+            "children": []
+          },
+          {
+            "label": "Languages",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "Ethiopia",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Harari Sidama Languages of Ethiopia"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "34",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Oromo",
+            "children": []
+          },
+          {
+            "label": "26",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "Amhara",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Somali",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "Tigrayan",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "Sidama",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Gurage",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "Welayta",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "Hadiya",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "Afar",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Gamo",
+            "children": []
+          },
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "34.5% Oromo 26.9% Amhara 6.2% Somali 6.1% Tigrayan 4.0% Sidama 2.5% Gurage 2.3% Welayta 1.7% Hadiya 1.7% Afar 1.5% Gamo 12.6% others"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "67",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "43",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "Oriental",
+            "children": []
+          },
+          {
+            "label": "Orthodoxy",
+            "children": []
+          },
+          {
+            "label": "22",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "Protestantism",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "Christian",
+            "children": []
+          },
+          {
+            "label": "31",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "traditional",
+            "children": []
+          },
+          {
+            "label": "faiths",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          },
+          {
+            "label": "none",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "67.3% Christianity 43.8% Oriental Orthodoxy 22.8% Protestantism 0.7% other Christian 31.3% Islam 0.6% traditional faiths 0.8% others / none"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal",
+            "children": []
+          },
+          {
+            "label": "parliamentary",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          },
+          {
+            "label": "under",
+            "children": []
+          },
+          {
+            "label": "an",
+            "children": []
+          },
+          {
+            "label": "authoritarian",
+            "children": []
+          },
+          {
+            "label": "government",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Federal parliamentary republic under an authoritarian government"
+        ]
+      },
+      {
+        "label": "deputy_prime_ministers",
+        "children": [
+          {
+            "label": "Temesgen",
+            "children": []
+          },
+          {
+            "label": "Tiruneh",
+            "children": []
+          },
+          {
+            "label": "Adem",
+            "children": []
+          },
+          {
+            "label": "Farah",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Temesgen Tiruneh Adem Farah"
+        ]
+      },
+      {
+        "label": "chief_justice_of_the_federal_supreme_court",
+        "children": [
+          {
+            "label": "Tewodros",
+            "children": []
+          },
+          {
+            "label": "Mihret",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Tewodros Mihret"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Federal",
+            "children": []
+          },
+          {
+            "label": "Parliamentary",
+            "children": []
+          },
+          {
+            "label": "Assembly",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Federal Parliamentary Assembly"
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "House",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "Federation",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "House of Federation"
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "House",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "Peoples",
+            "children": []
+          },
+          {
+            "label": "Representatives",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "House of Peoples' Representatives"
+        ]
+      },
+      {
+        "label": "ethiopian_empire",
+        "children": [
+          {
+            "label": "1270",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1270"
+        ]
+      },
+      {
+        "label": "zemene_mesafint",
+        "children": [
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "May",
+            "children": []
+          },
+          {
+            "label": "1769",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "7 May 1769"
+        ]
+      },
+      {
+        "label": "reunification",
+        "children": [
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "February",
+            "children": []
+          },
+          {
+            "label": "1855",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "11 February 1855"
+        ]
+      },
+      {
+        "label": "centralisation",
+        "children": [
+          {
+            "label": "1904",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1904"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "104",
+            "children": []
+          },
+          {
+            "label": "300",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "426",
+            "children": []
+          },
+          {
+            "label": "400",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "26th",
+            "children": []
+          },
+          {
+            "label": "434",
+            "children": []
+          },
+          {
+            "label": "44",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "55th",
+            "children": []
+          },
+          {
+            "label": "145",
+            "children": []
+          },
+          {
+            "label": "03",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "59th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1,104,300 km 2 (426,400 sq mi) ( 26th )",
+          "$434.44 billion ( 55th )",
+          "$145.03 billion ( 59th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.7"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "135",
+            "children": []
+          },
+          {
+            "label": "500",
+            "children": []
+          },
+          {
+            "label": "000",
+            "children": []
+          },
+          {
+            "label": "10th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "135,500,000 ( 10th )"
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "73",
+            "children": []
+          },
+          {
+            "label": "750",
+            "children": []
+          },
+          {
+            "label": "932",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "73,750,932"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "92",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "240",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "123rd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "92.7/km 2 (240.1/sq mi) ( 123rd )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2024",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2024 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "050",
+            "children": []
+          },
+          {
+            "label": "159th",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "350",
+            "children": []
+          },
+          {
+            "label": "159th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$4,050 ( 159th )",
+          "$1,350 ( 159th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2024",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2024 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "35",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "35.0 medium inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "492",
+            "children": []
+          },
+          {
+            "label": "low",
+            "children": []
+          },
+          {
+            "label": "176th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.492 low ( 176th )"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "country_name": "Guinea-Bissau",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Bissau",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Portuguese",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "spoken_languages",
+        "children": [
+          {
+            "label": "List: Guinea-Bissau Creole English French Balanta Hassaniya Jola-Fonyi Mandinka Mandjak Mankanya Noon Portuguese Pulaar Serer Soninke",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "30% Balanta 30% Fula 14% Manjak 13% Mandinka 7% Papel 6% other / unspecified",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "46.1% Islam 30.6% Traditional 18.9% Christianity 3% No religion 1% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary semi-presidential republic under a military junta",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "head_of_the_hmcrnspo",
+        "children": [
+          {
+            "label": "Horta Inta-A Na Man",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "transitional_president",
+        "children": [
+          {
+            "label": "Horta Inta-A Na Man",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Transitional Council (transitional) National People's Assembly (suspended)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "declaration",
+        "children": [
+          {
+            "label": "24 September 1973",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognition",
+        "children": [
+          {
+            "label": "10 September 1974",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "guineabissau_coup_detat",
+        "children": [
+          {
+            "label": "26 November 2025",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "36,125 km 2 (13,948 sq mi) ( 134th )",
+            "children": []
+          },
+          {
+            "label": "$6.620 billion ( 172th )",
+            "children": []
+          },
+          {
+            "label": "$2.270 billion ( 174th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "22.4",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "2,080,000 ( 150th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "47/km 2 (121.7/sq mi) ( 154th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$3,280 ( 168th )",
+            "children": []
+          },
+          {
+            "label": "$1,130 ( 165th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "33.4 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.514 low ( 174th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

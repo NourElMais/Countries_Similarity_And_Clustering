@@ -1,0 +1,804 @@
+{
+  "country_name": "Madagascar",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Antananarivo",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Antananarivo"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Malagasy",
+            "children": []
+          },
+          {
+            "label": "French",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Malagasy French"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "26",
+            "children": []
+          },
+          {
+            "label": "Merina",
+            "children": []
+          },
+          {
+            "label": "15",
+            "children": []
+          },
+          {
+            "label": "Betsimisaraka",
+            "children": []
+          },
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "Betsileo",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "Tsimihety",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "Sakalava",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Antaisaka",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Antandroy",
+            "children": []
+          },
+          {
+            "label": "24",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "26% Merina 15% Betsimisaraka 12% Betsileo 7% Tsimihety 6% Sakalava 5% Antaisaka 5% Antandroy 24% others"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "84",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "45",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "Protestantism",
+            "children": []
+          },
+          {
+            "label": "38",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "Catholicism",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "Christian",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "no",
+            "children": []
+          },
+          {
+            "label": "religion",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "traditional",
+            "children": []
+          },
+          {
+            "label": "faiths",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "84.7% Christianity 45.8% Protestantism 38.1% Catholicism 0.8% other Christian 7.3% no religion 4.7% traditional faiths 3.1% Islam 0.3% others"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "semi",
+            "children": []
+          },
+          {
+            "label": "presidential",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          },
+          {
+            "label": "under",
+            "children": []
+          },
+          {
+            "label": "a",
+            "children": []
+          },
+          {
+            "label": "transitional",
+            "children": []
+          },
+          {
+            "label": "government",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary semi-presidential republic under a transitional government"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Parliament"
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          },
+          {
+            "label": "suspended",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Senate (suspended)"
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "National",
+            "children": []
+          },
+          {
+            "label": "Assembly",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "National Assembly"
+        ]
+      },
+      {
+        "label": "republic_proclaimed",
+        "children": [
+          {
+            "label": "14",
+            "children": []
+          },
+          {
+            "label": "October",
+            "children": []
+          },
+          {
+            "label": "1958",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "14 October 1958"
+        ]
+      },
+      {
+        "label": "referendum",
+        "children": [
+          {
+            "label": "21",
+            "children": []
+          },
+          {
+            "label": "December",
+            "children": []
+          },
+          {
+            "label": "1975",
+            "children": []
+          },
+          {
+            "label": "17",
+            "children": []
+          },
+          {
+            "label": "November",
+            "children": []
+          },
+          {
+            "label": "2010",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "21 December 1975",
+          "17 November 2010"
+        ]
+      },
+      {
+        "label": "socialist_state",
+        "children": [
+          {
+            "label": "30",
+            "children": []
+          },
+          {
+            "label": "December",
+            "children": []
+          },
+          {
+            "label": "1975",
+            "children": []
+          },
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "January",
+            "children": []
+          },
+          {
+            "label": "1992",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "30 December 1975 – 12 January 1992"
+        ]
+      },
+      {
+        "label": "third_republic",
+        "children": [
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "January",
+            "children": []
+          },
+          {
+            "label": "1992",
+            "children": []
+          },
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "December",
+            "children": []
+          },
+          {
+            "label": "2010",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "12 January 1992 – 11 December 2010"
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "December",
+            "children": []
+          },
+          {
+            "label": "2010",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "11 December 2010"
+        ]
+      },
+      {
+        "label": "malagasy_protests",
+        "children": [
+          {
+            "label": "25",
+            "children": []
+          },
+          {
+            "label": "September",
+            "children": []
+          },
+          {
+            "label": "14",
+            "children": []
+          },
+          {
+            "label": "October",
+            "children": []
+          },
+          {
+            "label": "2025",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "25 September – 14 October 2025"
+        ]
+      },
+      {
+        "label": "coup_detat",
+        "children": [
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "14",
+            "children": []
+          },
+          {
+            "label": "October",
+            "children": []
+          },
+          {
+            "label": "2025",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "12–14 October 2025"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "592",
+            "children": []
+          },
+          {
+            "label": "796",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "228",
+            "children": []
+          },
+          {
+            "label": "880",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "46th",
+            "children": []
+          },
+          {
+            "label": "68",
+            "children": []
+          },
+          {
+            "label": "110",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "117th",
+            "children": []
+          },
+          {
+            "label": "21",
+            "children": []
+          },
+          {
+            "label": "090",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "139th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "592,796 km 2 (228,880 sq mi) ( 46th )",
+          "$68.110 billion ( 117th )",
+          "$21.090 billion ( 139th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "501",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "124",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "5,501 km 2 (2,124 sq mi)"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.9%"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "31",
+            "children": []
+          },
+          {
+            "label": "964",
+            "children": []
+          },
+          {
+            "label": "956",
+            "children": []
+          },
+          {
+            "label": "49th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "31,964,956 ( 49th )"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "55",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "142",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "164th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "55/km 2 (142.4/sq mi) ( 164th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2026",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2026 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "110",
+            "children": []
+          },
+          {
+            "label": "182nd",
+            "children": []
+          },
+          {
+            "label": "652",
+            "children": []
+          },
+          {
+            "label": "188th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$2,110 ( 182nd )",
+          "$652 ( 188th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2026",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2026 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "42",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "42.6 medium inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "487",
+            "children": []
+          },
+          {
+            "label": "low",
+            "children": []
+          },
+          {
+            "label": "183rd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.487 low ( 183rd )"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "country_name": "Italy",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Rome",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Italian a",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "nationality",
+        "children": [
+          {
+            "label": "91% Italian 9% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "native_languages",
+        "children": [
+          {
+            "label": "See main article",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "84% Christianity 12% irreligion 4% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_senate",
+        "children": [
+          {
+            "label": "Ignazio La Russa",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_chamber_of_deputies",
+        "children": [
+          {
+            "label": "Lorenzo Fontana",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate of the Republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "Chamber of Deputies",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "italic_peoples",
+        "children": [
+          {
+            "label": "Antiquity",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "italian_citystates_and_regional_polities",
+        "children": [
+          {
+            "label": "Middle Ages and Modern period",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "italian_empire",
+        "children": [
+          {
+            "label": "1882–1960",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "italian_republic",
+        "children": [
+          {
+            "label": "2 June 1946 ; 79 years ago ( 1946-06-02 )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "301,340 km 2 (116,350 sq mi) ( 71st )",
+            "children": []
+          },
+          {
+            "label": "$3.719 trillion ( 11th )",
+            "children": []
+          },
+          {
+            "label": "$2.423 trillion ( 8th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1.24 (2015)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "58,915,561 ( 25th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "195.5/km 2 (506.3/sq mi) ( 72nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$63,076 ( 29th )",
+            "children": []
+          },
+          {
+            "label": "$41,091 ( 27th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "32.5 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.915 very high ( 29th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +2 ( CEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

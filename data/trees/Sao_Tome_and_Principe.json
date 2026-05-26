@@ -1,0 +1,182 @@
+{
+  "country_name": "Sao Tome and Principe",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "São Tomé",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognised_regional_languages",
+        "children": [
+          {
+            "label": "Forro Creole Angolar Creole Principense Creole",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_language_and_national_language",
+        "children": [
+          {
+            "label": "Portuguese",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "81.1% Christianity 13.2% no religion 3.1% folk religions 2.4% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary semi-presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "granted",
+        "children": [
+          {
+            "label": "12 July 1975",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "admitted_to_the_united_nations",
+        "children": [
+          {
+            "label": "16 September 1975",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "constitutional_reform",
+        "children": [
+          {
+            "label": "22 August 1990",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "964 km 2 (372 sq mi) ( 171st )",
+            "children": []
+          },
+          {
+            "label": "$1 billion",
+            "children": []
+          },
+          {
+            "label": "$751 million",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "220,372 ( 175th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "199.7/km 2 (517.2/sq mi) ( 69th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2024 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$4,238",
+            "children": []
+          },
+          {
+            "label": "$3,167",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2024 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "40.7 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.637 medium ( 141st )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

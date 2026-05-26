@@ -1,0 +1,245 @@
+{
+  "country_name": "Tanzania",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Dodoma",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Dar es Salaam",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Swahili English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "national_language",
+        "children": [
+          {
+            "label": "Swahili",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "other_languages",
+        "children": [
+          {
+            "label": "Over 100 languages , including (1m+): Shambala Sukuma Nyamwezi Chagga Ha Bena Gogo Haya Dholuo Iraqw Makonde Nyaturu Maasai Jita Pare",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "63.1% Christianity 34.1% Islam 1.5% no religion 1.2% traditional faiths 0.1% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary dominant-party presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "vicepresident",
+        "children": [
+          {
+            "label": "Emmanuel Nchimbi",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "speaker",
+        "children": [
+          {
+            "label": "Mussa Zungu",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "George Mcheche Masaju",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "tanganyika",
+        "children": [
+          {
+            "label": "9 December 1961",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "zanzibar",
+        "children": [
+          {
+            "label": "10 December 1963",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "unification_of_tanganyika_and_zanzibar",
+        "children": [
+          {
+            "label": "26 April 1964",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "25 April 1977",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "947,303 km 2 (365,756 sq mi) ( 30th )",
+            "children": []
+          },
+          {
+            "label": "$293.59 billion ( 69th )",
+            "children": []
+          },
+          {
+            "label": "$88.980 billion ( 80th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "6.4",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "67,462,121 ( 22nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "61,741,120",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "65.2/km 2 (168.9/sq mi) ( 147th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$4,370 ( 158th )",
+            "children": []
+          },
+          {
+            "label": "$1,280 ( 162nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "40.5 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.555 medium ( 165th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

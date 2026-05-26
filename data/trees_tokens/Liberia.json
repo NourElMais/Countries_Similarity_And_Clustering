@@ -1,0 +1,639 @@
+{
+  "country_name": "Liberia",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Monrovia",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Monrovia"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "English"
+        ]
+      },
+      {
+        "label": "vernacular_languages",
+        "children": [
+          {
+            "label": "Kpelle",
+            "children": []
+          },
+          {
+            "label": "Bassa",
+            "children": []
+          },
+          {
+            "label": "Vai",
+            "children": []
+          },
+          {
+            "label": "Klao",
+            "children": []
+          },
+          {
+            "label": "Kru",
+            "children": []
+          },
+          {
+            "label": "Gio",
+            "children": []
+          },
+          {
+            "label": "Dan",
+            "children": []
+          },
+          {
+            "label": "Mano",
+            "children": []
+          },
+          {
+            "label": "Krahn",
+            "children": []
+          },
+          {
+            "label": "Loma",
+            "children": []
+          },
+          {
+            "label": "Gola",
+            "children": []
+          },
+          {
+            "label": "Kissi",
+            "children": []
+          },
+          {
+            "label": "Grebo",
+            "children": []
+          },
+          {
+            "label": "Dewoin",
+            "children": []
+          },
+          {
+            "label": "Mende",
+            "children": []
+          },
+          {
+            "label": "Mandingo",
+            "children": []
+          },
+          {
+            "label": "Jabo",
+            "children": []
+          },
+          {
+            "label": "Gbandi",
+            "children": []
+          },
+          {
+            "label": "Kreyol",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Kpelle Bassa Vai Klao (Kru) Gio (Dan) Mano Krahn Loma Gola Kissi Grebo Dewoin Mende Mandingo Jabo Gbandi Kreyol"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "85",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "76",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "Protestantism",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Catholicism",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "Christians",
+            "children": []
+          },
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "no",
+            "children": []
+          },
+          {
+            "label": "religion",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "85.1% Christianity 76.3% Protestantism 7.2% Catholicism 1.6% other Christians 12.2% Islam 1.4% no religion 1.3% other"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "presidential",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary presidential republic"
+        ]
+      },
+      {
+        "label": "house_speaker",
+        "children": [
+          {
+            "label": "Richard",
+            "children": []
+          },
+          {
+            "label": "Koon",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Richard Koon"
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Sie",
+            "children": []
+          },
+          {
+            "label": "A",
+            "children": []
+          },
+          {
+            "label": "Nyene",
+            "children": []
+          },
+          {
+            "label": "Yuoh",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Sie-A-Nyene Yuoh"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Legislature",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "Liberia",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Legislature of Liberia"
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Senate"
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "House",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "Representatives",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "House of Representatives"
+        ]
+      },
+      {
+        "label": "american_colonization_society_settlement",
+        "children": [
+          {
+            "label": "January",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "1822",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "January 7, 1822"
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "January",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "1986",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "January 6, 1986"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "43",
+            "children": []
+          },
+          {
+            "label": "000",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "111",
+            "children": []
+          },
+          {
+            "label": "370",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "102nd",
+            "children": []
+          },
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "420",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "162nd",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "170",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "161st",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "43,000 sq mi (111,370 km 2 ) ( 102nd )",
+          "$11.420 billion ( 162nd )",
+          "$5.170 billion ( 161st )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "13",
+            "children": []
+          },
+          {
+            "label": "514",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "13.514"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "437",
+            "children": []
+          },
+          {
+            "label": "249",
+            "children": []
+          },
+          {
+            "label": "120th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "5,437,249 ( 120th )"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "92",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "35",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "180th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "92.0/sq mi (35.5/km 2 ) ( 180th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "010",
+            "children": []
+          },
+          {
+            "label": "178th",
+            "children": []
+          },
+          {
+            "label": "907",
+            "children": []
+          },
+          {
+            "label": "177th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$2,010 ( 178th )",
+          "$907 ( 177th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "35",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "35.3 medium inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "510",
+            "children": []
+          },
+          {
+            "label": "low",
+            "children": []
+          },
+          {
+            "label": "177th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.510 low ( 177th )"
+        ]
+      }
+    ]
+  }
+}

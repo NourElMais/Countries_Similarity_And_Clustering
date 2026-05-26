@@ -1,0 +1,236 @@
+{
+  "country_name": "Oman",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Muscat",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Arabic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "95% Islam ( official ) 1.67% Hinduism 1.67% Christianity 1.66% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary Islamic absolute monarchy",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "sultan",
+        "children": [
+          {
+            "label": "Haitham bin Tariq",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "crown_prince",
+        "children": [
+          {
+            "label": "Theyazin bin Haitham",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Council of Oman",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Council of State",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "Consultative Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "azd_tribe_migration",
+        "children": [
+          {
+            "label": "130",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "portuguese_rule",
+        "children": [
+          {
+            "label": "1507–1656",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "omani_empire",
+        "children": [
+          {
+            "label": "1696",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "muscat_and_oman",
+        "children": [
+          {
+            "label": "8 January 1856",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "basic_statute",
+        "children": [
+          {
+            "label": "6 November 1996",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "315,331 km 2 (121,750 sq mi) ( 69th )",
+            "children": []
+          },
+          {
+            "label": "$231.16 billion ( 76th )",
+            "children": []
+          },
+          {
+            "label": "$104.35 billion ( 70th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "5,494,691 ( 122nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "2,773,479",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "15/km 2 (38.8/sq mi) ( 177th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$42,010 ( 53rd )",
+            "children": []
+          },
+          {
+            "label": "$18,097 ( 55th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "30.75 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.858 very high ( 50th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "country_name": "Israel",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Jerusalem ( limited recognition )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Hebrew",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "special_status",
+        "children": [
+          {
+            "label": "Arabic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups_est",
+        "children": [
+          {
+            "label": "71.9% Jews 21% Arabs 7.1% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion_est",
+        "children": [
+          {
+            "label": "73.7% Judaism 18.3% Islam 1.9% Christianity 1.6% Druze faith 4.5% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "knesset_speaker",
+        "children": [
+          {
+            "label": "Amir Ohana",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Yitzhak Amit",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Knesset",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "22,072 or 20,770 km 2 (8,522 or 8,019 sq mi) ( 148th )",
+            "children": []
+          },
+          {
+            "label": "$567.55 billion ( 48th )",
+            "children": []
+          },
+          {
+            "label": "$610.75 billion ( 26th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "2.71",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "10,147,200 ( 93rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "9,601,720",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "463/km 2 (1,199.2/sq mi) ( 30th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$55,770 ( 35th )",
+            "children": []
+          },
+          {
+            "label": "$60,010 ( 14th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "37.9 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.919 very high ( 27th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +3:00 ( IDT )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

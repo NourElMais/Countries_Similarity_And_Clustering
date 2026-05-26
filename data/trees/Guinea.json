@@ -1,0 +1,209 @@
+{
+  "country_name": "Guinea",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Conakry",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "French",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "spoken_languages",
+        "children": [
+          {
+            "label": "List: Guinea-Creole English French Arabic Portuguese Fula Malinké ( N'Ko ) Susu Kissi Kpelle Toma Badyara Baga Bambara Bassari Dan Dyula Landoma Limba Maninka Mano Pular Sua Wamey Yalunka Zialo",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups_est",
+        "children": [
+          {
+            "label": "33.4% Fula 29.4% Mandinka 21.2% Susu 7.8% Kpelle 6.2% Kissi 1.6% Loma 0.4% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "85.2% Islam 13.4% Christianity 0.2% animism 1.2% none",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary one-party presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Council of the Transition",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "from_france",
+        "children": [
+          {
+            "label": "2 October 1958",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic",
+        "children": [
+          {
+            "label": "2 October 1958",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "4th_constitution",
+        "children": [
+          {
+            "label": "2 October 1958",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "second_republic_day",
+        "children": [
+          {
+            "label": "3 April 1984",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "guinean_coup_detat",
+        "children": [
+          {
+            "label": "5 September 2021",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "245,857 km 2 (94,926 sq mi) ( 77th )",
+            "children": []
+          },
+          {
+            "label": "$75.050 billion ( 111th )",
+            "children": []
+          },
+          {
+            "label": "$30.090 billion ( 110th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "13,986,179 ( 75th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "40.9/km 2 (105.9/sq mi) ( 164th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$4,075 ( 155th )",
+            "children": []
+          },
+          {
+            "label": "$1,670 ( 151st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "33.7 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.500 low ( 181st )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

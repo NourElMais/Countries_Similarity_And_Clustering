@@ -1,0 +1,254 @@
+{
+  "country_name": "Montenegro",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Podgorica",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Montenegrin",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "languages_in_official_use",
+        "children": [
+          {
+            "label": "Albanian Bosnian Croatian Serbian",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups_census",
+        "children": [
+          {
+            "label": "41.1% Montenegrins 32.9% Serbs 11.1% Bosniaks or Muslims 5.0% Albanians 2.1% Russians 5.8% others or undeclared",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion_census",
+        "children": [
+          {
+            "label": "74.9% Christianity 71.1% Eastern Orthodoxy 3.2% Catholicism 0.6% other Christian 19.9% Islam 2.7% no religion 0.3% other 2.2% not stated",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_parliament",
+        "children": [
+          {
+            "label": "Andrija Mandić",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "duklja",
+        "children": [
+          {
+            "label": "10th century",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "zeta",
+        "children": [
+          {
+            "label": "1356",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "princebishopric_of_montenegro",
+        "children": [
+          {
+            "label": "1516",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "principality_of_montenegro",
+        "children": [
+          {
+            "label": "13 March 1852",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "treaty_of_berlin",
+        "children": [
+          {
+            "label": "13 July 1878",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "sfr_yugoslavia",
+        "children": [
+          {
+            "label": "29 November 1945",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "serbia_and_montenegro",
+        "children": [
+          {
+            "label": "27 April 1992",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "13,883 km 2 (5,360 sq mi) ( 156th )",
+            "children": []
+          },
+          {
+            "label": "$21.480 billion ( 149th )",
+            "children": []
+          },
+          {
+            "label": "$9.350 billion ( 153rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "3.1",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "january_estimate",
+        "children": [
+          {
+            "label": "623,327 ( 164th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "623,633",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "43.6/km 2 (112.9/sq mi) ( 173rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$34,410 ( 63rd )",
+            "children": []
+          },
+          {
+            "label": "$14,990 ( 73rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "29.4 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.862 very high ( 48th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +2 ( CEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

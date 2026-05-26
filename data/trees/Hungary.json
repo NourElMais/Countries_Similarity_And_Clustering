@@ -1,0 +1,263 @@
+{
+  "country_name": "Hungary",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Budapest",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Hungarian",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups_census",
+        "children": [
+          {
+            "label": "97.7% Hungarian 2.4% Romani 1.2% German 1.3% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion_census",
+        "children": [
+          {
+            "label": "42.5% Christianity 27.5% Catholicism 15% other Christian 40.1% no answer 16.1% irreligion 1.3% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "speaker",
+        "children": [
+          {
+            "label": "László Kövér",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hungarian_conquest_of_the_carpathian_basin",
+        "children": [
+          {
+            "label": "862–895",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "principality_of_hungary",
+        "children": [
+          {
+            "label": "895",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "golden_bull_of_1222",
+        "children": [
+          {
+            "label": "24 April 1222",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "battle_of_mohacs",
+        "children": [
+          {
+            "label": "29 August 1526",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "liberation_of_buda",
+        "children": [
+          {
+            "label": "2 September 1686",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "revolution_of_1848",
+        "children": [
+          {
+            "label": "15 March 1848",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "austriahungary",
+        "children": [
+          {
+            "label": "30 March 1867",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "treaty_of_trianon",
+        "children": [
+          {
+            "label": "4 June 1920",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "third_republic",
+        "children": [
+          {
+            "label": "23 October 1989",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "93,030 km 2 (35,920 sq mi) ( 108th )",
+            "children": []
+          },
+          {
+            "label": "$460.380 billion ( 56th )",
+            "children": []
+          },
+          {
+            "label": "$247.760 billion ( 56th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "3.7",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "january_estimate",
+        "children": [
+          {
+            "label": "9,584,627 ( 95th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "9,603,634",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "103/km 2 (266.8/sq mi) ( 111th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$48,160 ( 46th )",
+            "children": []
+          },
+          {
+            "label": "$25,920 ( 50th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "29.0 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.870 very high ( 46th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +2 ( CEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "country_name": "Nigeria",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "hausa",
+        "children": [
+          {
+            "label": "Jamhuriyar Tarayyar Najeriya",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "igbo",
+        "children": [
+          {
+            "label": "Ọ̀hàńjíkọ̀ Ọ̀hànézè Naìjíríyà",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "yoruba",
+        "children": [
+          {
+            "label": "Orílẹ̀-èdè Olómìniira Àpapọ̀ Nàìjíríà",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Abuja",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Lagos",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognised_languages",
+        "children": [
+          {
+            "label": "List Hausa Yoruba Igbo",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "regional_languages",
+        "children": [
+          {
+            "label": "Over 525 languages",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "30% Hausa 15.5% Yoruba 15.2% Igbo 6% Fulani 2.4% Tiv 2.4% Kanuri 1.8% Ibibio 1.8% Ijaw 24.7% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "53.50% Islam 45.90% Christianity 35.30% Protestants 10.60% Catholics 0.60% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "senate_president",
+        "children": [
+          {
+            "label": "Godswill Akpabio",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "house_speaker",
+        "children": [
+          {
+            "label": "Tajudeen Abbas",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Kudirat Kekere-Ekun",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "House of Representatives",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "unification_of_nigeria",
+        "children": [
+          {
+            "label": "1 January 1914",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "became_a_republic",
+        "children": [
+          {
+            "label": "1 October 1963",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "29 May 1999",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "923,769 km 2 (356,669 sq mi) ( 31st )",
+            "children": []
+          },
+          {
+            "label": "$2.254 trillion ( 19th )",
+            "children": []
+          },
+          {
+            "label": "$285.003 billion ( 52nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1.4",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "236,747,130 ( 6th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "249.8/km 2 (647.0/sq mi) ( 57th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$9,488 ( 135th )",
+            "children": []
+          },
+          {
+            "label": "$1,200 ( 173rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "35.1 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.560 medium ( 164th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

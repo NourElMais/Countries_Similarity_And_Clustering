@@ -1,0 +1,209 @@
+{
+  "country_name": "Côte d'Ivoire",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Yamoussoukro",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Abidjan",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "French",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "vernacular_languages",
+        "children": [
+          {
+            "label": "English French Arabic Bété Dyula Baoulé Abron Agni Senoufo others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups_census",
+        "children": [
+          {
+            "label": "78.0% Ivorian 38.0% Akan 22.0% Northern Mande 22.0% Voltaiques/Gur 9.1% Kru 8.6% Southern Mande 0.3% Naturalized Ivorian 22.0% non-Ivorian a",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion_census",
+        "children": [
+          {
+            "label": "42.5% Islam 39.8% Christianity 12.6% no religion 2.2% traditional faiths 2.2% unanswered 0.7% other religions",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic under an authoritarian regime",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "deputy_viceprime_minister",
+        "children": [
+          {
+            "label": "Téné Birahima Ouattara",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament of Ivory Coast",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "322,462 km 2 (124,503 sq mi) ( 68th )",
+            "children": []
+          },
+          {
+            "label": "$202.647 billion ( 78th )",
+            "children": []
+          },
+          {
+            "label": "$79.430 billion ( 84th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1.4",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "july_estimate",
+        "children": [
+          {
+            "label": "31,500,000 ( 49th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "december_census",
+        "children": [
+          {
+            "label": "29,389,150",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "97.7/km 2 (253.0/sq mi) ( 139th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2023 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$6,960 ( 138th )",
+            "children": []
+          },
+          {
+            "label": "$2,728 ( 141st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2023 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "35.3 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.582 medium ( 157th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,623 @@
+{
+  "country_name": "Cuba",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Havana",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Havana"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Spanish",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Spanish"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "64",
+            "children": []
+          },
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "White",
+            "children": []
+          },
+          {
+            "label": "26",
+            "children": []
+          },
+          {
+            "label": "62",
+            "children": []
+          },
+          {
+            "label": "Mixed",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "26",
+            "children": []
+          },
+          {
+            "label": "Black",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "64.12% White 26.62% Mixed 9.26% Black"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "58",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "23",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "no",
+            "children": []
+          },
+          {
+            "label": "religion",
+            "children": []
+          },
+          {
+            "label": "17",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "folk",
+            "children": []
+          },
+          {
+            "label": "religions",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "58.9% Christianity 23.2% no religion 17.6% folk religions 0.3% other"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "communist",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary communist republic"
+        ]
+      },
+      {
+        "label": "first_secretary_and_president",
+        "children": [
+          {
+            "label": "Miguel",
+            "children": []
+          },
+          {
+            "label": "D",
+            "children": []
+          },
+          {
+            "label": "az",
+            "children": []
+          },
+          {
+            "label": "Canel",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Miguel Díaz-Canel"
+        ]
+      },
+      {
+        "label": "president_of_the_national_assembly",
+        "children": [
+          {
+            "label": "Esteban",
+            "children": []
+          },
+          {
+            "label": "Lazo",
+            "children": []
+          },
+          {
+            "label": "Hern",
+            "children": []
+          },
+          {
+            "label": "ndez",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Esteban Lazo Hernández"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National",
+            "children": []
+          },
+          {
+            "label": "Assembly",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "People",
+            "children": []
+          },
+          {
+            "label": "s",
+            "children": []
+          },
+          {
+            "label": "Power",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "National Assembly of People's Power"
+        ]
+      },
+      {
+        "label": "recognized_sovereignty_relinquished_by_spain",
+        "children": [
+          {
+            "label": "10",
+            "children": []
+          },
+          {
+            "label": "December",
+            "children": []
+          },
+          {
+            "label": "1898",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "10 December 1898"
+        ]
+      },
+      {
+        "label": "cuban_revolution",
+        "children": [
+          {
+            "label": "26",
+            "children": []
+          },
+          {
+            "label": "July",
+            "children": []
+          },
+          {
+            "label": "1953",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "January",
+            "children": []
+          },
+          {
+            "label": "1959",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "26 July 1953 – 1 January 1959"
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "10",
+            "children": []
+          },
+          {
+            "label": "April",
+            "children": []
+          },
+          {
+            "label": "2019",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "10 April 2019"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "110",
+            "children": []
+          },
+          {
+            "label": "860",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "42",
+            "children": []
+          },
+          {
+            "label": "800",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "104th",
+            "children": []
+          },
+          {
+            "label": "254",
+            "children": []
+          },
+          {
+            "label": "865",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "252",
+            "children": []
+          },
+          {
+            "label": "063",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "59th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "110,860 km 2 (42,800 sq mi) ( 104th )",
+          "$254.865 billion",
+          "$252.063 billion ( 59th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "94",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.94"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "748",
+            "children": []
+          },
+          {
+            "label": "007",
+            "children": []
+          },
+          {
+            "label": "95th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "9,748,007 ( 95th )"
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "089",
+            "children": []
+          },
+          {
+            "label": "511",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "11,089,511"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "89",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "232",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "125th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "89.8/km 2 (232.6/sq mi) ( 125th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2015",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2015 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "22",
+            "children": []
+          },
+          {
+            "label": "237",
+            "children": []
+          },
+          {
+            "label": "22",
+            "children": []
+          },
+          {
+            "label": "957",
+            "children": []
+          },
+          {
+            "label": "60th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$22,237",
+          "$22,957 ( 60th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2024",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2024 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "38",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "38.0 medium inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "762",
+            "children": []
+          },
+          {
+            "label": "high",
+            "children": []
+          },
+          {
+            "label": "97th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.762 high ( 97th )"
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC",
+            "children": []
+          },
+          {
+            "label": "04",
+            "children": []
+          },
+          {
+            "label": "00",
+            "children": []
+          },
+          {
+            "label": "CDT",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "UTC −04:00 ( CDT )"
+        ]
+      }
+    ]
+  }
+}

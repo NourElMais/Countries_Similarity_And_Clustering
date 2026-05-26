@@ -1,0 +1,227 @@
+{
+  "country_name": "Algeria",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Algiers",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Arabic Berber",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "national_vernacular",
+        "children": [
+          {
+            "label": "Algerian Arabic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "foreign_languages",
+        "children": [
+          {
+            "label": "French English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "See Ethnic groups",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "99% Sunni Islam ( official ) <1% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary semi-presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "council_president",
+        "children": [
+          {
+            "label": "Azouz Nasri",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "assembly_president",
+        "children": [
+          {
+            "label": "Ibrahim Boughali",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Council of the Nation",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "People's National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "numidia",
+        "children": [
+          {
+            "label": "202 BC",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "regency_of_algiers",
+        "children": [
+          {
+            "label": "1516",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "french_algeria",
+        "children": [
+          {
+            "label": "5 July 1830",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "2,381,741 km 2 (919,595 sq mi) ( 10th )",
+            "children": []
+          },
+          {
+            "label": "$875.330 billion ( 40th )",
+            "children": []
+          },
+          {
+            "label": "$268.890 billion ( 49th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "47,400,000 ( 32nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "19/km 2 (49.2/sq mi) ( 206th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$18,530 ( 100th )",
+            "children": []
+          },
+          {
+            "label": "$5,690 ( 111th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "27.6 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.763 high ( 96th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

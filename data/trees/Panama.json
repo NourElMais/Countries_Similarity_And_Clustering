@@ -1,0 +1,200 @@
+{
+  "country_name": "Panama",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Panama City",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Spanish",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognised_regional_languages",
+        "children": [
+          {
+            "label": "Guaymí Buglere Emberá Wounaan Guna Teribe Bribri",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "65.0% Mestizo (mixed White and Indigenous ) 12.3% Indigenous 9.2% Black 6.8% Mulatto (mixed White and Black ) 6.7% White",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "91.5% Christianity 63.2% Catholicism 25.0% Protestantism 3.3% other Christian 7.6% no religion 0.9% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "from_spanish_empire",
+        "children": [
+          {
+            "label": "November 28, 1821",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "union_with_gran_colombia",
+        "children": [
+          {
+            "label": "December 1821",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "from_republic_of_colombia",
+        "children": [
+          {
+            "label": "November 3, 1903",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "October 11, 1972",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "75,417 km 2 (29,119 sq mi) ( 116th )",
+            "children": []
+          },
+          {
+            "label": "$195.279 billion ( 80th )",
+            "children": []
+          },
+          {
+            "label": "$91.731 billion ( 77th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "2.9",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "4,337,768 ( 127th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "56/km 2 (145.0/sq mi) ( 122nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$42,772 ( 50th )",
+            "children": []
+          },
+          {
+            "label": "$20,092 ( 55th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "48.9 high inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.839 very high ( 59th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

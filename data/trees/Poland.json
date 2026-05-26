@@ -1,0 +1,236 @@
+{
+  "country_name": "Poland",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Warsaw",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Polish",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "98.8% Polish 96.3% only Polish 2.6% Polish and others 1.1% only non-Polish",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "72.4% Christianity 71.3% Catholicism 1.1% other Christian 6.9% no religion 0.1% other 20.6% unanswered",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "Sejm",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "baptism_of_poland",
+        "children": [
+          {
+            "label": "14 April 966",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "polishlithuanian_commonwealth",
+        "children": [
+          {
+            "label": "1 July 1569",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "second_republic",
+        "children": [
+          {
+            "label": "11 November 1918",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "governmentinexile",
+        "children": [
+          {
+            "label": "17 September 1939",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "peoples_republic",
+        "children": [
+          {
+            "label": "22 July 1944",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "third_republic",
+        "children": [
+          {
+            "label": "31 December 1989",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "312,696 km 2 (120,733 sq mi) ( 69th )",
+            "children": []
+          },
+          {
+            "label": "$2.019 trillion ( 19th )",
+            "children": []
+          },
+          {
+            "label": "$1.039 trillion ( 20th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1.48 (2015)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "37,893,970 ( 38th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "126/km 2 (326.3/sq mi) ( 98th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$55,340 ( 37th )",
+            "children": []
+          },
+          {
+            "label": "$28,484 ( 44th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "26.3 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.906 very high ( 35th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +2 ( CEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

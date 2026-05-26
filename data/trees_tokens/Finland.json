@@ -1,0 +1,575 @@
+{
+  "country_name": "Finland",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Helsinki",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Helsinki"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Finnish",
+            "children": []
+          },
+          {
+            "label": "Swedish",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Finnish Swedish"
+        ]
+      },
+      {
+        "label": "recognized_national_languages",
+        "children": [
+          {
+            "label": "S",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "Karelian",
+            "children": []
+          },
+          {
+            "label": "Finnish",
+            "children": []
+          },
+          {
+            "label": "Kalo",
+            "children": []
+          },
+          {
+            "label": "Finnish",
+            "children": []
+          },
+          {
+            "label": "Sign",
+            "children": []
+          },
+          {
+            "label": "Language",
+            "children": []
+          },
+          {
+            "label": "Finland",
+            "children": []
+          },
+          {
+            "label": "Swedish",
+            "children": []
+          },
+          {
+            "label": "Sign",
+            "children": []
+          },
+          {
+            "label": "Language",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Sámi Karelian Finnish Kalo Finnish Sign Language Finland-Swedish Sign Language"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "88",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "Finns",
+            "children": []
+          },
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "88.9% Finns 11.1% others"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "64",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "62",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Lutheranism",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "Eastern",
+            "children": []
+          },
+          {
+            "label": "Orthodoxy",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "Christian",
+            "children": []
+          },
+          {
+            "label": "34",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "no",
+            "children": []
+          },
+          {
+            "label": "religion",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "64.2% Christianity 62.2% Lutheranism 1.0% Eastern Orthodoxy 1.0% other Christian 34.9% no religion 2.0% other"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "parliamentary",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary parliamentary republic"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Parliament"
+        ]
+      },
+      {
+        "label": "establishment_of_grand_duchy_of_finland",
+        "children": [
+          {
+            "label": "29",
+            "children": []
+          },
+          {
+            "label": "March",
+            "children": []
+          },
+          {
+            "label": "1809",
+            "children": []
+          },
+          {
+            "label": "from",
+            "children": []
+          },
+          {
+            "label": "Sweden",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "29 March 1809 (from Sweden)"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "338",
+            "children": []
+          },
+          {
+            "label": "455",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "130",
+            "children": []
+          },
+          {
+            "label": "678",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "65th",
+            "children": []
+          },
+          {
+            "label": "373",
+            "children": []
+          },
+          {
+            "label": "16",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "61st",
+            "children": []
+          },
+          {
+            "label": "303",
+            "children": []
+          },
+          {
+            "label": "95",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "46th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "338,455 km 2 (130,678 sq mi) ( 65th )",
+          "$373.16 billion ( 61st )",
+          "$303.95 billion ( 46th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "71",
+            "children": []
+          },
+          {
+            "label": "2015",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "9.71 (2015)"
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "635",
+            "children": []
+          },
+          {
+            "label": "971",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "5,635,971"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "18",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "47",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "210th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "18.4/km 2 (47.7/sq mi) ( 210th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "66",
+            "children": []
+          },
+          {
+            "label": "500",
+            "children": []
+          },
+          {
+            "label": "23rd",
+            "children": []
+          },
+          {
+            "label": "54",
+            "children": []
+          },
+          {
+            "label": "160",
+            "children": []
+          },
+          {
+            "label": "19th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$66,500 ( 23rd )",
+          "$54,160 ( 19th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "26",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "low",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "26.6 low inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "948",
+            "children": []
+          },
+          {
+            "label": "very",
+            "children": []
+          },
+          {
+            "label": "high",
+            "children": []
+          },
+          {
+            "label": "12th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.948 very high ( 12th )"
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "EEST",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "UTC +3 ( EEST )"
+        ]
+      }
+    ]
+  }
+}

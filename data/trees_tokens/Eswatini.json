@@ -1,0 +1,643 @@
+{
+  "country_name": "Eswatini",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Mbabane",
+            "children": []
+          },
+          {
+            "label": "executive",
+            "children": []
+          },
+          {
+            "label": "Lobamba",
+            "children": []
+          },
+          {
+            "label": "legislative",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Mbabane (executive) Lobamba (legislative)"
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Mbabane",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Mbabane"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Swazi",
+            "children": []
+          },
+          {
+            "label": "English",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Swazi English"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "84",
+            "children": []
+          },
+          {
+            "label": "Swazi",
+            "children": []
+          },
+          {
+            "label": "10",
+            "children": []
+          },
+          {
+            "label": "Zulu",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "84% Swazi 10% Zulu 6% others"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "89",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "84",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Protestantism",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "Roman",
+            "children": []
+          },
+          {
+            "label": "Catholic",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "Christian",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "no",
+            "children": []
+          },
+          {
+            "label": "religion",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "traditional",
+            "children": []
+          },
+          {
+            "label": "faiths",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "89.3% Christianity 84.2% Protestantism 3.7% Roman Catholic 1.4% other Christian 7.4% no religion 2.5% traditional faiths 0.8% others"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "diarchic",
+            "children": []
+          },
+          {
+            "label": "absolute",
+            "children": []
+          },
+          {
+            "label": "monarchy",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary diarchic absolute monarchy"
+        ]
+      },
+      {
+        "label": "queen_mother",
+        "children": [
+          {
+            "label": "Ntfombi",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Ntfombi"
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Bheki",
+            "children": []
+          },
+          {
+            "label": "Maphalala",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Bheki Maphalala"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Parliament"
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Senate"
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "House",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "Assembly",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "House of Assembly"
+        ]
+      },
+      {
+        "label": "united_nations_membership",
+        "children": [
+          {
+            "label": "24",
+            "children": []
+          },
+          {
+            "label": "September",
+            "children": []
+          },
+          {
+            "label": "1968",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "24 September 1968"
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "2005",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2005"
+        ]
+      },
+      {
+        "label": "renaming",
+        "children": [
+          {
+            "label": "19",
+            "children": []
+          },
+          {
+            "label": "April",
+            "children": []
+          },
+          {
+            "label": "2018",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "19 April 2018"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "17",
+            "children": []
+          },
+          {
+            "label": "364",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "704",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "153rd",
+            "children": []
+          },
+          {
+            "label": "13",
+            "children": []
+          },
+          {
+            "label": "797",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "158th",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "648",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "168th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "17,364 km 2 (6,704 sq mi) ( 153rd )",
+          "$13.797 billion ( 158th )",
+          "$4.648 billion ( 168th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.9"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "236",
+            "children": []
+          },
+          {
+            "label": "126",
+            "children": []
+          },
+          {
+            "label": "155th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1,236,126 ( 155th )"
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "093",
+            "children": []
+          },
+          {
+            "label": "238",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1,093,238"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "66",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "173",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "135th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "66.8/km 2 (173.0/sq mi) ( 135th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2023",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2023 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "858",
+            "children": []
+          },
+          {
+            "label": "113th",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "995",
+            "children": []
+          },
+          {
+            "label": "122nd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$11,858 ( 113th )",
+          "$3,995 ( 122nd )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2023",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2023 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "54",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "high",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "54.6 high inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "695",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "126th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.695 medium ( 126th )"
+        ]
+      }
+    ]
+  }
+}

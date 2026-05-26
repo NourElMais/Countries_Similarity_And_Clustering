@@ -1,0 +1,209 @@
+{
+  "country_name": "Angola",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Luanda",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Portuguese",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "national_languages",
+        "children": [
+          {
+            "label": "Chokwe , Kimbundu , Kikongo , Oshiwambo , Luchazi , Umbundu",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "37% Ovimbundu 25% Ambundu 13% Bakongo 21% other African 2% Mestiço (mixed European and African) 2% Asian 1% European",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "79.1% Christianity 44.2% Catholic 34.9% Protestant 11.5% no religion 9.4% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_national_assembly",
+        "children": [
+          {
+            "label": "Adão Correia de Almeida",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Ademilson Loboto",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "granted",
+        "children": [
+          {
+            "label": "11 November 1975",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "united_nations_full_membership",
+        "children": [
+          {
+            "label": "22 November 1976",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "21 January 2010",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "1,246,700 km 2 (481,400 sq mi) ( 22nd )",
+            "children": []
+          },
+          {
+            "label": "$402.160 billion ( 58th )",
+            "children": []
+          },
+          {
+            "label": "$113.34 billion ( 68th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "36,604,681 ( 41st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "29.4/km 2 (76.1/sq mi) ( 189th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$10,230 ( 125th )",
+            "children": []
+          },
+          {
+            "label": "$2,880 ( 137th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "51.3 high inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.616 medium ( 148th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

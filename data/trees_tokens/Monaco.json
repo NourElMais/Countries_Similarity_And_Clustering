@@ -1,0 +1,603 @@
+{
+  "country_name": "Monaco",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Monaco",
+            "children": []
+          },
+          {
+            "label": "city",
+            "children": []
+          },
+          {
+            "label": "state",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Monaco ( city-state )"
+        ]
+      },
+      {
+        "label": "largest_quarter",
+        "children": [
+          {
+            "label": "Monte",
+            "children": []
+          },
+          {
+            "label": "Carlo",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Monte Carlo"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "French",
+            "children": []
+          },
+          {
+            "label": "Meridional",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "French ( Meridional )"
+        ]
+      },
+      {
+        "label": "common_languages",
+        "children": [
+          {
+            "label": "Italian",
+            "children": []
+          },
+          {
+            "label": "Mon",
+            "children": []
+          },
+          {
+            "label": "gasque",
+            "children": []
+          },
+          {
+            "label": "Ligurian",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Italian Monégasque Ligurian"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "Mon",
+            "children": []
+          },
+          {
+            "label": "gasques",
+            "children": []
+          },
+          {
+            "label": "French",
+            "children": []
+          },
+          {
+            "label": "Italians",
+            "children": []
+          },
+          {
+            "label": "Occitans",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Monégasques French Italians Occitans"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "86",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "80",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "Catholicism",
+            "children": []
+          },
+          {
+            "label": "official",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "Christian",
+            "children": []
+          },
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "no",
+            "children": []
+          },
+          {
+            "label": "religion",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "Judaism",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "86.0% Christianity 80.9% Catholicism ( official ) 5.1% other Christian 11.7% no religion 1.7% Judaism 0.4% Islam 0.2% other"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "parliamentary",
+            "children": []
+          },
+          {
+            "label": "semi",
+            "children": []
+          },
+          {
+            "label": "constitutional",
+            "children": []
+          },
+          {
+            "label": "monarchy",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary parliamentary semi- constitutional monarchy"
+        ]
+      },
+      {
+        "label": "monarch",
+        "children": [
+          {
+            "label": "Albert",
+            "children": []
+          },
+          {
+            "label": "II",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Albert II"
+        ]
+      },
+      {
+        "label": "minister_of_state",
+        "children": [
+          {
+            "label": "Christophe",
+            "children": []
+          },
+          {
+            "label": "Mirmand",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Christophe Mirmand"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National",
+            "children": []
+          },
+          {
+            "label": "Council",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "National Council"
+        ]
+      },
+      {
+        "label": "house_of_grimaldi_under_the_sovereignty_of_the_republic_of_genoa",
+        "children": [
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "January",
+            "children": []
+          },
+          {
+            "label": "1297",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "8 January 1297"
+        ]
+      },
+      {
+        "label": "from_the_french_empire",
+        "children": [
+          {
+            "label": "17",
+            "children": []
+          },
+          {
+            "label": "May",
+            "children": []
+          },
+          {
+            "label": "1814",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "17 May 1814"
+        ]
+      },
+      {
+        "label": "francomonegasque_treaty",
+        "children": [
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "February",
+            "children": []
+          },
+          {
+            "label": "1861",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "11 February 1861"
+        ]
+      },
+      {
+        "label": "constitution",
+        "children": [
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "January",
+            "children": []
+          },
+          {
+            "label": "1911",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "5 January 1911"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "084",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "805",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "194th",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "924",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "165th",
+            "children": []
+          },
+          {
+            "label": "10",
+            "children": []
+          },
+          {
+            "label": "434",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2.084 km 2 (0.805 sq mi) ( 194th )",
+          "$8.924 billion ( 165th )",
+          "$10.434 billion"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "negligible"
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "38",
+            "children": []
+          },
+          {
+            "label": "423",
+            "children": []
+          },
+          {
+            "label": "190th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "38,423 ( 190th )"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "18",
+            "children": []
+          },
+          {
+            "label": "446",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "47",
+            "children": []
+          },
+          {
+            "label": "774",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "1st",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "18,446/km 2 (47,774.9/sq mi) ( 1st )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2024",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2024 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "270",
+            "children": []
+          },
+          {
+            "label": "100",
+            "children": []
+          },
+          {
+            "label": "315",
+            "children": []
+          },
+          {
+            "label": "800",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$270,100",
+          "$315,800"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2024",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2024 estimate"
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "CEST",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "UTC +2 ( CEST )"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "country_name": "Malaysia",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Kuala Lumpur",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "administrative_center",
+        "children": [
+          {
+            "label": "Putrajaya 2°56′N 101°42′E / 2.933°N 101.700°E / 2.933; 101.700",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "national_language_official",
+        "children": [
+          {
+            "label": "Malay",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognised_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "70.5% Bumiputera 57.3% Malay 13.2% indigenous groups of Sabah , Sarawak , Orang Asli and other 22.9% Chinese 6.6% Indian",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "63.5% Islam ( official ) 18.7% Buddhism 9.1% Christianity 6.1% Hinduism 0.9% other 1.8% unknown",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal parliamentary constitutional elective monarchy",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "monarch",
+        "children": [
+          {
+            "label": "Ibrahim Iskandar",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Dewan Negara",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "Dewan Rakyat",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "sarawak_selfgovernance",
+        "children": [
+          {
+            "label": "22 July 1963",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "north_borneo_selfgovernance",
+        "children": [
+          {
+            "label": "31 August 1963",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "proclamation_of_malaysia",
+        "children": [
+          {
+            "label": "16 September 1963",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "330,803 km 2 (127,724 sq mi) ( 67th )",
+            "children": []
+          },
+          {
+            "label": "$1.478 trillion ( 30th )",
+            "children": []
+          },
+          {
+            "label": "$470,572 billion ( 35th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.3",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "34,564,810 ( 43rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "32,447,385",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "101/km 2 (261.6/sq mi) ( 116th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$43,665 ( 52nd )",
+            "children": []
+          },
+          {
+            "label": "$13,901 ( 76th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "39.0 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.819 very high ( 67th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

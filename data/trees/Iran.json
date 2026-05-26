@@ -1,0 +1,281 @@
+{
+  "country_name": "Iran",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Tehran",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Persian",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential theocratic Islamic republic under an authoritarian dictatorship",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "supreme_leader",
+        "children": [
+          {
+            "label": "Mojtaba Khamenei",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "speaker_of_the_assembly",
+        "children": [
+          {
+            "label": "Mohammad Bagher Ghalibaf",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Gholam-Hossein Mohseni-Eje'i",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Islamic Consultative Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "achaemenid_empire",
+        "children": [
+          {
+            "label": "550 BC",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "parthian_empire",
+        "children": [
+          {
+            "label": "247 BC",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "sasanian_empire",
+        "children": [
+          {
+            "label": "224 AD",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "iranian_intermezzo",
+        "children": [
+          {
+            "label": "821",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "safavid_iran",
+        "children": [
+          {
+            "label": "22 December 1501",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "afsharid_iran",
+        "children": [
+          {
+            "label": "22 January 1736",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "zand_iran",
+        "children": [
+          {
+            "label": "1751",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "qajar_iran",
+        "children": [
+          {
+            "label": "20 March 1794",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "constitutional_revolution",
+        "children": [
+          {
+            "label": "12 December 1905",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "pahlavi_iran",
+        "children": [
+          {
+            "label": "15 December 1925",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "iranian_revolution",
+        "children": [
+          {
+            "label": "11 February 1979",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "3 December 1979",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "constitution_amendment",
+        "children": [
+          {
+            "label": "28 July 1989",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "1,648,195 km 2 (636,372 sq mi) ( 17th )",
+            "children": []
+          },
+          {
+            "label": "$1.879 trillion ( 22nd )",
+            "children": []
+          },
+          {
+            "label": "$356.513 billion ( 42nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1.63 (as of 2015)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "92,417,681 ( 17th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "52/km 2 (134.7/sq mi) ( 163rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$21,473 ( 88th )",
+            "children": []
+          },
+          {
+            "label": "$4,074 ( 132nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "35.9 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.799 high ( 75th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

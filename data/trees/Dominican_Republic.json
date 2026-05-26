@@ -1,0 +1,218 @@
+{
+  "country_name": "Dominican Republic",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Santo Domingo",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Spanish",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "other_languages",
+        "children": [
+          {
+            "label": "See below",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "71.72% Mixed 18.70% White 7.45% Black 0.33% East Asian 0.37% other 1.43% no answer",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "74.6% Christianity 52.5% Catholicism 21.0% Protestantism 1.1% other Christian 22.0% no religion 1.4% other 2.0% unspecified",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Congress",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "Chamber of Deputies",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "first_republic",
+        "children": [
+          {
+            "label": "1844–1861",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "second_republic",
+        "children": [
+          {
+            "label": "1865–1916",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "third_republic",
+        "children": [
+          {
+            "label": "1924–1965",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "fourth_republic",
+        "children": [
+          {
+            "label": "1966–present",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "48,671 km 2 (18,792 sq mi) ( 128th )",
+            "children": []
+          },
+          {
+            "label": "$334.292 billion ( 64th )",
+            "children": []
+          },
+          {
+            "label": "$135.545 billion ( 64th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.7",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "11,532,151 ( 88th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "220/km 2 (569.8/sq mi) ( 64th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$30,710 ( 67th )",
+            "children": []
+          },
+          {
+            "label": "$12,452 ( 74th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "39 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.776 high ( 89th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

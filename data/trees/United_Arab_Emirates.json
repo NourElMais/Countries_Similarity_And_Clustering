@@ -1,0 +1,191 @@
+{
+  "country_name": "United Arab Emirates",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Abu Dhabi",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Dubai",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Arabic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "common_languages",
+        "children": [
+          {
+            "label": "Emirati Arabic English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "59.4% South Asian 38.2% Indian 9.5% Bangladeshi 9.4% Pakistani 2.3% other 12% Emirati Arab 10.2% Egyptian 6.1% Filipino 12.4% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "74.5% Islam ( official ) 63.3% Sunni Islam 6.7% Shia Islam 4.4% other 12.9% Christianity 6.2% Hinduism 3.2% Buddhism 1.3% Agnosticism 1.9% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal semi-presidential elective semi-constitutional monarchy",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "vice_presidents",
+        "children": [
+          {
+            "label": "Mohammed bin Rashid Al Maktoum Mansour bin Zayed Al Nahyan",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Federal Supreme Council",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "admission_of_ras_al_khaimah",
+        "children": [
+          {
+            "label": "10 February 1972",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "83,600 km 2 (32,300 sq mi) ( 114th )",
+            "children": []
+          },
+          {
+            "label": "$905.23 billion ( 36th )",
+            "children": []
+          },
+          {
+            "label": "$548.60 billion ( 28th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "Negligible",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "11,027,129",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "132/km 2 (341.9/sq mi) ( 83rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$81,680 ( 13th )",
+            "children": []
+          },
+          {
+            "label": "$49,550 ( 21st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "26 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.940 very high ( 15th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

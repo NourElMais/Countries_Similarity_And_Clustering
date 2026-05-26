@@ -1,0 +1,317 @@
+{
+  "country_name": "Zimbabwe",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "shona",
+        "children": [
+          {
+            "label": "Nyika yeZimbabwe",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ndebele",
+        "children": [
+          {
+            "label": "Ilizwe laseZimbabwe",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chewa",
+        "children": [
+          {
+            "label": "Dziko la Zimbabwe",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "tswana",
+        "children": [
+          {
+            "label": "Lefatshe la Zimbabwe",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "xitsonga",
+        "children": [
+          {
+            "label": "Tiko ra Zimbabwe",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "venda",
+        "children": [
+          {
+            "label": "Riphabuḽiki ya Zimbabwe",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "xhosa",
+        "children": [
+          {
+            "label": "IRiphabhulikhi yaseZimbabwe",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "sotho",
+        "children": [
+          {
+            "label": "Rephabliki ea Zimbabwe",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ndau",
+        "children": [
+          {
+            "label": "Nyika yeZimbabwe",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Harare",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "16 languages : Chewa Chibarwe English Kalanga Khoisan Nambya Ndau Ndebele Shangani Shona Sotho Tonga Tswana Venda Xhosa Zimbabwean sign language",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups_census",
+        "children": [
+          {
+            "label": "99.6% Indigenous African 0.2% European 0.1% Coloured 0.1% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "84.1% Christianity 69.2% Protestantism 14.9% other Christian 10.2% no religion 4.5% traditional faiths 1.2% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "first_vicepresident",
+        "children": [
+          {
+            "label": "Constantino Chiwenga",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "second_vicepresident",
+        "children": [
+          {
+            "label": "Kembo Mohadi",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "declared",
+        "children": [
+          {
+            "label": "11 November 1965",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic",
+        "children": [
+          {
+            "label": "2 March 1970",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "zimbabwe_rhodesia",
+        "children": [
+          {
+            "label": "1 June 1979",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "15 May 2013",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "390,757 km 2 (150,872 sq mi) ( 60th )",
+            "children": []
+          },
+          {
+            "label": "$93.870 billion ( 104th )",
+            "children": []
+          },
+          {
+            "label": "$53.310 billion ( 101st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "february_estimate",
+        "children": [
+          {
+            "label": "17,166,852 ( 74th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "15,178,957",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "45/km 2 (116.5/sq mi) ( 179th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$5,410 ( 151st )",
+            "children": []
+          },
+          {
+            "label": "$3,070 ( 152nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "45.5 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.598 medium ( 153rd )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

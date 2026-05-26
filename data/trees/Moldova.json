@@ -1,0 +1,268 @@
+{
+  "country_name": "Moldova",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Chișinău",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_language_and_national_language",
+        "children": [
+          {
+            "label": "Romanian",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognised_minority_languages",
+        "children": [
+          {
+            "label": "See list Belarusian Bulgarian Gagauz German Hebrew Polish Romani Russian Ukrainian",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups_excl_transnistria",
+        "children": [
+          {
+            "label": "76.7% Moldovans 8.0% Romanians 5.1% Ukrainians 4.0% Gagauz 3.4% Russians 1.6% Bulgarians 1.1% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion_excl_transnistria",
+        "children": [
+          {
+            "label": "97.4% Christianity 94.3% Eastern Orthodoxy 3.1% other Christian 0.3% other 1.5% no religion 0.8% unanswered",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_parliament",
+        "children": [
+          {
+            "label": "Igor Grosu",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "principality_of_moldavia",
+        "children": [
+          {
+            "label": "1346",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "bessarabia_governorate",
+        "children": [
+          {
+            "label": "1812",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "moldavian_democratic_republic",
+        "children": [
+          {
+            "label": "15 December 1917",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "moldavian_assr",
+        "children": [
+          {
+            "label": "12 October 1924",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "moldavian_ssr",
+        "children": [
+          {
+            "label": "2 August 1940",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "transnistria_war",
+        "children": [
+          {
+            "label": "2 November 1990",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "constitution_adopted",
+        "children": [
+          {
+            "label": "29 July 1994",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "incl_transnistria",
+        "children": [
+          {
+            "label": "33,843 km 2 (13,067 sq mi) ( 135th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1.4 (incl. Transnistria)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "excl_transnistria",
+        "children": [
+          {
+            "label": "30,319 km 2 (11,706 sq mi)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "january_estimate",
+        "children": [
+          {
+            "label": "2,381,325 ( 140th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "2,409,207",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "78.5/km 2 (203.3/sq mi)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2026 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "$48.511 billion ( 135th )",
+            "children": []
+          },
+          {
+            "label": "$21.024 billion ( 129th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$20,731 ( 93th )",
+            "children": []
+          },
+          {
+            "label": "$8,984 ( 89th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2026 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "25.7 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.785 high ( 86th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +3 ( EEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

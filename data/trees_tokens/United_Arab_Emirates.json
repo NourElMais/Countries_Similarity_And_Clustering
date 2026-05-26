@@ -1,0 +1,703 @@
+{
+  "country_name": "United Arab Emirates",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Abu",
+            "children": []
+          },
+          {
+            "label": "Dhabi",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Abu Dhabi"
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Dubai",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Dubai"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Arabic",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Arabic"
+        ]
+      },
+      {
+        "label": "common_languages",
+        "children": [
+          {
+            "label": "Emirati",
+            "children": []
+          },
+          {
+            "label": "Arabic",
+            "children": []
+          },
+          {
+            "label": "English",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Emirati Arabic English"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "59",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "South",
+            "children": []
+          },
+          {
+            "label": "Asian",
+            "children": []
+          },
+          {
+            "label": "38",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Indian",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Bangladeshi",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "Pakistani",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "Emirati",
+            "children": []
+          },
+          {
+            "label": "Arab",
+            "children": []
+          },
+          {
+            "label": "10",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Egyptian",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "Filipino",
+            "children": []
+          },
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "59.4% South Asian 38.2% Indian 9.5% Bangladeshi 9.4% Pakistani 2.3% other 12% Emirati Arab 10.2% Egyptian 6.1% Filipino 12.4% other"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "74",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "official",
+            "children": []
+          },
+          {
+            "label": "63",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "Sunni",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "Shia",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Hinduism",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Buddhism",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "Agnosticism",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "74.5% Islam ( official ) 63.3% Sunni Islam 6.7% Shia Islam 4.4% other 12.9% Christianity 6.2% Hinduism 3.2% Buddhism 1.3% Agnosticism 1.9% other"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal",
+            "children": []
+          },
+          {
+            "label": "semi",
+            "children": []
+          },
+          {
+            "label": "presidential",
+            "children": []
+          },
+          {
+            "label": "elective",
+            "children": []
+          },
+          {
+            "label": "semi",
+            "children": []
+          },
+          {
+            "label": "constitutional",
+            "children": []
+          },
+          {
+            "label": "monarchy",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Federal semi-presidential elective semi-constitutional monarchy"
+        ]
+      },
+      {
+        "label": "vice_presidents",
+        "children": [
+          {
+            "label": "Mohammed",
+            "children": []
+          },
+          {
+            "label": "bin",
+            "children": []
+          },
+          {
+            "label": "Rashid",
+            "children": []
+          },
+          {
+            "label": "Al",
+            "children": []
+          },
+          {
+            "label": "Maktoum",
+            "children": []
+          },
+          {
+            "label": "Mansour",
+            "children": []
+          },
+          {
+            "label": "bin",
+            "children": []
+          },
+          {
+            "label": "Zayed",
+            "children": []
+          },
+          {
+            "label": "Al",
+            "children": []
+          },
+          {
+            "label": "Nahyan",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Mohammed bin Rashid Al Maktoum Mansour bin Zayed Al Nahyan"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Federal",
+            "children": []
+          },
+          {
+            "label": "Supreme",
+            "children": []
+          },
+          {
+            "label": "Council",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Federal Supreme Council"
+        ]
+      },
+      {
+        "label": "admission_of_ras_al_khaimah",
+        "children": [
+          {
+            "label": "10",
+            "children": []
+          },
+          {
+            "label": "February",
+            "children": []
+          },
+          {
+            "label": "1972",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "10 February 1972"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "83",
+            "children": []
+          },
+          {
+            "label": "600",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "32",
+            "children": []
+          },
+          {
+            "label": "300",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "114th",
+            "children": []
+          },
+          {
+            "label": "905",
+            "children": []
+          },
+          {
+            "label": "23",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "36th",
+            "children": []
+          },
+          {
+            "label": "548",
+            "children": []
+          },
+          {
+            "label": "60",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "28th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "83,600 km 2 (32,300 sq mi) ( 114th )",
+          "$905.23 billion ( 36th )",
+          "$548.60 billion ( 28th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "Negligible",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Negligible"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "027",
+            "children": []
+          },
+          {
+            "label": "129",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "11,027,129"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "132",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "341",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "83rd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "132/km 2 (341.9/sq mi) ( 83rd )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "81",
+            "children": []
+          },
+          {
+            "label": "680",
+            "children": []
+          },
+          {
+            "label": "13th",
+            "children": []
+          },
+          {
+            "label": "49",
+            "children": []
+          },
+          {
+            "label": "550",
+            "children": []
+          },
+          {
+            "label": "21st",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$81,680 ( 13th )",
+          "$49,550 ( 21st )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "26",
+            "children": []
+          },
+          {
+            "label": "low",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "26 low inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "940",
+            "children": []
+          },
+          {
+            "label": "very",
+            "children": []
+          },
+          {
+            "label": "high",
+            "children": []
+          },
+          {
+            "label": "15th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.940 very high ( 15th )"
+        ]
+      }
+    ]
+  }
+}

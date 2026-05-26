@@ -1,0 +1,263 @@
+{
+  "country_name": "Brazil",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Brasília",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "São Paulo",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_language_and_national_language",
+        "children": [
+          {
+            "label": "Portuguese",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognized_regional_languages",
+        "children": [
+          {
+            "label": "See regional official languages",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "45.3% Pardo 43.5% White 10.2% Black 0.6% Indigenous 0.4% East Asian",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "83.60% Christianity 56.75% Catholicism 26.85% Protestantism 9.28% no religion 1.84% Spiritism 1.05% Afro-Brazilian religions 4.07% other 0.17% not stated",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_chamber_of_deputies",
+        "children": [
+          {
+            "label": "Hugo Motta",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_federal_senate",
+        "children": [
+          {
+            "label": "Davi Alcolumbre",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_supreme_federal_court",
+        "children": [
+          {
+            "label": "Edson Fachin",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Congress",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Federal Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "Chamber of Deputies",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "declaration",
+        "children": [
+          {
+            "label": "7 September 1822",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognition",
+        "children": [
+          {
+            "label": "29 August 1825",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic",
+        "children": [
+          {
+            "label": "15 November 1889",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "5 October 1988",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "8,515,767 km 2 (3,287,956 sq mi) ( 5th )",
+            "children": []
+          },
+          {
+            "label": "$4.970 trillion ( 8th )",
+            "children": []
+          },
+          {
+            "label": "$2.260 trillion ( 10th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.65",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "213,421,037 ( 7th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "203,080,756 ( 7th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "23.8 /km 2 (61.6/sq mi) ( 193rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$23,310 ( 78th )",
+            "children": []
+          },
+          {
+            "label": "$10,580 ( 78th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "51.6 high inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.786 high ( 84th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

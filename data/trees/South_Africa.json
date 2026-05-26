@@ -1,0 +1,353 @@
+{
+  "country_name": "South Africa",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "afrikaans",
+        "children": [
+          {
+            "label": "Republiek van Suid-Afrika",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "zulu",
+        "children": [
+          {
+            "label": "iRiphabhuliki yaseNingizimu Afrika",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "xhosa",
+        "children": [
+          {
+            "label": "iRiphabhlikhi yoMzantsi Afrika",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "pedi",
+        "children": [
+          {
+            "label": "Repabliki ya Afrika-Borwa",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "southern_sotho",
+        "children": [
+          {
+            "label": "Rephaboliki ya Afrika Borwa",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "tswana",
+        "children": [
+          {
+            "label": "Rephaboliki ya Aforika Borwa",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "tsonga",
+        "children": [
+          {
+            "label": "Riphabliki ya Afrika Dzonga",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "swati",
+        "children": [
+          {
+            "label": "iRiphabhulikhi yaseNingizimu-Afrika",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "venda",
+        "children": [
+          {
+            "label": "Riphabuḽiki ya Afurika Tshipembe",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "southern_ndebele",
+        "children": [
+          {
+            "label": "iRiphabliki yeSewula Afrika",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Pretoria (executive) Cape Town (legislative) Bloemfontein (judicial)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Johannesburg",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "12 languages Afrikaans English Ndebele Sepedi Sesotho Setswana South African Sign Language Swazi Tshivenda Xhosa Xitsonga Zulu Languages with special status Khoe languages Nama Khoisan languages German Greek Gujarati Hindi Portuguese Telugu Tamil Urdu Arabic Hebrew Sanskrit",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "81.4% Black 8.2% Coloured 7.3% White 2.7% Indian or Asian 0.4% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "85.3% Christianity 7.8% Traditional faiths 3.1% No religion 1.6% Islam 1.1% Hinduism 1.1% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary republic with an executive presidency",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "deputy_president",
+        "children": [
+          {
+            "label": "Paul Mashatile",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "speaker_of_the_national_assembly",
+        "children": [
+          {
+            "label": "Thoko Didiza",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chairperson_of_the_national_council_of_provinces",
+        "children": [
+          {
+            "label": "Refilwe Mtsweni-Tsipane",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Mandisa Maya",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "National Council of Provinces",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "union",
+        "children": [
+          {
+            "label": "31 May 1910",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "statute_of_westminster",
+        "children": [
+          {
+            "label": "11 December 1931",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic",
+        "children": [
+          {
+            "label": "31 May 1961",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "4 February 1997",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "1,221,037 km 2 (471,445 sq mi) ( 24th )",
+            "children": []
+          },
+          {
+            "label": "$1.060 trillion ( 33rd )",
+            "children": []
+          },
+          {
+            "label": "$443.64 billion ( 38th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.380",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "63,015,904 ( 23rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "62,027,503 ( 23rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "50.8/km 2 (131.6/sq mi) ( 169th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2026 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$16,280 ( 107th )",
+            "children": []
+          },
+          {
+            "label": "$6,830 ( 107th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2026 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "63.0 very high inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.741 high ( 106th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

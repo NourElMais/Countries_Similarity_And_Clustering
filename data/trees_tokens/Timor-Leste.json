@@ -1,0 +1,571 @@
+{
+  "country_name": "Timor-Leste",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Dili",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Dili"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Portuguese",
+            "children": []
+          },
+          {
+            "label": "Tetum",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Portuguese Tetum"
+        ]
+      },
+      {
+        "label": "recognised_languages",
+        "children": [
+          {
+            "label": "15",
+            "children": []
+          },
+          {
+            "label": "national",
+            "children": []
+          },
+          {
+            "label": "languages",
+            "children": []
+          },
+          {
+            "label": "Atauru",
+            "children": []
+          },
+          {
+            "label": "Baikeno",
+            "children": []
+          },
+          {
+            "label": "Bekais",
+            "children": []
+          },
+          {
+            "label": "Bunak",
+            "children": []
+          },
+          {
+            "label": "Fataluku",
+            "children": []
+          },
+          {
+            "label": "Galoli",
+            "children": []
+          },
+          {
+            "label": "Habun",
+            "children": []
+          },
+          {
+            "label": "Idalaka",
+            "children": []
+          },
+          {
+            "label": "Kawaimina",
+            "children": []
+          },
+          {
+            "label": "Kemak",
+            "children": []
+          },
+          {
+            "label": "Makalero",
+            "children": []
+          },
+          {
+            "label": "Makasae",
+            "children": []
+          },
+          {
+            "label": "Makuva",
+            "children": []
+          },
+          {
+            "label": "Mambai",
+            "children": []
+          },
+          {
+            "label": "Tokodede",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "working",
+            "children": []
+          },
+          {
+            "label": "languages",
+            "children": []
+          },
+          {
+            "label": "English",
+            "children": []
+          },
+          {
+            "label": "Indonesian",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "15 national languages : Atauru Baikeno Bekais Bunak Fataluku Galoli Habun Idalaka Kawaimina Kemak Makalero Makasae Makuva Mambai Tokodede 2 working languages : English Indonesian"
+        ]
+      },
+      {
+        "label": "religion_census",
+        "children": [
+          {
+            "label": "99",
+            "children": []
+          },
+          {
+            "label": "53",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "97",
+            "children": []
+          },
+          {
+            "label": "57",
+            "children": []
+          },
+          {
+            "label": "Catholicism",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "96",
+            "children": []
+          },
+          {
+            "label": "Protestantism",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "24",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "23",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "99.53% Christianity 97.57% Catholicism 1.96% Protestantism 0.24% Islam 0.23% other"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "semi",
+            "children": []
+          },
+          {
+            "label": "presidential",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary semi-presidential republic"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National",
+            "children": []
+          },
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "National Parliament"
+        ]
+      },
+      {
+        "label": "portuguese_timor",
+        "children": [
+          {
+            "label": "Early",
+            "children": []
+          },
+          {
+            "label": "18th",
+            "children": []
+          },
+          {
+            "label": "century",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Early 18th century"
+        ]
+      },
+      {
+        "label": "administered_by_untaet",
+        "children": [
+          {
+            "label": "25",
+            "children": []
+          },
+          {
+            "label": "October",
+            "children": []
+          },
+          {
+            "label": "1999",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "25 October 1999"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "14",
+            "children": []
+          },
+          {
+            "label": "950",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "770",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "154th",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "970",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "169th",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "120",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "176th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "14,950 km 2 (5,770 sq mi) ( 154th )",
+          "$6.970 billion ( 169th )",
+          "$2.120 billion ( 176th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "Negligible",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Negligible"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "354",
+            "children": []
+          },
+          {
+            "label": "662",
+            "children": []
+          },
+          {
+            "label": "153rd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1,354,662 ( 153rd )"
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "341",
+            "children": []
+          },
+          {
+            "label": "737",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1,341,737"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "94",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "243",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "120th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "94/km 2 (243.5/sq mi) ( 120th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "920",
+            "children": []
+          },
+          {
+            "label": "152nd",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "490",
+            "children": []
+          },
+          {
+            "label": "157th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$4,920 ( 152nd )",
+          "$1,490 ( 157th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "28",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "low",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "28.7 low inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "634",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "142nd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.634 medium ( 142nd )"
+        ]
+      }
+    ]
+  }
+}

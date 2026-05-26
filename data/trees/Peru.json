@@ -1,0 +1,227 @@
+{
+  "country_name": "Peru",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "quechua",
+        "children": [
+          {
+            "label": "Piruw Ripuwlika",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "aymara",
+        "children": [
+          {
+            "label": "Piruwxa Ripuwlika",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Lima",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Spanish",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "coofficial_languages",
+        "children": [
+          {
+            "label": "Quechua Aymara Other Indigenous languages",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "60.20% Mestizo 25.75% Native 5.89% White 3.57% Black 0.16% East Asian 1.10% other 3.32% no answer",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "94.5% Christianity 76.0% Catholicism 18.5% other Christian 5.1% no religion 0.4% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary semi-presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "first_vice_president",
+        "children": [
+          {
+            "label": "Vacant",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_congress",
+        "children": [
+          {
+            "label": "Fernando Rospigliosi (acting)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Congress of the Republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "declared",
+        "children": [
+          {
+            "label": "28 July 1821",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "consolidated",
+        "children": [
+          {
+            "label": "9 December 1824",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognized",
+        "children": [
+          {
+            "label": "14 August 1879",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "1,285,216 km 2 (496,225 sq mi) ( 19th )",
+            "children": []
+          },
+          {
+            "label": "$653.090 billion ( 47th )",
+            "children": []
+          },
+          {
+            "label": "$318.480 billion ( 47th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.41",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "34,352,720 ( 43rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "23/km 2 (59.6/sq mi) ( 198th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$18,980 ( 99th )",
+            "children": []
+          },
+          {
+            "label": "$9,260 ( 86th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "40.2 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.794 high ( 79th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

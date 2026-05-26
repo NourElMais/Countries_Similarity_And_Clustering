@@ -1,0 +1,218 @@
+{
+  "country_name": "South Korea",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Seoul",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Korean Korean Sign Language",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_script",
+        "children": [
+          {
+            "label": "Hangul",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "94.8% Korean 5.2% Others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "51% No religion 31% Christianity 20% Protestant 11% Catholic 17% Buddhism 2% Others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "speaker_of_the_national_assembly",
+        "children": [
+          {
+            "label": "Woo Won-shik",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chief_justice_of_the_supreme_court",
+        "children": [
+          {
+            "label": "Cho Hee-dae",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_constitutional_court",
+        "children": [
+          {
+            "label": "Kim Sanghwan",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "provisional_government_inexile",
+        "children": [
+          {
+            "label": "11 April 1919",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "american_administration_south_of_the_38th_parallel",
+        "children": [
+          {
+            "label": "8 September 1945",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "constitution_adopted",
+        "children": [
+          {
+            "label": "17 July 1948",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "100,363 km 2 (38,750 sq mi) ( 107th )",
+            "children": []
+          },
+          {
+            "label": "$3.363 trillion ( 14th )",
+            "children": []
+          },
+          {
+            "label": "$1.859 trillion ( 14th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.3",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "52,081,799 ( 29th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "507/km 2 (1,313.1/sq mi) ( 27th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$65,080 ( 29th )",
+            "children": []
+          },
+          {
+            "label": "$35,962 ( 33rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "33.3 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.937 very high ( 20th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

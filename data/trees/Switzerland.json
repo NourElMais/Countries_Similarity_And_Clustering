@@ -1,0 +1,290 @@
+{
+  "country_name": "Switzerland",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "german",
+        "children": [
+          {
+            "label": "Schweizerische Eidgenossenschaft",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "french",
+        "children": [
+          {
+            "label": "Confédération suisse",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "italian",
+        "children": [
+          {
+            "label": "Confederazione Svizzera",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "latin",
+        "children": [
+          {
+            "label": "Confoederatio helvetica (CH)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Bern ( de facto )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "federal_city",
+        "children": [
+          {
+            "label": "Bern",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Zurich",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "German (62%), French (23%), Italian (8%), Romansh (0.5%)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "nationality",
+        "children": [
+          {
+            "label": "72.6% Swiss 27.4% foreign nationals",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "54.7% Christianity 30% Catholicism 18.7% Protestantism 6% other Christian 36.8% no religion 6% Islam 1.5% other religions 0.9% unanswered",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal assembly-independent directorial republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "federal_council",
+        "children": [
+          {
+            "label": "Guy Parmelin ( President ) Ignazio Cassis ( Vice president ) Karin Keller-Sutter Albert Rösti Élisabeth Baume-Schneider Beat Jans Martin Pfister",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "federal_chancellor",
+        "children": [
+          {
+            "label": "Viktor Rossi",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Federal Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Council of States",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "National Council",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "sovereignty_recognised_peace_of_westphalia",
+        "children": [
+          {
+            "label": "24 October 1648",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "federal_treaty",
+        "children": [
+          {
+            "label": "7 August 1815",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "federal_state",
+        "children": [
+          {
+            "label": "12 September 1848",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "41,291 km 2 (15,943 sq mi) ( 132th )",
+            "children": []
+          },
+          {
+            "label": "$881.083 billion ( 35th )",
+            "children": []
+          },
+          {
+            "label": "$1.003 trillion ( 20th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "4",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "9,060,598 ( 99th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "8,327,126",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "207/km 2 (536.1/sq mi) ( 67th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$97,660 ( 6th )",
+            "children": []
+          },
+          {
+            "label": "$111,047 ( 3rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "31.5 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.970 very high ( 2nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +2 ( CEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

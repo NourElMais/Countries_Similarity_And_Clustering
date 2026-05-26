@@ -1,0 +1,236 @@
+{
+  "country_name": "India",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "national_song",
+        "children": [
+          {
+            "label": "Vande Mataram ( Sanskrit ) \"I Bow to Thee, Mother\"",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "New Delhi",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city_by_city_proper_population",
+        "children": [
+          {
+            "label": "Mumbai",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city_by_metropolitan_area_population",
+        "children": [
+          {
+            "label": "Delhi",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Hindi English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognised_regional_languages",
+        "children": [
+          {
+            "label": "State level and Eighth Schedule Eighth Schedule Assamese Bengali Boro Dogri Gujarati Hindi Kannada Kashmiri Konkani Maithili Malayalam Manipuri Marathi Nepali Odia Punjabi Sanskrit Santali Sindhi Tamil Telugu Urdu State level Kokborok Lepcha Mizo Sikkimese all the 8th scheduled languages – except Sindhi , Kashmiri and Dogri",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "native_languages",
+        "children": [
+          {
+            "label": "424 languages",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "79.8% Hinduism 14.2% Islam 2.3% Christianity 1.7% Sikhism 0.7% Buddhism 0.4% Jainism 0.23% unaffiliated 0.65% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Rajya Sabha",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "Lok Sabha",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "dominion",
+        "children": [
+          {
+            "label": "15 August 1947",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic",
+        "children": [
+          {
+            "label": "26 January 1950",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "3,287,263 km 2 (1,269,219 sq mi) ( 7th )",
+            "children": []
+          },
+          {
+            "label": "$17.647 trillion ( 3rd )",
+            "children": []
+          },
+          {
+            "label": "$4.187 trillion ( 4th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "9.6",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "1,428,627,663 ( 1st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "1,210,854,977 ( 2nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "433.4/km 2 (1,122.5/sq mi) ( 30th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$12,132 ( 119th )",
+            "children": []
+          },
+          {
+            "label": "$2,878 ( 136th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "25.5 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.685 medium ( 130th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

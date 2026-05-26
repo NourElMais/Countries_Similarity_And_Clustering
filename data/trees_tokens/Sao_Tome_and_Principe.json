@@ -1,0 +1,471 @@
+{
+  "country_name": "Sao Tome and Principe",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "S",
+            "children": []
+          },
+          {
+            "label": "o",
+            "children": []
+          },
+          {
+            "label": "Tom",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "São Tomé"
+        ]
+      },
+      {
+        "label": "recognised_regional_languages",
+        "children": [
+          {
+            "label": "Forro",
+            "children": []
+          },
+          {
+            "label": "Creole",
+            "children": []
+          },
+          {
+            "label": "Angolar",
+            "children": []
+          },
+          {
+            "label": "Creole",
+            "children": []
+          },
+          {
+            "label": "Principense",
+            "children": []
+          },
+          {
+            "label": "Creole",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Forro Creole Angolar Creole Principense Creole"
+        ]
+      },
+      {
+        "label": "official_language_and_national_language",
+        "children": [
+          {
+            "label": "Portuguese",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Portuguese"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "81",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "13",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "no",
+            "children": []
+          },
+          {
+            "label": "religion",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "folk",
+            "children": []
+          },
+          {
+            "label": "religions",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "81.1% Christianity 13.2% no religion 3.1% folk religions 2.4% others"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "semi",
+            "children": []
+          },
+          {
+            "label": "presidential",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary semi-presidential republic"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National",
+            "children": []
+          },
+          {
+            "label": "Assembly",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "National Assembly"
+        ]
+      },
+      {
+        "label": "granted",
+        "children": [
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "July",
+            "children": []
+          },
+          {
+            "label": "1975",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "12 July 1975"
+        ]
+      },
+      {
+        "label": "admitted_to_the_united_nations",
+        "children": [
+          {
+            "label": "16",
+            "children": []
+          },
+          {
+            "label": "September",
+            "children": []
+          },
+          {
+            "label": "1975",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "16 September 1975"
+        ]
+      },
+      {
+        "label": "constitutional_reform",
+        "children": [
+          {
+            "label": "22",
+            "children": []
+          },
+          {
+            "label": "August",
+            "children": []
+          },
+          {
+            "label": "1990",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "22 August 1990"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "964",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "372",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "171st",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "751",
+            "children": []
+          },
+          {
+            "label": "million",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "964 km 2 (372 sq mi) ( 171st )",
+          "$1 billion",
+          "$751 million"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "negligible"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "220",
+            "children": []
+          },
+          {
+            "label": "372",
+            "children": []
+          },
+          {
+            "label": "175th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "220,372 ( 175th )"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "199",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "517",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "69th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "199.7/km 2 (517.2/sq mi) ( 69th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2024",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2024 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "238",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "167",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$4,238",
+          "$3,167"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2024",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2024 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "40",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "40.7 medium inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "637",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "141st",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.637 medium ( 141st )"
+        ]
+      }
+    ]
+  }
+}

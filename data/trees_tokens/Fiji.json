@@ -1,0 +1,603 @@
+{
+  "country_name": "Fiji",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Suva",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Suva"
+        ]
+      },
+      {
+        "label": "recognised_national_languages",
+        "children": [
+          {
+            "label": "Fijian",
+            "children": []
+          },
+          {
+            "label": "English",
+            "children": []
+          },
+          {
+            "label": "Standard",
+            "children": []
+          },
+          {
+            "label": "Hindi",
+            "children": []
+          },
+          {
+            "label": "Fiji",
+            "children": []
+          },
+          {
+            "label": "Hindi",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Fijian English Standard Hindi Fiji Hindi"
+        ]
+      },
+      {
+        "label": "recognised_regional_languages",
+        "children": [
+          {
+            "label": "Rotuman",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Rotuman"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "56",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "Indigenous",
+            "children": []
+          },
+          {
+            "label": "Fijians",
+            "children": []
+          },
+          {
+            "label": "37",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Indo",
+            "children": []
+          },
+          {
+            "label": "Fijians",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Rotumans",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "56.8% Indigenous Fijians 37.5% Indo-Fijians 1.2% Rotumans 4.5% others"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "64",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "34",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "Methodism",
+            "children": []
+          },
+          {
+            "label": "29",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "Christian",
+            "children": []
+          },
+          {
+            "label": "27",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "Hinduism",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          },
+          {
+            "label": "none",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "64.4% Christianity 34.6% Methodism 29.8% other Christian 27.9% Hinduism 6.3% Islam 1.4% others / none"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "parliamentary",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary parliamentary republic"
+        ]
+      },
+      {
+        "label": "parliament_speaker",
+        "children": [
+          {
+            "label": "Filimone",
+            "children": []
+          },
+          {
+            "label": "Jitoko",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Filimone Jitoko"
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Salesi",
+            "children": []
+          },
+          {
+            "label": "Temo",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Salesi Temo"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Parliament"
+        ]
+      },
+      {
+        "label": "republic",
+        "children": [
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "October",
+            "children": []
+          },
+          {
+            "label": "1987",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "6 October 1987"
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "September",
+            "children": []
+          },
+          {
+            "label": "2013",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "6 September 2013"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "18",
+            "children": []
+          },
+          {
+            "label": "274",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "056",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "151st",
+            "children": []
+          },
+          {
+            "label": "15",
+            "children": []
+          },
+          {
+            "label": "152",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "158th",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "511",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "164th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "18,274 km 2 (7,056 sq mi) ( 151st )",
+          "$15.152 billion ( 158th )",
+          "$5.511 billion ( 164th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "negligible"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "926",
+            "children": []
+          },
+          {
+            "label": "276",
+            "children": []
+          },
+          {
+            "label": "161st",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "926,276 ( 161st )"
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "884",
+            "children": []
+          },
+          {
+            "label": "887",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "884,887"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "46",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "120",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "148th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "46.4/km 2 (120.2/sq mi) ( 148th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2023",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2023 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "16",
+            "children": []
+          },
+          {
+            "label": "563",
+            "children": []
+          },
+          {
+            "label": "102nd",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "024",
+            "children": []
+          },
+          {
+            "label": "106th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$16,563 ( 102nd )",
+          "$6,024 ( 106th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2023",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2023 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "30",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "30.7 medium inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "731",
+            "children": []
+          },
+          {
+            "label": "high",
+            "children": []
+          },
+          {
+            "label": "111th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.731 high ( 111th )"
+        ]
+      }
+    ]
+  }
+}

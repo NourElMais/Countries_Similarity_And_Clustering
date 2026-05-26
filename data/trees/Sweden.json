@@ -1,0 +1,191 @@
+{
+  "country_name": "Sweden",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Stockholm",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Swedish",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "national_minority_languages",
+        "children": [
+          {
+            "label": "Sámi Finnish Meänkieli Romani Yiddish",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary constitutional monarchy",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "monarch",
+        "children": [
+          {
+            "label": "Carl XVI Gustaf",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "riksdag_speaker",
+        "children": [
+          {
+            "label": "Andreas Norlén",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Riksdag",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "part_of_the_kalmar_union",
+        "children": [
+          {
+            "label": "17 June 1397 – 6 June 1523",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "swedish_empire",
+        "children": [
+          {
+            "label": "1611–1721",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "450,295 km 2 (173,860 sq mi) ( 55th )",
+            "children": []
+          },
+          {
+            "label": "$799.68 billion ( 41st )",
+            "children": []
+          },
+          {
+            "label": "$620.30 billion ( 24th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "8.97 (2022)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "october_estimate",
+        "children": [
+          {
+            "label": "10,610,485 ( 90th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "25/km 2 (64.7/sq mi) ( 198th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$74,900 ( 17th )",
+            "children": []
+          },
+          {
+            "label": "$58,100 ( 14th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "27.6 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.959 very high ( 5th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +2 ( CEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "country_name": "Ireland",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "coordinates",
+        "children": [
+          {
+            "label": "53°N 8°W / 53°N 8°W / 53; -8",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "archipelago",
+        "children": [
+          {
+            "label": "British Isles",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "adjacent_to",
+        "children": [
+          {
+            "label": "Atlantic Ocean",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "area",
+        "children": [
+          {
+            "label": "84,421 km 2 (32,595 sq mi)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "area_rank",
+        "children": [
+          {
+            "label": "20th",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "coastline",
+        "children": [
+          {
+            "label": "7,527 km (4677.1 mi)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "highest_elevation",
+        "children": [
+          {
+            "label": "1,041 m (3415 ft)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "highest_point",
+        "children": [
+          {
+            "label": "Carrauntoohil",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Dublin , pop. 1,458,154 Metropolitan Area (2022)",
+            "children": []
+          },
+          {
+            "label": "Belfast , pop. 671,559 Metropolitan Area (2011)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "country",
+        "children": [
+          {
+            "label": "Northern Ireland",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "population",
+        "children": [
+          {
+            "label": "7,185,600 (2023 estimate)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "population_rank",
+        "children": [
+          {
+            "label": "19th (of islands)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "pop_density",
+        "children": [
+          {
+            "label": "82.2/km 2 (212.9/sq mi)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "languages",
+        "children": [
+          {
+            "label": "English Irish ISL Ulster Scots NISL Shelta",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "90.0% White 2.8% Asian 1.2% Black 0.3% Arab 1.2% other (inc. Mixed ) 4.5% not stated",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "Irish Standard Time British Summer Time ( UTC+1 )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

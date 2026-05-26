@@ -1,0 +1,173 @@
+{
+  "country_name": "Djibouti",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Djibouti City",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Arabic French",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "national_languages",
+        "children": [
+          {
+            "label": "Somali Afar",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "Somalis 60% Afar 35% Arabs 5%",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "94% Islam ( official ) 87% Sunni 8% Non-denominational 2% Shia 3% Other 6% Christianity",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary dominant-party presidential republic under a hereditary dictatorship",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "4 September 1992",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "23,200 km 2 (9,000 sq mi) ( 146th )",
+            "children": []
+          },
+          {
+            "label": "$7.193 billion ( 167th )",
+            "children": []
+          },
+          {
+            "label": "$3.873 billion ( 172nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.09 (20 km2 / 7.7 sq mi)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "1,066,809",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "46.0/km 2 (119.1/sq mi) ( 168th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2023 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$6,985 ( 137th )",
+            "children": []
+          },
+          {
+            "label": "$3,761 ( 126th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2023 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "41.6 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.513 low ( 175th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

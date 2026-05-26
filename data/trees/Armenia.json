@@ -1,0 +1,254 @@
+{
+  "country_name": "Armenia",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Yerevan",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Armenian",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognized_languages",
+        "children": [
+          {
+            "label": "List : Assyrian German Greek Kurdish Russian Ukrainian",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_script",
+        "children": [
+          {
+            "label": "Armenian alphabet",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "98.1% Armenians 1.1% Yazidis 0.8% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "96.8% Christianity 95.2% Armenian Apostolic Church 1.6% other Christian 0.6% no religion 0.9% other 1.7% unspecified",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_national_assembly",
+        "children": [
+          {
+            "label": "Alen Simonyan",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "urartu",
+        "children": [
+          {
+            "label": "860 BC–547/90 BC",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "bagratid_armenia",
+        "children": [
+          {
+            "label": "880s–1045",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "zakarid_armenia",
+        "children": [
+          {
+            "label": "1201–1350",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "first_republic_of_armenia",
+        "children": [
+          {
+            "label": "28 May 1918",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "armenian_soviet_socialist_republic",
+        "children": [
+          {
+            "label": "29 November 1920",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "cis_accession",
+        "children": [
+          {
+            "label": "21 December 1991",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "admission_to_the_united_nations",
+        "children": [
+          {
+            "label": "2 March 1992",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "5 July 1995",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "29,743 km 2 (11,484 sq mi) ( 138th )",
+            "children": []
+          },
+          {
+            "label": "$74.407 billion ( 111th )",
+            "children": []
+          },
+          {
+            "label": "$27.859 billion ( 118th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "4.71",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "3,081,100 ( 135th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "103.6/km 2 (268.3/sq mi)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$23,954 ( 78th )",
+            "children": []
+          },
+          {
+            "label": "$8,969 ( 88th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "27.9 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.811 very high ( 69th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

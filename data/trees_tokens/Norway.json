@@ -1,0 +1,747 @@
+{
+  "country_name": "Norway",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "kven",
+        "children": [
+          {
+            "label": "Norjan",
+            "children": []
+          },
+          {
+            "label": "kuninkhaanvaltakunta",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Norjan kuninkhaanvaltakunta"
+        ]
+      },
+      {
+        "label": "northern_sami",
+        "children": [
+          {
+            "label": "Norgga",
+            "children": []
+          },
+          {
+            "label": "gonagasriika",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Norgga gonagasriika"
+        ]
+      },
+      {
+        "label": "southern_sami",
+        "children": [
+          {
+            "label": "N",
+            "children": []
+          },
+          {
+            "label": "rjen",
+            "children": []
+          },
+          {
+            "label": "g",
+            "children": []
+          },
+          {
+            "label": "nkar",
+            "children": []
+          },
+          {
+            "label": "jhke",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Nöörjen gånkarïjhke"
+        ]
+      },
+      {
+        "label": "lule_sami",
+        "children": [
+          {
+            "label": "Vuona",
+            "children": []
+          },
+          {
+            "label": "g",
+            "children": []
+          },
+          {
+            "label": "n",
+            "children": []
+          },
+          {
+            "label": "gisrijkka",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Vuona gånågisrijkka"
+        ]
+      },
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Oslo",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Oslo"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Norwegian",
+            "children": []
+          },
+          {
+            "label": "S",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Norwegian Sámi"
+        ]
+      },
+      {
+        "label": "recognised_national_languages",
+        "children": [
+          {
+            "label": "Kven",
+            "children": []
+          },
+          {
+            "label": "Romani",
+            "children": []
+          },
+          {
+            "label": "Scandoromani",
+            "children": []
+          },
+          {
+            "label": "Norwegian",
+            "children": []
+          },
+          {
+            "label": "Sign",
+            "children": []
+          },
+          {
+            "label": "Language",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Kven Romani Scandoromani Norwegian Sign Language"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "78",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "Norwegian",
+            "children": []
+          },
+          {
+            "label": "21",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "non",
+            "children": []
+          },
+          {
+            "label": "Norwegian",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "78.6% Norwegian 21.4% non-Norwegian"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "68",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "61",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "Church",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "Norway",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "Christian",
+            "children": []
+          },
+          {
+            "label": "27",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "no",
+            "children": []
+          },
+          {
+            "label": "religion",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "68.5% Christianity 61.7% Church of Norway 6.8% other Christian 27.3% no religion 3.4% Islam 0.8% other"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "parliamentary",
+            "children": []
+          },
+          {
+            "label": "constitutional",
+            "children": []
+          },
+          {
+            "label": "monarchy",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary parliamentary constitutional monarchy"
+        ]
+      },
+      {
+        "label": "monarch",
+        "children": [
+          {
+            "label": "Harald",
+            "children": []
+          },
+          {
+            "label": "V",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Harald V"
+        ]
+      },
+      {
+        "label": "president_of_the_storting",
+        "children": [
+          {
+            "label": "Masud",
+            "children": []
+          },
+          {
+            "label": "Gharahkhani",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Masud Gharahkhani"
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Toril",
+            "children": []
+          },
+          {
+            "label": "Marie",
+            "children": []
+          },
+          {
+            "label": "ie",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Toril Marie Øie"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Storting",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Storting"
+        ]
+      },
+      {
+        "label": "kalmar_union_personal_union",
+        "children": [
+          {
+            "label": "1397",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1397"
+        ]
+      },
+      {
+        "label": "denmarknorway_real_union",
+        "children": [
+          {
+            "label": "1524",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1524"
+        ]
+      },
+      {
+        "label": "constitution",
+        "children": [
+          {
+            "label": "17",
+            "children": []
+          },
+          {
+            "label": "May",
+            "children": []
+          },
+          {
+            "label": "1814",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "17 May 1814"
+        ]
+      },
+      {
+        "label": "union_dissolved",
+        "children": [
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "June",
+            "children": []
+          },
+          {
+            "label": "1905",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "7 June 1905"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "385",
+            "children": []
+          },
+          {
+            "label": "207",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "148",
+            "children": []
+          },
+          {
+            "label": "729",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "61st",
+            "children": []
+          },
+          {
+            "label": "b",
+            "children": []
+          },
+          {
+            "label": "606",
+            "children": []
+          },
+          {
+            "label": "590",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "49th",
+            "children": []
+          },
+          {
+            "label": "504",
+            "children": []
+          },
+          {
+            "label": "280",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "31st",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "385,207 km 2 (148,729 sq mi) ( 61st b )",
+          "$606.590 billion ( 49th )",
+          "$504.280 billion ( 31st )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "32",
+            "children": []
+          },
+          {
+            "label": "2015",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "5.32 (2015)"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "627",
+            "children": []
+          },
+          {
+            "label": "400",
+            "children": []
+          },
+          {
+            "label": "116th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "5,627,400 ( 116th )"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "14",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "37",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "224th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "14.6/km 2 (37.8/sq mi) ( 224th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "107",
+            "children": []
+          },
+          {
+            "label": "890",
+            "children": []
+          },
+          {
+            "label": "5th",
+            "children": []
+          },
+          {
+            "label": "89",
+            "children": []
+          },
+          {
+            "label": "690",
+            "children": []
+          },
+          {
+            "label": "6th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$107,890 ( 5th )",
+          "$89,690 ( 6th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "25",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "low",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "25.3 low inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "970",
+            "children": []
+          },
+          {
+            "label": "very",
+            "children": []
+          },
+          {
+            "label": "high",
+            "children": []
+          },
+          {
+            "label": "2nd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.970 very high ( 2nd )"
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "CEST",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "UTC +2 ( CEST )"
+        ]
+      }
+    ]
+  }
+}

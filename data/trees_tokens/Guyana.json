@@ -1,0 +1,791 @@
+{
+  "country_name": "Guyana",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Georgetown",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Georgetown"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "English"
+        ]
+      },
+      {
+        "label": "recognised_regional_languages",
+        "children": [
+          {
+            "label": "10",
+            "children": []
+          },
+          {
+            "label": "indigenous",
+            "children": []
+          },
+          {
+            "label": "languages",
+            "children": []
+          },
+          {
+            "label": "Akawaio",
+            "children": []
+          },
+          {
+            "label": "Macushi",
+            "children": []
+          },
+          {
+            "label": "Waiwai",
+            "children": []
+          },
+          {
+            "label": "Arawak",
+            "children": []
+          },
+          {
+            "label": "Lokono",
+            "children": []
+          },
+          {
+            "label": "Patamona",
+            "children": []
+          },
+          {
+            "label": "Warao",
+            "children": []
+          },
+          {
+            "label": "Carib",
+            "children": []
+          },
+          {
+            "label": "Wapishana",
+            "children": []
+          },
+          {
+            "label": "Pemon",
+            "children": []
+          },
+          {
+            "label": "Arekuna",
+            "children": []
+          },
+          {
+            "label": "Mawayana",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "10 indigenous languages Akawaio Macushi Waiwai Arawak (Lokono) Patamona Warao Carib Wapishana Pemon (Arekuna) Mawayana"
+        ]
+      },
+      {
+        "label": "vernacular_language",
+        "children": [
+          {
+            "label": "Guyanese",
+            "children": []
+          },
+          {
+            "label": "Creole",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Guyanese Creole"
+        ]
+      },
+      {
+        "label": "other_languages",
+        "children": [
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "languages",
+            "children": []
+          },
+          {
+            "label": "Guyanese",
+            "children": []
+          },
+          {
+            "label": "Hindustani",
+            "children": []
+          },
+          {
+            "label": "Portuguese",
+            "children": []
+          },
+          {
+            "label": "Dutch",
+            "children": []
+          },
+          {
+            "label": "Spanish",
+            "children": []
+          },
+          {
+            "label": "Chinese",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "6 languages Guyanese Hindustani Portuguese Dutch Spanish Chinese"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "44",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "Indian",
+            "children": []
+          },
+          {
+            "label": "32",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "African",
+            "children": []
+          },
+          {
+            "label": "20",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "Mixed",
+            "children": []
+          },
+          {
+            "label": "10",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Indigenous",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "European",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Chinese",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "44.4% Indian 32.3% African 20.0% Mixed 10.5% Indigenous 0.3% European 0.2% Chinese"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "55",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "31",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "Hinduism",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "no",
+            "children": []
+          },
+          {
+            "label": "religion",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "55.5% Christianity 31.0% Hinduism 9.5% Islam 4.2% no religion 3.3% others"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "parliamentary",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          },
+          {
+            "label": "with",
+            "children": []
+          },
+          {
+            "label": "an",
+            "children": []
+          },
+          {
+            "label": "executive",
+            "children": []
+          },
+          {
+            "label": "presidency",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary parliamentary republic with an executive presidency"
+        ]
+      },
+      {
+        "label": "prime_minister_first_vice_president",
+        "children": [
+          {
+            "label": "Mark",
+            "children": []
+          },
+          {
+            "label": "Phillips",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Mark Phillips"
+        ]
+      },
+      {
+        "label": "second_vice_president",
+        "children": [
+          {
+            "label": "Bharrat",
+            "children": []
+          },
+          {
+            "label": "Jagdeo",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Bharrat Jagdeo"
+        ]
+      },
+      {
+        "label": "speaker_of_the_national_assembly",
+        "children": [
+          {
+            "label": "Manzoor",
+            "children": []
+          },
+          {
+            "label": "Nadir",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Manzoor Nadir"
+        ]
+      },
+      {
+        "label": "acting_chief_justice",
+        "children": [
+          {
+            "label": "Roxane",
+            "children": []
+          },
+          {
+            "label": "George",
+            "children": []
+          },
+          {
+            "label": "Wiltshire",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Roxane George-Wiltshire"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National",
+            "children": []
+          },
+          {
+            "label": "Assembly",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "National Assembly"
+        ]
+      },
+      {
+        "label": "dutch_control",
+        "children": [
+          {
+            "label": "1667",
+            "children": []
+          },
+          {
+            "label": "1815",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1667–1815"
+        ]
+      },
+      {
+        "label": "british_guiana",
+        "children": [
+          {
+            "label": "1831",
+            "children": []
+          },
+          {
+            "label": "1966",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1831–1966"
+        ]
+      },
+      {
+        "label": "republic",
+        "children": [
+          {
+            "label": "23",
+            "children": []
+          },
+          {
+            "label": "February",
+            "children": []
+          },
+          {
+            "label": "1970",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "23 February 1970"
+        ]
+      },
+      {
+        "label": "joined_caricom_at_the_treaty_of_chaguaramas",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "August",
+            "children": []
+          },
+          {
+            "label": "1973",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1 August 1973"
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "October",
+            "children": []
+          },
+          {
+            "label": "1980",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "6 October 1980"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "214",
+            "children": []
+          },
+          {
+            "label": "969",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "83",
+            "children": []
+          },
+          {
+            "label": "000",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "83rd",
+            "children": []
+          },
+          {
+            "label": "75",
+            "children": []
+          },
+          {
+            "label": "294",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "110th",
+            "children": []
+          },
+          {
+            "label": "25",
+            "children": []
+          },
+          {
+            "label": "822",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "119th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "214,969 km 2 (83,000 sq mi) ( 83rd )",
+          "$75.294 billion ( 110th )",
+          "$25.822 billion ( 119th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "8.4"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "950",
+            "children": []
+          },
+          {
+            "label": "986",
+            "children": []
+          },
+          {
+            "label": "166th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "950,986 ( 166th )"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "25",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "235th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "4.25/km 2 (11.0/sq mi) ( 235th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "94",
+            "children": []
+          },
+          {
+            "label": "258",
+            "children": []
+          },
+          {
+            "label": "8th",
+            "children": []
+          },
+          {
+            "label": "32",
+            "children": []
+          },
+          {
+            "label": "326",
+            "children": []
+          },
+          {
+            "label": "37th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$94,258 ( 8th )",
+          "$32,326 ( 37th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "44",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "44.6 medium inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "776",
+            "children": []
+          },
+          {
+            "label": "high",
+            "children": []
+          },
+          {
+            "label": "89th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.776 high ( 89th )"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,579 @@
+{
+  "country_name": "Oman",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Muscat",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Muscat"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Arabic",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Arabic"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "95",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "official",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "67",
+            "children": []
+          },
+          {
+            "label": "Hinduism",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "67",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "66",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "95% Islam ( official ) 1.67% Hinduism 1.67% Christianity 1.66% others"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "Islamic",
+            "children": []
+          },
+          {
+            "label": "absolute",
+            "children": []
+          },
+          {
+            "label": "monarchy",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary Islamic absolute monarchy"
+        ]
+      },
+      {
+        "label": "sultan",
+        "children": [
+          {
+            "label": "Haitham",
+            "children": []
+          },
+          {
+            "label": "bin",
+            "children": []
+          },
+          {
+            "label": "Tariq",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Haitham bin Tariq"
+        ]
+      },
+      {
+        "label": "crown_prince",
+        "children": [
+          {
+            "label": "Theyazin",
+            "children": []
+          },
+          {
+            "label": "bin",
+            "children": []
+          },
+          {
+            "label": "Haitham",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Theyazin bin Haitham"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Council",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "Oman",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Council of Oman"
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Council",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "State",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Council of State"
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "Consultative",
+            "children": []
+          },
+          {
+            "label": "Assembly",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Consultative Assembly"
+        ]
+      },
+      {
+        "label": "azd_tribe_migration",
+        "children": [
+          {
+            "label": "130",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "130"
+        ]
+      },
+      {
+        "label": "portuguese_rule",
+        "children": [
+          {
+            "label": "1507",
+            "children": []
+          },
+          {
+            "label": "1656",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1507–1656"
+        ]
+      },
+      {
+        "label": "omani_empire",
+        "children": [
+          {
+            "label": "1696",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1696"
+        ]
+      },
+      {
+        "label": "muscat_and_oman",
+        "children": [
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "January",
+            "children": []
+          },
+          {
+            "label": "1856",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "8 January 1856"
+        ]
+      },
+      {
+        "label": "basic_statute",
+        "children": [
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "November",
+            "children": []
+          },
+          {
+            "label": "1996",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "6 November 1996"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "315",
+            "children": []
+          },
+          {
+            "label": "331",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "121",
+            "children": []
+          },
+          {
+            "label": "750",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "69th",
+            "children": []
+          },
+          {
+            "label": "231",
+            "children": []
+          },
+          {
+            "label": "16",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "76th",
+            "children": []
+          },
+          {
+            "label": "104",
+            "children": []
+          },
+          {
+            "label": "35",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "70th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "315,331 km 2 (121,750 sq mi) ( 69th )",
+          "$231.16 billion ( 76th )",
+          "$104.35 billion ( 70th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "negligible"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "494",
+            "children": []
+          },
+          {
+            "label": "691",
+            "children": []
+          },
+          {
+            "label": "122nd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "5,494,691 ( 122nd )"
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "773",
+            "children": []
+          },
+          {
+            "label": "479",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2,773,479"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "15",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "38",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "177th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "15/km 2 (38.8/sq mi) ( 177th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "42",
+            "children": []
+          },
+          {
+            "label": "010",
+            "children": []
+          },
+          {
+            "label": "53rd",
+            "children": []
+          },
+          {
+            "label": "18",
+            "children": []
+          },
+          {
+            "label": "097",
+            "children": []
+          },
+          {
+            "label": "55th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$42,010 ( 53rd )",
+          "$18,097 ( 55th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "30",
+            "children": []
+          },
+          {
+            "label": "75",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "30.75 medium inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "858",
+            "children": []
+          },
+          {
+            "label": "very",
+            "children": []
+          },
+          {
+            "label": "high",
+            "children": []
+          },
+          {
+            "label": "50th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.858 very high ( 50th )"
+        ]
+      }
+    ]
+  }
+}

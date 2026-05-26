@@ -1,0 +1,236 @@
+{
+  "country_name": "Iraq",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Baghdad",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Arabic Kurdish",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognised_regional_languages",
+        "children": [
+          {
+            "label": "Assyrian Armenian Turkmen",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "75–80% Arabs 15–20% Kurds 5–10% Assyrians , Turkmen , Jews , Persians , Yazidis , Mandaeans , and others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "90–95% Islam ( official ) 61% Shia 35% Sunni 5–10% Christianity , Mandaeism , Yazidism , Judaism , Yarsanism , irreligion and others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "speaker",
+        "children": [
+          {
+            "label": "Haibat al-Halbousi",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Council of Representatives",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Federation Council",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "Council of Representatives",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "sumer",
+        "children": [
+          {
+            "label": "c. 3300 BC",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "akkadian_empire",
+        "children": [
+          {
+            "label": "c. 2334 BC",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "babylonia",
+        "children": [
+          {
+            "label": "c. 1890 BC",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic_declared",
+        "children": [
+          {
+            "label": "14 July 1958",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "15 October 2005",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "438,317 km 2 (169,235 sq mi) ( 58th )",
+            "children": []
+          },
+          {
+            "label": "$690.090 billion ( 44th )",
+            "children": []
+          },
+          {
+            "label": "$258.020 billion ( 51st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "4.93 (as of 2024)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "46,118,793 ( 34th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "82.7/km 2 (214.2/sq mi) ( 125th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$15,180 ( 110th )",
+            "children": []
+          },
+          {
+            "label": "$5,670 ( 112th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "29.5 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.712 high ( 122nd )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,491 @@
+{
+  "country_name": "Sweden",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Stockholm",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Stockholm"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Swedish",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Swedish"
+        ]
+      },
+      {
+        "label": "national_minority_languages",
+        "children": [
+          {
+            "label": "S",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "Finnish",
+            "children": []
+          },
+          {
+            "label": "Me",
+            "children": []
+          },
+          {
+            "label": "nkieli",
+            "children": []
+          },
+          {
+            "label": "Romani",
+            "children": []
+          },
+          {
+            "label": "Yiddish",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Sámi Finnish Meänkieli Romani Yiddish"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "parliamentary",
+            "children": []
+          },
+          {
+            "label": "constitutional",
+            "children": []
+          },
+          {
+            "label": "monarchy",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary parliamentary constitutional monarchy"
+        ]
+      },
+      {
+        "label": "monarch",
+        "children": [
+          {
+            "label": "Carl",
+            "children": []
+          },
+          {
+            "label": "XVI",
+            "children": []
+          },
+          {
+            "label": "Gustaf",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Carl XVI Gustaf"
+        ]
+      },
+      {
+        "label": "riksdag_speaker",
+        "children": [
+          {
+            "label": "Andreas",
+            "children": []
+          },
+          {
+            "label": "Norl",
+            "children": []
+          },
+          {
+            "label": "n",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Andreas Norlén"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Riksdag",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Riksdag"
+        ]
+      },
+      {
+        "label": "part_of_the_kalmar_union",
+        "children": [
+          {
+            "label": "17",
+            "children": []
+          },
+          {
+            "label": "June",
+            "children": []
+          },
+          {
+            "label": "1397",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "June",
+            "children": []
+          },
+          {
+            "label": "1523",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "17 June 1397 – 6 June 1523"
+        ]
+      },
+      {
+        "label": "swedish_empire",
+        "children": [
+          {
+            "label": "1611",
+            "children": []
+          },
+          {
+            "label": "1721",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1611–1721"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "450",
+            "children": []
+          },
+          {
+            "label": "295",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "173",
+            "children": []
+          },
+          {
+            "label": "860",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "55th",
+            "children": []
+          },
+          {
+            "label": "799",
+            "children": []
+          },
+          {
+            "label": "68",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "41st",
+            "children": []
+          },
+          {
+            "label": "620",
+            "children": []
+          },
+          {
+            "label": "30",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "24th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "450,295 km 2 (173,860 sq mi) ( 55th )",
+          "$799.68 billion ( 41st )",
+          "$620.30 billion ( 24th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "97",
+            "children": []
+          },
+          {
+            "label": "2022",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "8.97 (2022)"
+        ]
+      },
+      {
+        "label": "october_estimate",
+        "children": [
+          {
+            "label": "10",
+            "children": []
+          },
+          {
+            "label": "610",
+            "children": []
+          },
+          {
+            "label": "485",
+            "children": []
+          },
+          {
+            "label": "90th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "10,610,485 ( 90th )"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "25",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "64",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "198th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "25/km 2 (64.7/sq mi) ( 198th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "74",
+            "children": []
+          },
+          {
+            "label": "900",
+            "children": []
+          },
+          {
+            "label": "17th",
+            "children": []
+          },
+          {
+            "label": "58",
+            "children": []
+          },
+          {
+            "label": "100",
+            "children": []
+          },
+          {
+            "label": "14th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$74,900 ( 17th )",
+          "$58,100 ( 14th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "27",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "low",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "27.6 low inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "959",
+            "children": []
+          },
+          {
+            "label": "very",
+            "children": []
+          },
+          {
+            "label": "high",
+            "children": []
+          },
+          {
+            "label": "5th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.959 very high ( 5th )"
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "CEST",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "UTC +2 ( CEST )"
+        ]
+      }
+    ]
+  }
+}

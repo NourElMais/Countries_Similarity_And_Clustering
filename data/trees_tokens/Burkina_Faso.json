@@ -1,0 +1,751 @@
+{
+  "country_name": "Burkina Faso",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Ouagadougou",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Ouagadougou"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Moor",
+            "children": []
+          },
+          {
+            "label": "Dyula",
+            "children": []
+          },
+          {
+            "label": "and",
+            "children": []
+          },
+          {
+            "label": "Fula",
+            "children": []
+          },
+          {
+            "label": "alongside",
+            "children": []
+          },
+          {
+            "label": "any",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "languages",
+            "children": []
+          },
+          {
+            "label": "so",
+            "children": []
+          },
+          {
+            "label": "recognized",
+            "children": []
+          },
+          {
+            "label": "by",
+            "children": []
+          },
+          {
+            "label": "law",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Mooré , Dyula and Fula , alongside any other languages so recognized by law"
+        ]
+      },
+      {
+        "label": "working_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          },
+          {
+            "label": "French",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "English French"
+        ]
+      },
+      {
+        "label": "ethnic_groups_est",
+        "children": [
+          {
+            "label": "53",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "Mossi",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "Fula",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "Gurunsi",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "or",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "clarification",
+            "children": []
+          },
+          {
+            "label": "needed",
+            "children": []
+          },
+          {
+            "label": "Bissa",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Gurma",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "Bobo",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Senufo",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Lobi",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "Tuareg",
+            "children": []
+          },
+          {
+            "label": "and",
+            "children": []
+          },
+          {
+            "label": "Bella",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "53.7% Mossi 6.8% Fula 5.9% Gurunsi 5.4% or 1.5% [ clarification needed ] Bissa 5.2% Gurma 3.4% Bobo 2.2% Senufo 1.5% Lobi 0.1% Tuareg and Bella"
+        ]
+      },
+      {
+        "label": "religion_census",
+        "children": [
+          {
+            "label": "63",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "26",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "20",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "Catholicism",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Protestantism",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "Animism",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "irreligion",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "63.8% Islam 26.3% Christianity 20.1% Catholicism 6.2% Protestantism 9% Animism 0.7% irreligion"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "semi",
+            "children": []
+          },
+          {
+            "label": "presidential",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          },
+          {
+            "label": "under",
+            "children": []
+          },
+          {
+            "label": "a",
+            "children": []
+          },
+          {
+            "label": "military",
+            "children": []
+          },
+          {
+            "label": "junta",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary semi-presidential republic under a military junta"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National",
+            "children": []
+          },
+          {
+            "label": "Assembly",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "National Assembly"
+        ]
+      },
+      {
+        "label": "republic_of_upper_volta_proclaimed",
+        "children": [
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "December",
+            "children": []
+          },
+          {
+            "label": "1958",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "11 December 1958"
+        ]
+      },
+      {
+        "label": "upper_voltan_coup_detat",
+        "children": [
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "January",
+            "children": []
+          },
+          {
+            "label": "1966",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "3 January 1966"
+        ]
+      },
+      {
+        "label": "burkina_faso_uprising",
+        "children": [
+          {
+            "label": "28",
+            "children": []
+          },
+          {
+            "label": "October",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "November",
+            "children": []
+          },
+          {
+            "label": "2014",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "28 October – 3 November 2014"
+        ]
+      },
+      {
+        "label": "jan_burkina_faso_coup_detat",
+        "children": [
+          {
+            "label": "23",
+            "children": []
+          },
+          {
+            "label": "24",
+            "children": []
+          },
+          {
+            "label": "January",
+            "children": []
+          },
+          {
+            "label": "2022",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "23–24 January 2022"
+        ]
+      },
+      {
+        "label": "sep_burkina_faso_coup_detat",
+        "children": [
+          {
+            "label": "30",
+            "children": []
+          },
+          {
+            "label": "September",
+            "children": []
+          },
+          {
+            "label": "2022",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "30 September 2022"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "274",
+            "children": []
+          },
+          {
+            "label": "223",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "105",
+            "children": []
+          },
+          {
+            "label": "878",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "74th",
+            "children": []
+          },
+          {
+            "label": "72",
+            "children": []
+          },
+          {
+            "label": "820",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "114th",
+            "children": []
+          },
+          {
+            "label": "27",
+            "children": []
+          },
+          {
+            "label": "06",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "114th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "274,223 km 2 (105,878 sq mi) ( 74th )",
+          "$72.820 billion ( 114th )",
+          "$27.06 billion ( 114th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "148",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.148%"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "22",
+            "children": []
+          },
+          {
+            "label": "489",
+            "children": []
+          },
+          {
+            "label": "126",
+            "children": []
+          },
+          {
+            "label": "58th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "22,489,126 ( 58th )"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "86",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "222",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "126th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "86/km 2 (222.7/sq mi) ( 126th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "980",
+            "children": []
+          },
+          {
+            "label": "172nd",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "110",
+            "children": []
+          },
+          {
+            "label": "166th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$2,980 ( 172nd )",
+          "$1,110 ( 166th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "37",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "37.4 medium inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "459",
+            "children": []
+          },
+          {
+            "label": "low",
+            "children": []
+          },
+          {
+            "label": "186th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.459 low ( 186th )"
+        ]
+      }
+    ]
+  }
+}

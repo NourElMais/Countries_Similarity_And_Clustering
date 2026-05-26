@@ -1,0 +1,227 @@
+{
+  "country_name": "Lithuania",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Vilnius",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Lithuanian",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "82.3% Lithuanians 6.2% Poles 5.0% Russians 2.2% Ukrainians 2.1% Belarusians 2.2% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "79.4% Christianity 74.2% Catholicism 5.2% other Christian 6.1% no religion 0.8% others 13.7% no answer",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary semi-presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "seimas_speaker",
+        "children": [
+          {
+            "label": "Juozas Olekas",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Seimas",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "first_mentioned",
+        "children": [
+          {
+            "label": "9 March 1009",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "grand_duchy",
+        "children": [
+          {
+            "label": "1236",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "coronation_of_mindaugas",
+        "children": [
+          {
+            "label": "6 July 1253",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "union_with_poland",
+        "children": [
+          {
+            "label": "2 February 1386",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "commonwealth_created",
+        "children": [
+          {
+            "label": "1 July 1569",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "partitioned",
+        "children": [
+          {
+            "label": "24 October 1795",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "65,300 km 2 (25,200 sq mi) ( 121st )",
+            "children": []
+          },
+          {
+            "label": "$165.23 billion ( 88th )",
+            "children": []
+          },
+          {
+            "label": "$95.27 billion ( 78th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1.98 (2015)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "2,897,430 ( 137th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "46/km 2 (119.1/sq mi) ( 174th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$57,201 ( 39th )",
+            "children": []
+          },
+          {
+            "label": "$32,982 ( 40th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "35.7 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.895 very high ( 39th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +3 ( EEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

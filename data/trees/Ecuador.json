@@ -1,0 +1,245 @@
+{
+  "country_name": "Ecuador",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Quito",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Guayaquil",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Spanish",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognized_regional_languages",
+        "children": [
+          {
+            "label": "Kichwa , Shuar and others \"are in official use for indigenous peoples\"",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "77.47% Mestizo (mixed White & Indigenous ) 7.70% Montubio (coastal Mestizo ) 7.69% Indigenous 4.81% Black 2.21% White 0.12% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "89.3% Christianity 68.2% Catholic 18% Evangelical 3.1% other 8.9% no religion 2% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_national_assembly",
+        "children": [
+          {
+            "label": "Niels Olsen Peet",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "declared",
+        "children": [
+          {
+            "label": "10 August 1809",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "from_spain",
+        "children": [
+          {
+            "label": "24 May 1822",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "from_gran_colombia",
+        "children": [
+          {
+            "label": "13 May 1830",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognized_by_spain",
+        "children": [
+          {
+            "label": "16 February 1840",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "liberal_revolution",
+        "children": [
+          {
+            "label": "5 June 1895",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "28 September 2008",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "283,561 km 2 (109,484 sq mi) ( 73rd )",
+            "children": []
+          },
+          {
+            "label": "$304.230 billion ( 66th )",
+            "children": []
+          },
+          {
+            "label": "$130.530 billion ( 63rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "excluding_the_galapagos_islands",
+        "children": [
+          {
+            "label": "276,841 km 2 (106,889 sq mi)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "17,483,326",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "16,938,986 ( 73rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "69/km 2 (178.7/sq mi) ( 148th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$16,180 ( 109th )",
+            "children": []
+          },
+          {
+            "label": "$7,210 ( 95th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "45.2 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.777 high ( 88th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "country_name": "Madagascar",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Antananarivo",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Malagasy French",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "26% Merina 15% Betsimisaraka 12% Betsileo 7% Tsimihety 6% Sakalava 5% Antaisaka 5% Antandroy 24% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "84.7% Christianity 45.8% Protestantism 38.1% Catholicism 0.8% other Christian 7.3% no religion 4.7% traditional faiths 3.1% Islam 0.3% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary semi-presidential republic under a transitional government",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate (suspended)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic_proclaimed",
+        "children": [
+          {
+            "label": "14 October 1958",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "referendum",
+        "children": [
+          {
+            "label": "21 December 1975",
+            "children": []
+          },
+          {
+            "label": "17 November 2010",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "socialist_state",
+        "children": [
+          {
+            "label": "30 December 1975 – 12 January 1992",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "third_republic",
+        "children": [
+          {
+            "label": "12 January 1992 – 11 December 2010",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "11 December 2010",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "malagasy_protests",
+        "children": [
+          {
+            "label": "25 September – 14 October 2025",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "coup_detat",
+        "children": [
+          {
+            "label": "12–14 October 2025",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "592,796 km 2 (228,880 sq mi) ( 46th )",
+            "children": []
+          },
+          {
+            "label": "$68.110 billion ( 117th )",
+            "children": []
+          },
+          {
+            "label": "$21.090 billion ( 139th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "5,501 km 2 (2,124 sq mi)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.9%",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "31,964,956 ( 49th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "55/km 2 (142.4/sq mi) ( 164th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2026 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$2,110 ( 182nd )",
+            "children": []
+          },
+          {
+            "label": "$652 ( 188th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2026 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "42.6 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.487 low ( 183rd )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "country_name": "Ghana",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Accra",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "governmentsponsored_languages",
+        "children": [
+          {
+            "label": "Twi Fante Ewe Dagaare Dagbanli Adangme Ga Gonja Kasem Nzema",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "working_languages",
+        "children": [
+          {
+            "label": "English French Hindi Arabic Ghanaian English Ghanaian Pidgin English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "45.7% Akan 18.5% Mole-Dagbon 12.8% Ewe 7.1% Ga-Adangbe 6.4% Gurma 3.2% Guan 2.7% Gurunsi 2.0% Mande 1.6% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "71.3% Christianity 19.9% Islam 3.2% traditional faiths 1.1% irreligion 4.5% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "vicepresident",
+        "children": [
+          {
+            "label": "Jane Naana Opoku-Agyemang",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "speaker_of_parliament",
+        "children": [
+          {
+            "label": "Alban Bagbin",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Justice Paul Baffoe-Bonnie",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "dominion",
+        "children": [
+          {
+            "label": "6 March 1957",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic",
+        "children": [
+          {
+            "label": "1 July 1960",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "240,000 km 2 (93,000 sq mi) ( 80th )",
+            "children": []
+          },
+          {
+            "label": "$295.12 billion ( 68th )",
+            "children": []
+          },
+          {
+            "label": "$88.033 billion ( 79th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "4.61 (11,000 km 2 ; 4,247 mi 2 )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "35,039,451 ( 46th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "151/km 2 (391.1/sq mi) ( 90th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$8,042 ( 132nd )",
+            "children": []
+          },
+          {
+            "label": "$2,520 ( 143rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "44 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.628 medium ( 143rd )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

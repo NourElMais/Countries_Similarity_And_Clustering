@@ -1,0 +1,249 @@
+{
+  "country_name": "Ukraine",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Kyiv",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_language_and_national_language",
+        "children": [
+          {
+            "label": "Ukrainian",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "78% Ukrainians 17% Russians 4.9% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "87.3% Christianity 11.0% no religion 0.8% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary semi-presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Verkhovna Rada",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "kievan_rus",
+        "children": [
+          {
+            "label": "882",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "galiciavolhynia",
+        "children": [
+          {
+            "label": "1199",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "zaporozhian_sich",
+        "children": [
+          {
+            "label": "1552",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "cossack_hetmanate",
+        "children": [
+          {
+            "label": "18 August 1649",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "peoples_republic",
+        "children": [
+          {
+            "label": "20 November 1917",
+            "children": []
+          },
+          {
+            "label": "14 December 1918",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "second_hetmanate",
+        "children": [
+          {
+            "label": "29 April 1918",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "soviet_republic",
+        "children": [
+          {
+            "label": "10 March 1919",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "un_membership",
+        "children": [
+          {
+            "label": "24 October 1945",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "28 June 1996",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "603,628 km 2 (233,062 sq mi) ( 45th )",
+            "children": []
+          },
+          {
+            "label": "$690.059 billion ( 45th )",
+            "children": []
+          },
+          {
+            "label": "$205.742 billion ( 58th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "3.8",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "april_estimate",
+        "children": [
+          {
+            "label": "32,862,000 ( 46th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "54.4/km 2 (140.9/sq mi) ( 156th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$20,999 ( 89th )",
+            "children": []
+          },
+          {
+            "label": "$6,261 ( 112th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "25.6 low inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.779 high ( 87th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +3 ( EEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

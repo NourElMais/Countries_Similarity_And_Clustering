@@ -1,0 +1,586 @@
+{
+  "country_name": "Canada",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Ottawa",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Ottawa"
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Toronto",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Toronto"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          },
+          {
+            "label": "French",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "English French"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal",
+            "children": []
+          },
+          {
+            "label": "parliamentary",
+            "children": []
+          },
+          {
+            "label": "constitutional",
+            "children": []
+          },
+          {
+            "label": "monarchy",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Federal parliamentary constitutional monarchy"
+        ]
+      },
+      {
+        "label": "monarch",
+        "children": [
+          {
+            "label": "Charles",
+            "children": []
+          },
+          {
+            "label": "III",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Charles III"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Parliament"
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Senate"
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "House",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "Commons",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "House of Commons"
+        ]
+      },
+      {
+        "label": "balfour_declaration",
+        "children": [
+          {
+            "label": "November",
+            "children": []
+          },
+          {
+            "label": "15",
+            "children": []
+          },
+          {
+            "label": "1926",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "November 15, 1926"
+        ]
+      },
+      {
+        "label": "statute_of_westminster",
+        "children": [
+          {
+            "label": "December",
+            "children": []
+          },
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "1931",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "December 11, 1931"
+        ]
+      },
+      {
+        "label": "patriation",
+        "children": [
+          {
+            "label": "April",
+            "children": []
+          },
+          {
+            "label": "17",
+            "children": []
+          },
+          {
+            "label": "1982",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "April 17, 1982"
+        ]
+      },
+      {
+        "label": "total_area",
+        "children": [
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "984",
+            "children": []
+          },
+          {
+            "label": "670",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "855",
+            "children": []
+          },
+          {
+            "label": "100",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "2nd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "9,984,670 km 2 (3,855,100 sq mi) ( 2nd )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "76",
+            "children": []
+          },
+          {
+            "label": "2015",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "11.76 (2015)"
+        ]
+      },
+      {
+        "label": "total_land_area",
+        "children": [
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "093",
+            "children": []
+          },
+          {
+            "label": "507",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "511",
+            "children": []
+          },
+          {
+            "label": "023",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "9,093,507 km 2 (3,511,023 sq mi)"
+        ]
+      },
+      {
+        "label": "q4_estimate",
+        "children": [
+          {
+            "label": "41",
+            "children": []
+          },
+          {
+            "label": "575",
+            "children": []
+          },
+          {
+            "label": "585",
+            "children": []
+          },
+          {
+            "label": "37th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "41,575,585 ( 37th )"
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "36",
+            "children": []
+          },
+          {
+            "label": "991",
+            "children": []
+          },
+          {
+            "label": "981",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "36,991,981"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "10",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "230th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "4.2/km 2 (10.9/sq mi) ( 230th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "723",
+            "children": []
+          },
+          {
+            "label": "trillion",
+            "children": []
+          },
+          {
+            "label": "16th",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "284",
+            "children": []
+          },
+          {
+            "label": "trillion",
+            "children": []
+          },
+          {
+            "label": "10th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$2.723 trillion ( 16th )",
+          "$2.284 trillion ( 10th )"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "65",
+            "children": []
+          },
+          {
+            "label": "500",
+            "children": []
+          },
+          {
+            "label": "30th",
+            "children": []
+          },
+          {
+            "label": "54",
+            "children": []
+          },
+          {
+            "label": "935",
+            "children": []
+          },
+          {
+            "label": "23rd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$65,500 ( 30th )",
+          "$54,935 ( 23rd )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "29",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "low",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "29.2 low inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "939",
+            "children": []
+          },
+          {
+            "label": "very",
+            "children": []
+          },
+          {
+            "label": "high",
+            "children": []
+          },
+          {
+            "label": "16th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.939 very high ( 16th )"
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "to",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "UTC −2.5 to −7"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "country_name": "San Marino",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "City of San Marino",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_settlement",
+        "children": [
+          {
+            "label": "Dogana 43°58′53′′N 12°29′22′′E / 43.98139°N 12.48944°E / 43.98139; 12.48944",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Italian",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "other_languages",
+        "children": [
+          {
+            "label": "Romagnol",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "90.3% Catholicism (2022) 7.5% no religion 1.1% Other Christian denominations (2022) 0.1% Judaism 0.46% Islam (2015) 0.34% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary diarchic directorial republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "captains_regent",
+        "children": [
+          {
+            "label": "Matteo Rossi Lorenzo Bugli",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "secretary_of_state_for_foreign_and_political_affairs",
+        "children": [
+          {
+            "label": "Luca Beccari",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Grand and General Council",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "from_the_papal_states",
+        "children": [
+          {
+            "label": "1291",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "constitution",
+        "children": [
+          {
+            "label": "8 October 1600 (Statutes) 8 July 1974 (Declaration of Citizen Rights)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "61.19 km 2 (23.63 sq mi) ( 191st )",
+            "children": []
+          },
+          {
+            "label": "$2.978 billion ( 176th )",
+            "children": []
+          },
+          {
+            "label": "$2.034 billion ( 171st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.0059%",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "34,172 ( 191st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "579/km 2 (1,499.6/sq mi) ( 24th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2024 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$86,989 ( 12th )",
+            "children": []
+          },
+          {
+            "label": "$59,405 ( 12th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2024 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.915 very high ( 29th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +02 ( CEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

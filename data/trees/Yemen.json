@@ -1,0 +1,227 @@
+{
+  "country_name": "Yemen",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Sanaa",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government_seat",
+        "children": [
+          {
+            "label": "Aden",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_language_and_national_language",
+        "children": [
+          {
+            "label": "Arabic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "92.8% Arabs 3.7% Somalis 1.1% Afro-Arabs 1.0% Indo - Pakistani 1.4% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "~99.1% Islam ( official ) 65% Sunni 35% Zaydi ~0.9% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary semi-presidential republic under a provisional government",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_presidential_leadership_council",
+        "children": [
+          {
+            "label": "Rashad al-Alimi",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_house_of_representatives",
+        "children": [
+          {
+            "label": "Sultan al-Barakani",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "speaker_of_the_shura_council",
+        "children": [
+          {
+            "label": "Ahmed Obaid Bin Dagher",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Shura Council",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "House of Representatives",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "unification",
+        "children": [
+          {
+            "label": "22 May 1990",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "16 May 1991",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "455,503 km 2 (175,871 sq mi) ( 54th )",
+            "children": []
+          },
+          {
+            "label": "$69.960 billion ( 117th )",
+            "children": []
+          },
+          {
+            "label": "$17.400 billion ( 135th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "Negligible",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "32,684,503 ( 48th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "71.8/km 2 (186.0/sq mi) ( 143rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$1,670 ( 183rd )",
+            "children": []
+          },
+          {
+            "label": "$416 ( 190th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "36.7 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.470 low ( 184th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,914 @@
+{
+  "country_name": "United States",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Washington",
+            "children": []
+          },
+          {
+            "label": "D",
+            "children": []
+          },
+          {
+            "label": "C",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Washington, D.C."
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "New",
+            "children": []
+          },
+          {
+            "label": "York",
+            "children": []
+          },
+          {
+            "label": "City",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "New York City"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "English"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "By",
+            "children": []
+          },
+          {
+            "label": "race",
+            "children": []
+          },
+          {
+            "label": "61",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "White",
+            "children": []
+          },
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "Black",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "Asian",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "Native",
+            "children": []
+          },
+          {
+            "label": "American",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Pacific",
+            "children": []
+          },
+          {
+            "label": "Islander",
+            "children": []
+          },
+          {
+            "label": "10",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "two",
+            "children": []
+          },
+          {
+            "label": "or",
+            "children": []
+          },
+          {
+            "label": "more",
+            "children": []
+          },
+          {
+            "label": "races",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "By",
+            "children": []
+          },
+          {
+            "label": "origin",
+            "children": []
+          },
+          {
+            "label": "81",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "non",
+            "children": []
+          },
+          {
+            "label": "Hispanic",
+            "children": []
+          },
+          {
+            "label": "or",
+            "children": []
+          },
+          {
+            "label": "Latino",
+            "children": []
+          },
+          {
+            "label": "18",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "Hispanic",
+            "children": []
+          },
+          {
+            "label": "or",
+            "children": []
+          },
+          {
+            "label": "Latino",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "By race: 61.6% White 12.4% Black 6% Asian 1.1% Native American 0.2% Pacific Islander 10.2% two or more races 8.4% other By origin: 81.3% non- Hispanic or Latino 18.7% Hispanic or Latino"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "65",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "32",
+            "children": []
+          },
+          {
+            "label": "Protestantism",
+            "children": []
+          },
+          {
+            "label": "20",
+            "children": []
+          },
+          {
+            "label": "Catholicism",
+            "children": []
+          },
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "Christian",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "Mormonism",
+            "children": []
+          },
+          {
+            "label": "24",
+            "children": []
+          },
+          {
+            "label": "unaffiliated",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Judaism",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "religion",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "unanswered",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "65% Christianity 32% Protestantism 20% Catholicism 12% other Christian 1% Mormonism 24% unaffiliated 2% Judaism 6% other religion 3% unanswered"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal",
+            "children": []
+          },
+          {
+            "label": "presidential",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Federal presidential republic"
+        ]
+      },
+      {
+        "label": "house_speaker",
+        "children": [
+          {
+            "label": "Mike",
+            "children": []
+          },
+          {
+            "label": "Johnson",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Mike Johnson"
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "John",
+            "children": []
+          },
+          {
+            "label": "Roberts",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "John Roberts"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Congress",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Congress"
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Senate"
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "House",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "Representatives",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "House of Representatives"
+        ]
+      },
+      {
+        "label": "declaration",
+        "children": [
+          {
+            "label": "July",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "1776",
+            "children": []
+          },
+          {
+            "label": "249",
+            "children": []
+          },
+          {
+            "label": "years",
+            "children": []
+          },
+          {
+            "label": "ago",
+            "children": []
+          },
+          {
+            "label": "1776",
+            "children": []
+          },
+          {
+            "label": "07",
+            "children": []
+          },
+          {
+            "label": "04",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "July 4, 1776 ; 249 years ago ( 1776-07-04 )"
+        ]
+      },
+      {
+        "label": "recognition",
+        "children": [
+          {
+            "label": "September",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "1783",
+            "children": []
+          },
+          {
+            "label": "1783",
+            "children": []
+          },
+          {
+            "label": "09",
+            "children": []
+          },
+          {
+            "label": "03",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "September 3, 1783 ( 1783-09-03 )"
+        ]
+      },
+      {
+        "label": "constitution",
+        "children": [
+          {
+            "label": "March",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "1789",
+            "children": []
+          },
+          {
+            "label": "1789",
+            "children": []
+          },
+          {
+            "label": "03",
+            "children": []
+          },
+          {
+            "label": "04",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "March 4, 1789 ( 1789-03-04 )"
+        ]
+      },
+      {
+        "label": "total_area",
+        "children": [
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "796",
+            "children": []
+          },
+          {
+            "label": "742",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "833",
+            "children": []
+          },
+          {
+            "label": "520",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "3rd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "3,796,742 sq mi (9,833,520 km 2 ) ( 3rd )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "2010",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "7.0 (2010)"
+        ]
+      },
+      {
+        "label": "land_area",
+        "children": [
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "531",
+            "children": []
+          },
+          {
+            "label": "905",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "147",
+            "children": []
+          },
+          {
+            "label": "590",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "3rd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "3,531,905 sq mi (9,147,590 km 2 ) (3rd)"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "341",
+            "children": []
+          },
+          {
+            "label": "784",
+            "children": []
+          },
+          {
+            "label": "857",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "341,784,857"
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "331",
+            "children": []
+          },
+          {
+            "label": "449",
+            "children": []
+          },
+          {
+            "label": "281",
+            "children": []
+          },
+          {
+            "label": "3rd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "331,449,281 ( 3rd )"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "96",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "37",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "180th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "96.8/sq mi (37.4/km 2 ) ( 180th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "30",
+            "children": []
+          },
+          {
+            "label": "616",
+            "children": []
+          },
+          {
+            "label": "trillion",
+            "children": []
+          },
+          {
+            "label": "2nd",
+            "children": []
+          },
+          {
+            "label": "30",
+            "children": []
+          },
+          {
+            "label": "616",
+            "children": []
+          },
+          {
+            "label": "trillion",
+            "children": []
+          },
+          {
+            "label": "1st",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$30.616 trillion ( 2nd )",
+          "$30.616 trillion ( 1st )"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "89",
+            "children": []
+          },
+          {
+            "label": "599",
+            "children": []
+          },
+          {
+            "label": "10th",
+            "children": []
+          },
+          {
+            "label": "89",
+            "children": []
+          },
+          {
+            "label": "599",
+            "children": []
+          },
+          {
+            "label": "8th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$89,599 ( 10th )",
+          "$89,599 ( 8th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "41",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "41.8 medium inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "938",
+            "children": []
+          },
+          {
+            "label": "very",
+            "children": []
+          },
+          {
+            "label": "high",
+            "children": []
+          },
+          {
+            "label": "17th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.938 very high ( 17th )"
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "to",
+            "children": []
+          },
+          {
+            "label": "10",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "UTC −4 to −10"
+        ]
+      }
+    ]
+  }
+}

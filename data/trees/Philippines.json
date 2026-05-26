@@ -1,0 +1,290 @@
+{
+  "country_name": "Philippines",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Manila ( de jure ) Metro Manila ( de facto )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Quezon City",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Filipino English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognized_national_languages",
+        "children": [
+          {
+            "label": "Filipino",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognized_regional_languages",
+        "children": [
+          {
+            "label": "19 languages",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "national_sign_language",
+        "children": [
+          {
+            "label": "Filipino Sign Language",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "other_recognized_languages",
+        "children": [
+          {
+            "label": "Spanish and Arabic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "26.0% Tagalog 14.3% Bisaya 8.0% Ilocano 8.0% Cebuano 7.9% Ilonggo 6.5% Bicolano 20.3% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "85.3% Christianity 78.8% Catholicism 6.5% other Christian 6.4% Islam 8.2% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "senate_president",
+        "children": [
+          {
+            "label": "Tito Sotto",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "house_speaker",
+        "children": [
+          {
+            "label": "Bojie Dy",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Alexander Gesmundo",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Congress",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "House of Representatives",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "declaration",
+        "children": [
+          {
+            "label": "June 12, 1898",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "cession",
+        "children": [
+          {
+            "label": "April 11, 1899",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "selfgovernment",
+        "children": [
+          {
+            "label": "November 15, 1935",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognized",
+        "children": [
+          {
+            "label": "July 4, 1946",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "constitution",
+        "children": [
+          {
+            "label": "February 2, 1987",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "300,000 km 2 (120,000 sq mi) ( 72nd )",
+            "children": []
+          },
+          {
+            "label": "$1.488 trillion ( 30th )",
+            "children": []
+          },
+          {
+            "label": "$497.05 billion ( 32nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.61 (inland waters)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "112,729,484",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "363.45/km 2 (941.3/sq mi) ( 34th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$12,930 ( 114th )",
+            "children": []
+          },
+          {
+            "label": "$4,350 ( 125th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "39.3 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.720 high ( 117th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "country_name": "Thailand",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Bangkok",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Thai",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "other_languages",
+        "children": [
+          {
+            "label": "Isan Northern Thai Southern Thai Karen Pattani Malay Bangkok Malay Teochew Hokkien",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "80% Thai 37% Central Thai 25% Isan 8% Northern Thai 8% Southern Thai 2% Western Thai 12% Thai Chinese 4% Northern Khmer 4% Thai Malays",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion_census",
+        "children": [
+          {
+            "label": "93.46% Buddhism 5.37% Islam 1.13% Christianity 0.03% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary constitutional monarchy",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "monarch",
+        "children": [
+          {
+            "label": "Vajiralongkorn (Rama X)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "House of Representatives",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "constitutional_monarchy",
+        "children": [
+          {
+            "label": "24 June 1932",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "6 April 2017",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "513,120 km 2 (198,120 sq mi) ( 50th )",
+            "children": []
+          },
+          {
+            "label": "$1.853 trillion ( 23rd )",
+            "children": []
+          },
+          {
+            "label": "$558.573 billion ( 31rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.4 (2,230 km 2 )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "65,975,198 ( 22nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "64,785,909 ( 21st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "132.1/km 2 (342.1/sq mi) ( 88th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$26,358 ( 75th )",
+            "children": []
+          },
+          {
+            "label": "$7,942 ( 97th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "33.5 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.798 high ( 76th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

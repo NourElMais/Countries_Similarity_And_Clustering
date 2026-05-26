@@ -1,0 +1,236 @@
+{
+  "country_name": "China",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Beijing",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city_by_municipal_population",
+        "children": [
+          {
+            "label": "Chongqing",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city_by_urban_population",
+        "children": [
+          {
+            "label": "Shanghai",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Standard Chinese (de facto)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_script",
+        "children": [
+          {
+            "label": "Simplified Chinese ( Mainland ), Traditional Chinese ( Hong Kong , Macau )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "91.11% Han Chinese 1.39% Zhuang 0.84% Uyghur 0.81% Hui 0.79% Miao 0.74% Manchu 0.70% Yi 0.68% Tujia 0.50% Tibetan 2.44% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary communist state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ccp_general_secretary_and_president",
+        "children": [
+          {
+            "label": "Xi Jinping",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "premier",
+        "children": [
+          {
+            "label": "Li Qiang",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "congress_chairman",
+        "children": [
+          {
+            "label": "Zhao Leji",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "cppcc_chairman",
+        "children": [
+          {
+            "label": "Wang Huning",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National People's Congress",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "establishment_of_the_republic_of_china",
+        "children": [
+          {
+            "label": "1 January 1912",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "proclamation_of_the_peoples_republic",
+        "children": [
+          {
+            "label": "1 October 1949",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "4 December 1982",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "9,596,961 km 2 (3,705,407 sq mi) ( 3rd/4th )",
+            "children": []
+          },
+          {
+            "label": "$41.016 trillion ( 1st )",
+            "children": []
+          },
+          {
+            "label": "$19.399 trillion ( 2nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "2.8",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "1,404,890,000 ( 2nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "146/km 2 (378.1/sq mi) ( 83rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$29,191 ( 74th )",
+            "children": []
+          },
+          {
+            "label": "$13,806 ( 75th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "36.0 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.797 high ( 78th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

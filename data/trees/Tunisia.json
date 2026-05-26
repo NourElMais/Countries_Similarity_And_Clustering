@@ -1,0 +1,218 @@
+{
+  "country_name": "Tunisia",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Tunis",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Arabic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "local_vernacular",
+        "children": [
+          {
+            "label": "Tunisian Arabic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "foreign_languages",
+        "children": [
+          {
+            "label": "French and English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "98% Arabs 1% Berbers 1% Jews and others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "99% Sunni Islam 1% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "National Council of Regions and Districts",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "Assembly of the Representatives of the People",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ancient_carthage",
+        "children": [
+          {
+            "label": "814 BC",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "beylik_of_tunis",
+        "children": [
+          {
+            "label": "15 July 1705",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic_declaration",
+        "children": [
+          {
+            "label": "25 July 1957",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "163,610 km 2 (63,170 sq mi) ( 91st )",
+            "children": []
+          },
+          {
+            "label": "$183.73 billion ( 84th )",
+            "children": []
+          },
+          {
+            "label": "$56.290 billion ( 90th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "5.04",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "11,972,169",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "79/km 2 (204.6/sq mi) ( 134th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$14,780 ( 111th )",
+            "children": []
+          },
+          {
+            "label": "$4,530 ( 121st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "33.7 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.746 high ( 105th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "country_name": "Micronesia",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "517.464",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "countries",
+        "children": [
+          {
+            "label": "5 Kiribati (partially) Nauru Marshall Islands Micronesia Palau",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "dependencies",
+        "children": [
+          {
+            "label": "External (2) Guam ( United States ) Northern Mariana Islands ( United States )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

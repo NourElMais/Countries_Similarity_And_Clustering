@@ -1,0 +1,290 @@
+{
+  "country_name": "Ethiopia",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "afar",
+        "children": [
+          {
+            "label": "Itiyoppiya Federalih Demokrasih Ummuno",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "arabic",
+        "children": [
+          {
+            "label": "جمهورية إثيوبيا الاتحادية الديمقراطية",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "oromo",
+        "children": [
+          {
+            "label": "Rippabliikii Federaalawaa Dimokraatawaa Itoophiyaa",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "somali",
+        "children": [
+          {
+            "label": "Jamhuuriyadda Dimuqraadiga Federaalka Itoobiya",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "tigrinya",
+        "children": [
+          {
+            "label": "ናይኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Addis Ababa",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Afar Amharic Oromo Somali Tigrinya",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "regional_languages",
+        "children": [
+          {
+            "label": "Harari Sidama Languages of Ethiopia",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "34.5% Oromo 26.9% Amhara 6.2% Somali 6.1% Tigrayan 4.0% Sidama 2.5% Gurage 2.3% Welayta 1.7% Hadiya 1.7% Afar 1.5% Gamo 12.6% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "67.3% Christianity 43.8% Oriental Orthodoxy 22.8% Protestantism 0.7% other Christian 31.3% Islam 0.6% traditional faiths 0.8% others / none",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal parliamentary republic under an authoritarian government",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "deputy_prime_ministers",
+        "children": [
+          {
+            "label": "Temesgen Tiruneh Adem Farah",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chief_justice_of_the_federal_supreme_court",
+        "children": [
+          {
+            "label": "Tewodros Mihret",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Federal Parliamentary Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "House of Federation",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "House of Peoples' Representatives",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethiopian_empire",
+        "children": [
+          {
+            "label": "1270",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "zemene_mesafint",
+        "children": [
+          {
+            "label": "7 May 1769",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "reunification",
+        "children": [
+          {
+            "label": "11 February 1855",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "centralisation",
+        "children": [
+          {
+            "label": "1904",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "1,104,300 km 2 (426,400 sq mi) ( 26th )",
+            "children": []
+          },
+          {
+            "label": "$434.44 billion ( 55th )",
+            "children": []
+          },
+          {
+            "label": "$145.03 billion ( 59th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.7",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "135,500,000 ( 10th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "73,750,932",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "92.7/km 2 (240.1/sq mi) ( 123rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2024 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$4,050 ( 159th )",
+            "children": []
+          },
+          {
+            "label": "$1,350 ( 159th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2024 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "35.0 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.492 low ( 176th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

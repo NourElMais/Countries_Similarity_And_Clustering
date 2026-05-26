@@ -1,0 +1,236 @@
+{
+  "country_name": "Uganda",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "luganda",
+        "children": [
+          {
+            "label": "Lipabuliika ya Uganda",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lusoga",
+        "children": [
+          {
+            "label": "Uganda Eryetwala",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lumasaba",
+        "children": [
+          {
+            "label": "Linambo lya Uganda",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Kampala",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "English Swahili",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "other_languages",
+        "children": [
+          {
+            "label": "See Languages of Uganda",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "dialect_of_english",
+        "children": [
+          {
+            "label": "Uglish",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups_census",
+        "children": [
+          {
+            "label": "15.3% Baganda 9.1% Banyankole 8.1% Basoga 6.4% Bakiga 6.8% Iteso 5.9% Langi 4.5% Bagisu 4.2% Acholi 2.6% Lugbara 37.1% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion_census",
+        "children": [
+          {
+            "label": "81.7% Christianity 42% Roman Catholic 29% Protestant 13.2% Islam 3.3% unclassified 1.6% others 0.2% no religion",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic under a dictatorship",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "vicepresident",
+        "children": [
+          {
+            "label": "Jessica Alupo",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "dominion",
+        "children": [
+          {
+            "label": "9 October 1962",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic_declared",
+        "children": [
+          {
+            "label": "9 October 1963",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "8 October 1995",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "241,038 km 2 (93,065 sq mi) ( 79th )",
+            "children": []
+          },
+          {
+            "label": "$187.11 billion ( 82th )",
+            "children": []
+          },
+          {
+            "label": "$64.280 billion ( 88th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "15.39",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "= 45,905,417",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "157.1/km 2 (406.9/sq mi) ( 75th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$3,900 ( 161st )",
+            "children": []
+          },
+          {
+            "label": "$1,340 ( 160th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "42.0 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.582 medium ( 157th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

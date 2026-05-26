@@ -1,0 +1,739 @@
+{
+  "country_name": "Venezuela",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Caracas",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Caracas"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Spanish",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Spanish"
+        ]
+      },
+      {
+        "label": "recognized_regional_languages",
+        "children": [
+          {
+            "label": "26",
+            "children": []
+          },
+          {
+            "label": "languages",
+            "children": []
+          },
+          {
+            "label": "Piapoco",
+            "children": []
+          },
+          {
+            "label": "Baniwa",
+            "children": []
+          },
+          {
+            "label": "Locono",
+            "children": []
+          },
+          {
+            "label": "Way",
+            "children": []
+          },
+          {
+            "label": "u",
+            "children": []
+          },
+          {
+            "label": "Warao",
+            "children": []
+          },
+          {
+            "label": "Pem",
+            "children": []
+          },
+          {
+            "label": "n",
+            "children": []
+          },
+          {
+            "label": "Panare",
+            "children": []
+          },
+          {
+            "label": "Yek",
+            "children": []
+          },
+          {
+            "label": "uana",
+            "children": []
+          },
+          {
+            "label": "Yukpa",
+            "children": []
+          },
+          {
+            "label": "Carib",
+            "children": []
+          },
+          {
+            "label": "Akawaio",
+            "children": []
+          },
+          {
+            "label": "Japrer",
+            "children": []
+          },
+          {
+            "label": "a",
+            "children": []
+          },
+          {
+            "label": "Mapoyo",
+            "children": []
+          },
+          {
+            "label": "Yawarana",
+            "children": []
+          },
+          {
+            "label": "Hod",
+            "children": []
+          },
+          {
+            "label": "Puinave",
+            "children": []
+          },
+          {
+            "label": "Jivi",
+            "children": []
+          },
+          {
+            "label": "Bar",
+            "children": []
+          },
+          {
+            "label": "Uruak",
+            "children": []
+          },
+          {
+            "label": "Sap",
+            "children": []
+          },
+          {
+            "label": "Pum",
+            "children": []
+          },
+          {
+            "label": "Piaroa",
+            "children": []
+          },
+          {
+            "label": "Yanomam",
+            "children": []
+          },
+          {
+            "label": "Sanem",
+            "children": []
+          },
+          {
+            "label": "Yanam",
+            "children": []
+          },
+          {
+            "label": "Yeral",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "26 languages Piapoco Baniwa Locono Wayúu Warao Pemón Panare Yek'uana Yukpa Carib Akawaio Japrería Mapoyo Yawarana Hodï Puinave Jivi Barí Uruak Sapé Pumé Piaroa Yanomamö Sanemá Yanam Yeral"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "51",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "Moreno",
+            "children": []
+          },
+          {
+            "label": "43",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "White",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "Black",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "51.6% Moreno 43.6% White 3.6% Black 1.2% other"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "92",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "80",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Catholicism",
+            "children": []
+          },
+          {
+            "label": "11",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Protestantism",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "Christian",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "no",
+            "children": []
+          },
+          {
+            "label": "religion",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "Spiritism",
+            "children": []
+          },
+          {
+            "label": "Birongo",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "92.6% Christianity 80.5% Catholicism 11.2% Protestantism 0.9% other Christian 5.5% no religion 1.1% Spiritism , Birongo 0.8% other"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal",
+            "children": []
+          },
+          {
+            "label": "presidential",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          },
+          {
+            "label": "under",
+            "children": []
+          },
+          {
+            "label": "an",
+            "children": []
+          },
+          {
+            "label": "authoritarian",
+            "children": []
+          },
+          {
+            "label": "dictatorship",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Federal presidential republic under an authoritarian dictatorship"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National",
+            "children": []
+          },
+          {
+            "label": "Assembly",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "National Assembly"
+        ]
+      },
+      {
+        "label": "declared",
+        "children": [
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "July",
+            "children": []
+          },
+          {
+            "label": "1811",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "5 July 1811"
+        ]
+      },
+      {
+        "label": "from_gran_colombia",
+        "children": [
+          {
+            "label": "13",
+            "children": []
+          },
+          {
+            "label": "January",
+            "children": []
+          },
+          {
+            "label": "1830",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "13 January 1830"
+        ]
+      },
+      {
+        "label": "recognized",
+        "children": [
+          {
+            "label": "29",
+            "children": []
+          },
+          {
+            "label": "March",
+            "children": []
+          },
+          {
+            "label": "1845",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "29 March 1845"
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "20",
+            "children": []
+          },
+          {
+            "label": "December",
+            "children": []
+          },
+          {
+            "label": "1999",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "20 December 1999"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "916",
+            "children": []
+          },
+          {
+            "label": "445",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "353",
+            "children": []
+          },
+          {
+            "label": "841",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "32nd",
+            "children": []
+          },
+          {
+            "label": "234",
+            "children": []
+          },
+          {
+            "label": "340",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "77th",
+            "children": []
+          },
+          {
+            "label": "82",
+            "children": []
+          },
+          {
+            "label": "770",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "69th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "916,445 km 2 (353,841 sq mi) ( 32nd )",
+          "$234.340 billion ( 77th )",
+          "$82.770 billion ( 69th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "3.2%"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "31",
+            "children": []
+          },
+          {
+            "label": "800",
+            "children": []
+          },
+          {
+            "label": "000",
+            "children": []
+          },
+          {
+            "label": "verification",
+            "children": []
+          },
+          {
+            "label": "needed",
+            "children": []
+          },
+          {
+            "label": "53rd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "31,800,000 [ verification needed ] ( 53rd )"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "32",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "82",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "184th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "32/km 2 (82.9/sq mi) ( 184th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "790",
+            "children": []
+          },
+          {
+            "label": "133rd",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "100",
+            "children": []
+          },
+          {
+            "label": "127th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$8,790 ( 133rd )",
+          "$3,100 ( 127th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "44",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "44.8 medium inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "709",
+            "children": []
+          },
+          {
+            "label": "high",
+            "children": []
+          },
+          {
+            "label": "121st",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.709 high ( 121st )"
+        ]
+      }
+    ]
+  }
+}

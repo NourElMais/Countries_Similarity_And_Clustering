@@ -1,0 +1,263 @@
+{
+  "country_name": "Guyana",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Georgetown",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognised_regional_languages",
+        "children": [
+          {
+            "label": "10 indigenous languages Akawaio Macushi Waiwai Arawak (Lokono) Patamona Warao Carib Wapishana Pemon (Arekuna) Mawayana",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "vernacular_language",
+        "children": [
+          {
+            "label": "Guyanese Creole",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "other_languages",
+        "children": [
+          {
+            "label": "6 languages Guyanese Hindustani Portuguese Dutch Spanish Chinese",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "44.4% Indian 32.3% African 20.0% Mixed 10.5% Indigenous 0.3% European 0.2% Chinese",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "55.5% Christianity 31.0% Hinduism 9.5% Islam 4.2% no religion 3.3% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary republic with an executive presidency",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "prime_minister_first_vice_president",
+        "children": [
+          {
+            "label": "Mark Phillips",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "second_vice_president",
+        "children": [
+          {
+            "label": "Bharrat Jagdeo",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "speaker_of_the_national_assembly",
+        "children": [
+          {
+            "label": "Manzoor Nadir",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "acting_chief_justice",
+        "children": [
+          {
+            "label": "Roxane George-Wiltshire",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "dutch_control",
+        "children": [
+          {
+            "label": "1667–1815",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "british_guiana",
+        "children": [
+          {
+            "label": "1831–1966",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic",
+        "children": [
+          {
+            "label": "23 February 1970",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "joined_caricom_at_the_treaty_of_chaguaramas",
+        "children": [
+          {
+            "label": "1 August 1973",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "6 October 1980",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "214,969 km 2 (83,000 sq mi) ( 83rd )",
+            "children": []
+          },
+          {
+            "label": "$75.294 billion ( 110th )",
+            "children": []
+          },
+          {
+            "label": "$25.822 billion ( 119th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "8.4",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "950,986 ( 166th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "4.25/km 2 (11.0/sq mi) ( 235th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$94,258 ( 8th )",
+            "children": []
+          },
+          {
+            "label": "$32,326 ( 37th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "44.6 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.776 high ( 89th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

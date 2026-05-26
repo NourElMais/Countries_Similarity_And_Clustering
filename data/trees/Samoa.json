@@ -1,0 +1,227 @@
+{
+  "country_name": "Samoa",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Apia",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Samoan , English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "92.6% Samoans 7.0% Euronesians 0.3% Europeans 0.1% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "97.9% Christianity ( official ) 54.9% Protestantism 18.8% Catholicism 16.9% Mormonism 7.3% other Christian 1.7% no religion 0.4% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "o_le_ao_o_le_malo",
+        "children": [
+          {
+            "label": "Tuimalealiʻifano Vaʻaletoʻa Sualauvi II",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "assembly_speaker",
+        "children": [
+          {
+            "label": "Auapaʻau Mulipola Aloitafua",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Legislative Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "treaty_of_berlin",
+        "children": [
+          {
+            "label": "14 June 1889",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "tripartite_convention",
+        "children": [
+          {
+            "label": "16 February 1900",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "colonisation_by_germany",
+        "children": [
+          {
+            "label": "1 March 1900",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "occupied_by_new_zealand",
+        "children": [
+          {
+            "label": "30 August 1914",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "un_trusteeship",
+        "children": [
+          {
+            "label": "13 December 1946",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "western_samoa_act",
+        "children": [
+          {
+            "label": "1 January 1962",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "2,831 km 2 (1,093 sq mi) ( 167th )",
+            "children": []
+          },
+          {
+            "label": "$1.225 billion",
+            "children": []
+          },
+          {
+            "label": "$908.561 million",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.3",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "november_census",
+        "children": [
+          {
+            "label": "205,557 ( 176th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "70/km 2 (181.3/sq mi)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2024 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$5,962",
+            "children": []
+          },
+          {
+            "label": "$4,420",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2024 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "38.7 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.708 high ( 122nd )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "country_name": "Laos",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Vientiane",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Lao",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "spoken_languages",
+        "children": [
+          {
+            "label": "Lao Khmu Hmong Phu Thai Tai",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "53.2% Lao 11% Khmu 9.2% Hmong 3.4% Phu Thai 3.1% Tai 2.5% Makong 2.2% Katang 2.0% Lue 1.8% Akha 11.6% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "66.0% Buddhism 30.7% Tai folk religion 1.5% Christianity 1.8% other / none",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary communist state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "general_secretary_of_the_lprp_and_president",
+        "children": [
+          {
+            "label": "Thongloun Sisoulith",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_national_assembly",
+        "children": [
+          {
+            "label": "Saysomphone Phomvihane",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Viengthong Siphandone",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "vassals_of_siam",
+        "children": [
+          {
+            "label": "1778–1893",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lao_issara",
+        "children": [
+          {
+            "label": "1945–1949",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "236,800 km 2 (91,400 sq mi) ( 82nd )",
+            "children": []
+          },
+          {
+            "label": "$78.850 billion ( 108th )",
+            "children": []
+          },
+          {
+            "label": "$16.320 billion ( 138th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "2",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "7,953,556 ( 103rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "33.21/km 2 (86.0/sq mi) ( 183rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$10,120 ( 126th )",
+            "children": []
+          },
+          {
+            "label": "$2,100 ( 150th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "36.4 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.617 medium ( 147th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

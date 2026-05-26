@@ -1,0 +1,723 @@
+{
+  "country_name": "Côte d'Ivoire",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Yamoussoukro",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Yamoussoukro"
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Abidjan",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Abidjan"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "French",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "French"
+        ]
+      },
+      {
+        "label": "vernacular_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          },
+          {
+            "label": "French",
+            "children": []
+          },
+          {
+            "label": "Arabic",
+            "children": []
+          },
+          {
+            "label": "B",
+            "children": []
+          },
+          {
+            "label": "t",
+            "children": []
+          },
+          {
+            "label": "Dyula",
+            "children": []
+          },
+          {
+            "label": "Baoul",
+            "children": []
+          },
+          {
+            "label": "Abron",
+            "children": []
+          },
+          {
+            "label": "Agni",
+            "children": []
+          },
+          {
+            "label": "Senoufo",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "English French Arabic Bété Dyula Baoulé Abron Agni Senoufo others"
+        ]
+      },
+      {
+        "label": "ethnic_groups_census",
+        "children": [
+          {
+            "label": "78",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "Ivorian",
+            "children": []
+          },
+          {
+            "label": "38",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "Akan",
+            "children": []
+          },
+          {
+            "label": "22",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "Northern",
+            "children": []
+          },
+          {
+            "label": "Mande",
+            "children": []
+          },
+          {
+            "label": "22",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "Voltaiques",
+            "children": []
+          },
+          {
+            "label": "Gur",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "Kru",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "Southern",
+            "children": []
+          },
+          {
+            "label": "Mande",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "Naturalized",
+            "children": []
+          },
+          {
+            "label": "Ivorian",
+            "children": []
+          },
+          {
+            "label": "22",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "non",
+            "children": []
+          },
+          {
+            "label": "Ivorian",
+            "children": []
+          },
+          {
+            "label": "a",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "78.0% Ivorian 38.0% Akan 22.0% Northern Mande 22.0% Voltaiques/Gur 9.1% Kru 8.6% Southern Mande 0.3% Naturalized Ivorian 22.0% non-Ivorian a"
+        ]
+      },
+      {
+        "label": "religion_census",
+        "children": [
+          {
+            "label": "42",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "39",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "no",
+            "children": []
+          },
+          {
+            "label": "religion",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "traditional",
+            "children": []
+          },
+          {
+            "label": "faiths",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "unanswered",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "religions",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "42.5% Islam 39.8% Christianity 12.6% no religion 2.2% traditional faiths 2.2% unanswered 0.7% other religions"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "presidential",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          },
+          {
+            "label": "under",
+            "children": []
+          },
+          {
+            "label": "an",
+            "children": []
+          },
+          {
+            "label": "authoritarian",
+            "children": []
+          },
+          {
+            "label": "regime",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary presidential republic under an authoritarian regime"
+        ]
+      },
+      {
+        "label": "deputy_viceprime_minister",
+        "children": [
+          {
+            "label": "T",
+            "children": []
+          },
+          {
+            "label": "n",
+            "children": []
+          },
+          {
+            "label": "Birahima",
+            "children": []
+          },
+          {
+            "label": "Ouattara",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Téné Birahima Ouattara"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "Ivory",
+            "children": []
+          },
+          {
+            "label": "Coast",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Parliament of Ivory Coast"
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Senate"
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "National",
+            "children": []
+          },
+          {
+            "label": "Assembly",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "National Assembly"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "322",
+            "children": []
+          },
+          {
+            "label": "462",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "124",
+            "children": []
+          },
+          {
+            "label": "503",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "68th",
+            "children": []
+          },
+          {
+            "label": "202",
+            "children": []
+          },
+          {
+            "label": "647",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "78th",
+            "children": []
+          },
+          {
+            "label": "79",
+            "children": []
+          },
+          {
+            "label": "430",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "84th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "322,462 km 2 (124,503 sq mi) ( 68th )",
+          "$202.647 billion ( 78th )",
+          "$79.430 billion ( 84th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1.4"
+        ]
+      },
+      {
+        "label": "july_estimate",
+        "children": [
+          {
+            "label": "31",
+            "children": []
+          },
+          {
+            "label": "500",
+            "children": []
+          },
+          {
+            "label": "000",
+            "children": []
+          },
+          {
+            "label": "49th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "31,500,000 ( 49th )"
+        ]
+      },
+      {
+        "label": "december_census",
+        "children": [
+          {
+            "label": "29",
+            "children": []
+          },
+          {
+            "label": "389",
+            "children": []
+          },
+          {
+            "label": "150",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "29,389,150"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "97",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "253",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "139th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "97.7/km 2 (253.0/sq mi) ( 139th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2023",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2023 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "960",
+            "children": []
+          },
+          {
+            "label": "138th",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "728",
+            "children": []
+          },
+          {
+            "label": "141st",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$6,960 ( 138th )",
+          "$2,728 ( 141st )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2023",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2023 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "35",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "35.3 medium inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "582",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "157th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.582 medium ( 157th )"
+        ]
+      }
+    ]
+  }
+}

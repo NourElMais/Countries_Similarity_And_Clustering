@@ -1,0 +1,191 @@
+{
+  "country_name": "South Sudan",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Juba",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognised_national_languages",
+        "children": [
+          {
+            "label": "Dinka Nuer Bari Murle Luo (Anyuak, Acholi, Shilluk, Pari, Jur-Luo, others) Ma'di Otuho Zande and around 60 other languages",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "spoken_languages",
+        "children": [
+          {
+            "label": "Dinka Bari Juba Arabic Nuer Zande Jur (Luo) Murle Shilluk various others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "60.5% Christianity 32.9% traditional faiths 6.2% Islam 0.4% others / none",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Federal presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "first_vicepresident",
+        "children": [
+          {
+            "label": "Riek Machar",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Transitional National Legislature",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "1st_autonomous_region",
+        "children": [
+          {
+            "label": "28 February 1972",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "2nd_autonomous_region",
+        "children": [
+          {
+            "label": "9 July 2005",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "declared_and_recognised",
+        "children": [
+          {
+            "label": "9 July 2011",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "644,329 km 2 (248,777 sq mi) ( 41st )",
+            "children": []
+          },
+          {
+            "label": "$15.160 billion ( 157th )",
+            "children": []
+          },
+          {
+            "label": "$4.980 billion ( 164th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "12,703,714 ( 80th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "19/km 2 (49.2/sq mi) ( 211th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$953 ( 191st )",
+            "children": []
+          },
+          {
+            "label": "$313 ( 194th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "44.1 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.388 low ( 193rd )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

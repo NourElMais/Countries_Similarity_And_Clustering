@@ -1,0 +1,543 @@
+{
+  "country_name": "Bhutan",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Thimphu",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Thimphu"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Dzongkha",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Dzongkha"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "74",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "Buddhism",
+            "children": []
+          },
+          {
+            "label": "22",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "Hinduism",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "Bon",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "others",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "74.7% Buddhism 22.6% Hinduism 1.9% Bon 0.8% others"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "parliamentary",
+            "children": []
+          },
+          {
+            "label": "semi",
+            "children": []
+          },
+          {
+            "label": "constitutional",
+            "children": []
+          },
+          {
+            "label": "monarchy",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary parliamentary semi-constitutional monarchy"
+        ]
+      },
+      {
+        "label": "dragon_king",
+        "children": [
+          {
+            "label": "Jigme",
+            "children": []
+          },
+          {
+            "label": "Khesar",
+            "children": []
+          },
+          {
+            "label": "Namgyel",
+            "children": []
+          },
+          {
+            "label": "Wangchuck",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Jigme Khesar Namgyel Wangchuck"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Parliament"
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "National",
+            "children": []
+          },
+          {
+            "label": "Council",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "National Council"
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "National",
+            "children": []
+          },
+          {
+            "label": "Assembly",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "National Assembly"
+        ]
+      },
+      {
+        "label": "unification",
+        "children": [
+          {
+            "label": "1616",
+            "children": []
+          },
+          {
+            "label": "1634",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1616–1634"
+        ]
+      },
+      {
+        "label": "druk_desi_period",
+        "children": [
+          {
+            "label": "1650",
+            "children": []
+          },
+          {
+            "label": "1905",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1650–1905"
+        ]
+      },
+      {
+        "label": "bhutanindia_treaty",
+        "children": [
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "August",
+            "children": []
+          },
+          {
+            "label": "1949",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "8 August 1949"
+        ]
+      },
+      {
+        "label": "constitutional_monarchy",
+        "children": [
+          {
+            "label": "18",
+            "children": []
+          },
+          {
+            "label": "July",
+            "children": []
+          },
+          {
+            "label": "2008",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "18 July 2008"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "38",
+            "children": []
+          },
+          {
+            "label": "394",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "14",
+            "children": []
+          },
+          {
+            "label": "824",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "133rd",
+            "children": []
+          },
+          {
+            "label": "14",
+            "children": []
+          },
+          {
+            "label": "110",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "160th",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "420",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "166th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "38,394 km 2 (14,824 sq mi) ( 133rd )",
+          "$14.110 billion ( 160th )",
+          "$3.420 billion ( 166th )"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1.1"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "777",
+            "children": []
+          },
+          {
+            "label": "486",
+            "children": []
+          },
+          {
+            "label": "159th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "777,486 ( 159th )"
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "727",
+            "children": []
+          },
+          {
+            "label": "145",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "727,145"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "20",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "53",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "205th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "20.5/km 2 (53.1/sq mi) ( 205th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "17",
+            "children": []
+          },
+          {
+            "label": "774",
+            "children": []
+          },
+          {
+            "label": "102nd",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "300",
+            "children": []
+          },
+          {
+            "label": "127th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$17,774 ( 102nd )",
+          "$4,300 ( 127th )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2025 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "28",
+            "children": []
+          },
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "low",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "28.5 low inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "698",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "125th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.698 medium ( 125th )"
+        ]
+      }
+    ]
+  }
+}

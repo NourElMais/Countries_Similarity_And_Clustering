@@ -1,0 +1,245 @@
+{
+  "country_name": "Denmark",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "royal_anthem",
+        "children": [
+          {
+            "label": "Kong Christian stod ved højen mast ( Danish ) (English: \"King Christian stood by the lofty mast\" )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "sovereign_state",
+        "children": [
+          {
+            "label": "Kingdom of Denmark",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "consolidation",
+        "children": [
+          {
+            "label": "c. 8th century",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "constitutional_act",
+        "children": [
+          {
+            "label": "5 June 1849",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Copenhagen",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Danish",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "regional_languages",
+        "children": [
+          {
+            "label": "German",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "83.7% Danish 16.3% Others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "71.4% Lutheranism ( official ) 4.3% Islam 24.3% Other / none",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "demonym_s",
+        "children": [
+          {
+            "label": "Danish Dane",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary constitutional monarchy",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "monarch",
+        "children": [
+          {
+            "label": "Frederik X",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Folketing",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "43,094 km 2 (16,639 sq mi) ( 130th )",
+            "children": []
+          },
+          {
+            "label": "$533.752 billion ( 52nd )",
+            "children": []
+          },
+          {
+            "label": "$449.940 billion ( 35th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1.74",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "highest_elevation_mllehj",
+        "children": [
+          {
+            "label": "170.86 m (560.6 ft)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "may_estimate",
+        "children": [
+          {
+            "label": "6,001,008 ( 112th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "139.3/km 2 (360.8/sq mi) ( 93rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$88,934 ( 11th )",
+            "children": []
+          },
+          {
+            "label": "$74,969 ( 9th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "27.7 low",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.962 very high · 4th",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC+02:00 ( CEST )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "driving_side",
+        "children": [
+          {
+            "label": "Right",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

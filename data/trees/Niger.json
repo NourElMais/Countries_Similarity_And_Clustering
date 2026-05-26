@@ -1,0 +1,209 @@
+{
+  "country_name": "Niger",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Niamey",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Hausa",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "national_languages",
+        "children": [
+          {
+            "label": "Arabic Buduma Fulfulde Gourmanchéma Kanuri Songhai Tamasheq Tassawaq Tebu Zarma",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "53.1% Hausa 21.2% Zarma and Songhay 11.0% Tuareg 6.5% Fulani 5.9% Kanuri 0.8% Gurma 0.4% Toubou 0.4% Arab 0.9% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "99.3% Islam 0.3% Christianity 0.2% Traditional faiths 0.1% irreligion",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary semi-presidential republic under a military junta",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_the_state_court_of_niger",
+        "children": [
+          {
+            "label": "Abdou Dan Galadima",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Council for the Safeguard of the Homeland",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic_proclaimed",
+        "children": [
+          {
+            "label": "18 December 1958",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "declared",
+        "children": [
+          {
+            "label": "3 August 1960",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "coup_detat",
+        "children": [
+          {
+            "label": "26 July 2023",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "transitional_charter",
+        "children": [
+          {
+            "label": "26 March 2025",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "1,267,000 km 2 (489,000 sq mi) ( 21st )",
+            "children": []
+          },
+          {
+            "label": "$61.040 billion ( 128th )",
+            "children": []
+          },
+          {
+            "label": "$21.870 billion ( 123rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.02",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "26,342,784 ( 56th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "21/km 2 (54.4/sq mi) ( 204th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$2,100 ( 176th )",
+            "children": []
+          },
+          {
+            "label": "$751 ( 181st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "32.9 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.419 low ( 188th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

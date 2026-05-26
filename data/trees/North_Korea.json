@@ -1,0 +1,227 @@
+{
+  "country_name": "North Korea",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Pyongyang",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Korean ( Munhwaŏ )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_script",
+        "children": [
+          {
+            "label": "Chosŏn'gŭl",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "73% no religion 13% Chondoism 12% Shamanism 1.5% Buddhism 0.5% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary communist state under a totalitarian hereditary dictatorship",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "wpk_general_secretary_and_sac_president",
+        "children": [
+          {
+            "label": "Kim Jong Un",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "premier",
+        "children": [
+          {
+            "label": "Pak Thae-song",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "spa_standing_committee_chairman_and_sac_first_vice_president",
+        "children": [
+          {
+            "label": "Choe Ryong-hae",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "spa_chairman",
+        "children": [
+          {
+            "label": "Vacant",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Supreme People's Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "surrender_of_japan",
+        "children": [
+          {
+            "label": "2 September 1945",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "soviet_administration_north_of_the_38th_parallel",
+        "children": [
+          {
+            "label": "3 October 1945",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "1st_provisional_government",
+        "children": [
+          {
+            "label": "8 February 1946",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "27 December 1972",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "120,538 km 2 (46,540 sq mi) ( 98th )",
+            "children": []
+          },
+          {
+            "label": "$15.416 billion",
+            "children": []
+          },
+          {
+            "label": "$32.036 billion",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.11",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "26,298,666 ( 54th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "24,052,231",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "212/km 2 (549.1/sq mi) ( 68th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2023 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$600",
+            "children": []
+          },
+          {
+            "label": "$1,261",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2024 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "16.6 low inequality",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

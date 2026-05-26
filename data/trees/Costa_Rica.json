@@ -1,0 +1,236 @@
+{
+  "country_name": "Costa Rica",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "San José",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Spanish",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognized_regional_languages",
+        "children": [
+          {
+            "label": "Mekatelyu Bribri Patois",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "83.6% White or Mestizo 6.7% Mulatto (mixed Black and White ) 2.4% Indigenous 1.1% Black 6.2% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "72.6% Christianity 47.5% Catholicism ( official ) 22.5% Protestantism 2.6% other Christian 27.0% no religion 0.4% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "first_vice_president",
+        "children": [
+          {
+            "label": "Mary Munive",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "second_vice_president",
+        "children": [
+          {
+            "label": "Vacant",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Legislative Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "from_spain",
+        "children": [
+          {
+            "label": "15 September 1821",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "from_first_mexican_empire",
+        "children": [
+          {
+            "label": "1 July 1823",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "from_the_federal_republic_of_central_america",
+        "children": [
+          {
+            "label": "14 November 1838",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "7 November 1949",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognized_by_spain",
+        "children": [
+          {
+            "label": "10 May 1850",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "51,179.92 km 2 (19,760.68 sq mi) ( 126th )",
+            "children": []
+          },
+          {
+            "label": "$169.034 billion ( 90th )",
+            "children": []
+          },
+          {
+            "label": "$102.591 billion ( 85th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1.05 (as of 2015)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "5,160,700 ( 127th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "5,044,197",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "220/sq mi (84.9/km 2 ) ( 107th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$31,462 ( 66th )",
+            "children": []
+          },
+          {
+            "label": "$19,095 ( 64th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "47.2 high inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.833 very high ( 62nd )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

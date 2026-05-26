@@ -1,0 +1,200 @@
+{
+  "country_name": "Mauritius",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Port Louis",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "None ( de jure ) English French ( de facto )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "language_spoken_at_home",
+        "children": [
+          {
+            "label": "90.0% Mauritian Creole 5.1% Bhojpuri 4.4% French 0.6% English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "67% Indian 28% Creole 3% Chinese 2% French",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "47.9% Hinduism 32.3% Christianity 18.2% Islam 1.6% others / none",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "vicepresident",
+        "children": [
+          {
+            "label": "Robert Hungley",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "speaker_of_the_national_assembly",
+        "children": [
+          {
+            "label": "Shirin Aumeeruddy-Cziffra",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "constitution_of_mauritius",
+        "children": [
+          {
+            "label": "12 March 1968",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic",
+        "children": [
+          {
+            "label": "12 March 1992",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "2,040 km 2 (790 sq mi) ( 169th )",
+            "children": []
+          },
+          {
+            "label": "$42.810 billion ( 137th )",
+            "children": []
+          },
+          {
+            "label": "$16.515 billion ( 133rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.07",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "1,235,260",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "605.5/km 2 (1,568.2/sq mi) ( 18th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$33,954 ( 60th )",
+            "children": []
+          },
+          {
+            "label": "$13,099 ( 69th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "36.8 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.806 very high ( 73rd )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

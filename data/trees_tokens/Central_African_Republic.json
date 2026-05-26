@@ -1,0 +1,579 @@
+{
+  "country_name": "Central African Republic",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Bangui",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Bangui"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "French",
+            "children": []
+          },
+          {
+            "label": "Sango",
+            "children": []
+          },
+          {
+            "label": "co",
+            "children": []
+          },
+          {
+            "label": "official",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "French Sango (co-official)"
+        ]
+      },
+      {
+        "label": "recognised_national_languages",
+        "children": [
+          {
+            "label": "Sango",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Sango"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "Baggara",
+            "children": []
+          },
+          {
+            "label": "Arabs",
+            "children": []
+          },
+          {
+            "label": "Baka",
+            "children": []
+          },
+          {
+            "label": "Banda",
+            "children": []
+          },
+          {
+            "label": "Bayaka",
+            "children": []
+          },
+          {
+            "label": "Fula",
+            "children": []
+          },
+          {
+            "label": "Gula",
+            "children": []
+          },
+          {
+            "label": "Gbaya",
+            "children": []
+          },
+          {
+            "label": "Kara",
+            "children": []
+          },
+          {
+            "label": "Kresh",
+            "children": []
+          },
+          {
+            "label": "Mbaka",
+            "children": []
+          },
+          {
+            "label": "Mandja",
+            "children": []
+          },
+          {
+            "label": "Ngbandi",
+            "children": []
+          },
+          {
+            "label": "Runga",
+            "children": []
+          },
+          {
+            "label": "Sara",
+            "children": []
+          },
+          {
+            "label": "Vidiri",
+            "children": []
+          },
+          {
+            "label": "Wodaabe",
+            "children": []
+          },
+          {
+            "label": "Yakoma",
+            "children": []
+          },
+          {
+            "label": "Yulu",
+            "children": []
+          },
+          {
+            "label": "Kanuri",
+            "children": []
+          },
+          {
+            "label": "Zande",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Baggara Arabs Baka Banda Bayaka Fula Gula Gbaya Kara Kresh Mbaka Mandja Ngbandi Runga Sara Vidiri Wodaabe Yakoma Yulu Kanuri Zande other"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "73",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "13",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "Islam",
+            "children": []
+          },
+          {
+            "label": "12",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "traditional",
+            "children": []
+          },
+          {
+            "label": "faiths",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "none",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "73.2% Christianity 13.9% Islam 12.0% traditional faiths 0.9% other / none"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "presidential",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary presidential republic"
+        ]
+      },
+      {
+        "label": "president_of_the_national_assembly",
+        "children": [
+          {
+            "label": "Simplice",
+            "children": []
+          },
+          {
+            "label": "Sarandji",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Simplice Sarandji"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National",
+            "children": []
+          },
+          {
+            "label": "Assembly",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "National Assembly"
+        ]
+      },
+      {
+        "label": "from_france",
+        "children": [
+          {
+            "label": "13",
+            "children": []
+          },
+          {
+            "label": "August",
+            "children": []
+          },
+          {
+            "label": "1960",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "13 August 1960"
+        ]
+      },
+      {
+        "label": "coronation_of_bokassa_i",
+        "children": [
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "December",
+            "children": []
+          },
+          {
+            "label": "1977",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "4 December 1977"
+        ]
+      },
+      {
+        "label": "bokassa_is_overthrow_and_republic_restored",
+        "children": [
+          {
+            "label": "21",
+            "children": []
+          },
+          {
+            "label": "September",
+            "children": []
+          },
+          {
+            "label": "1979",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "21 September 1979"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "622",
+            "children": []
+          },
+          {
+            "label": "984",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "240",
+            "children": []
+          },
+          {
+            "label": "535",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "44th",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "940",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "170th",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "710",
+            "children": []
+          },
+          {
+            "label": "billion",
+            "children": []
+          },
+          {
+            "label": "182nd",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "622,984 km 2 (240,535 sq mi) ( 44th )",
+          "$7.940 billion ( 170th )",
+          "$3.710 billion ( 182nd )"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "5",
+            "children": []
+          },
+          {
+            "label": "650",
+            "children": []
+          },
+          {
+            "label": "957",
+            "children": []
+          },
+          {
+            "label": "119th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "5,650,957 ( 119th )"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "22",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "221st",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "8.6/km 2 (22.3/sq mi) ( 221st )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2026",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2026 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "390",
+            "children": []
+          },
+          {
+            "label": "190th",
+            "children": []
+          },
+          {
+            "label": "650",
+            "children": []
+          },
+          {
+            "label": "191st",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$1,390 ( 190th )",
+          "$650 ( 191st )"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2026",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2026 estimate"
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "43",
+            "children": []
+          },
+          {
+            "label": "medium",
+            "children": []
+          },
+          {
+            "label": "inequality",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "43 medium inequality"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "414",
+            "children": []
+          },
+          {
+            "label": "low",
+            "children": []
+          },
+          {
+            "label": "191st",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.414 low ( 191st )"
+        ]
+      }
+    ]
+  }
+}

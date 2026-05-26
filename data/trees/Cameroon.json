@@ -1,0 +1,236 @@
+{
+  "country_name": "Cameroon",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Yaoundé",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_city",
+        "children": [
+          {
+            "label": "Douala",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "French - English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognised_regional_languages",
+        "children": [
+          {
+            "label": "Grassfield Languages - Beti - Fufulde - Sawa - Hausa - Baka - Bassa - Chadian Arabic - Bafia - Gbaya - Pidgin - Camfranglais - Mandara",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "22.2% Bamileke , Bamun 16.4% Biu-Mandara 13.5% Shuwa Arab , Hausa and Kanuri 13.1% Beti - Bassa 12.0% Fulani 9.9% Tikar 9.8% Adamawa-Ubangi ( Mbum - Gbaya ) 4.6% Sawa people 4.3% Southwest Bantu 2.3% Pygmy peoples 3.8% others/foreigners",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "66.3% Christianity 30.6% Islam 1.3% traditional faiths 1.1% no religion 0.7% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic under a dictatorship",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_senate",
+        "children": [
+          {
+            "label": "Marcel Niat Njifenji",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "president_of_national_assembly",
+        "children": [
+          {
+            "label": "Cavayé Yéguié Djibril",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "german_kamerun",
+        "children": [
+          {
+            "label": "17 August 1884",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "cameroonian_constitutional_referendum_of_and_establishment_of_the_unitary_state",
+        "children": [
+          {
+            "label": "20 May 1972",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "18 January 1996",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "475,442 km 2 (183,569 sq mi) ( 53rd )",
+            "children": []
+          },
+          {
+            "label": "$183.320 billion ( 86th )",
+            "children": []
+          },
+          {
+            "label": "$67.520 billion ( 91st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.57",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "30,987,821 ( 51st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "39.7/km 2 (102.8/sq mi)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2026 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$5.960 ( 147th )",
+            "children": []
+          },
+          {
+            "label": "$2,200 ( 152nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2026 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "42.2 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.588 medium ( 155th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

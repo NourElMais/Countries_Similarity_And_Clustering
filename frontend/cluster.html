@@ -1,0 +1,3504 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Country Clustering</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f9fa; }
+    .cluster-chip {
+      display: inline-block; padding: 2px 8px; border-radius: 12px;
+      font-size: 11px; margin: 2px; cursor: default; transition: opacity .15s;
+    }
+    .cluster-chip:hover { opacity: .75; }
+    .medoid-chip { font-weight: 700; border: 2px solid; }
+    .stat-box {
+      text-align: center; padding: 14px 8px;
+      background: white; border: 1px solid #dee2e6; border-radius: 8px;
+    }
+    .stat-value { font-size: 1.4rem; font-weight: 700; color: #212529; }
+    .stat-label { font-size: .7rem; color: #6c757d; text-transform: uppercase; letter-spacing: .05em; margin-top: 2px; }
+    #loading {
+      position: fixed; inset: 0; background: white;
+      display: flex; align-items: center; justify-content: center; z-index: 1000;
+    }
+    #viz-area svg { display: block; }
+    .viz-toolbar {
+      display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+      padding: 6px 8px; border-bottom: 1px solid #e9ecef; background: #fff;
+    }
+    .viz-toolbar .btn { line-height: 1; }
+    .viz-zoom-readout { min-width: 54px; font-size: 11px; color: #6c757d; }
+    .cluster-overview {
+      display: flex; flex-wrap: wrap; gap: 5px;
+      padding: 6px 8px; border-bottom: 1px solid #eef1f4; background: #fbfcfd;
+    }
+    .cluster-pill {
+      border: 1px solid currentColor; background: white; border-radius: 999px;
+      padding: 2px 8px; font-size: 11px; cursor: pointer;
+    }
+    .cluster-pill:hover { background: #f8f9fa; }
+    .card:fullscreen {
+      background: #fff; overflow: auto; padding: 0;
+    }
+    .card:fullscreen #viz-area svg {
+      width: 100%; height: calc(100vh - 140px);
+    }
+    .algo-badge { font-size: .7rem; padding: 2px 8px; border-radius: 10px; }
+    .matrix-overlay {
+      position: fixed; inset: 0; background: rgba(0,0,0,.55);
+      display: none; align-items: center; justify-content: center; z-index: 1100;
+      padding: 18px;
+    }
+    .matrix-modal {
+      width: min(96vw, 1400px); max-height: 92vh;
+      background: #fff; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,.25);
+      display: flex; flex-direction: column; overflow: hidden;
+    }
+    .matrix-modal-head {
+      display:flex; align-items:center; justify-content:space-between;
+      padding:10px 14px; border-bottom:1px solid #dee2e6;
+    }
+    .matrix-modal-body { padding: 10px 14px 14px; overflow: hidden; }
+    .matrix-scroll { max-height: calc(92vh - 120px); overflow: auto; border: 1px solid #dee2e6; border-radius: 8px; }
+    .matrix-table { border-collapse: separate; border-spacing: 0; font-size: 11px; min-width: 980px; width: max-content; }
+    .matrix-table th, .matrix-table td {
+      padding: 4px 6px; text-align: center; white-space: nowrap;
+      border-right: 1px solid #fff; border-bottom: 1px solid #fff;
+    }
+    .matrix-table th { position: sticky; top: 0; background: #f8f9fa; z-index: 2; }
+    .matrix-row-h { position: sticky; left: 0; background: #f8f9fa; z-index: 3; font-weight: 700; }
+    .matrix-corner { left: 0; z-index: 4 !important; }
+    .feat-search-input {
+      max-width: 360px;
+      font-size: 0.88rem;
+    }
+    .feat-picker-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+    .feat-list {
+      max-height: 320px;
+      overflow-y: auto;
+      border: 1px solid #dee2e6;
+      border-radius: 8px;
+      background: #fff;
+      padding: 8px;
+    }
+    #feat-picker:fullscreen {
+      background: #fff;
+      padding: 18px;
+      overflow: auto;
+    }
+    #feat-picker:fullscreen .feat-list {
+      max-height: calc(100vh - 190px);
+    }
+    .selected-feature-panel {
+      border: 1px solid #cfe0ff;
+      border-radius: 8px;
+      background: #f8fbff;
+      padding: 8px;
+      margin-bottom: 8px;
+    }
+    .selected-feature-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 7px;
+      font-size: 0.82rem;
+    }
+    .selected-feature-head strong {
+      color: #0d6efd;
+    }
+    .selected-feature-head button {
+      margin-left: auto;
+      border: 1px solid #ced4da;
+      background: #fff;
+      color: #495057;
+      border-radius: 5px;
+      padding: 2px 8px;
+      font-size: 0.72rem;
+    }
+    .selected-feature-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .selected-feature-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      max-width: 220px;
+      border: 1px solid #b9d3ff;
+      border-radius: 999px;
+      background: #fff;
+      color: #0b5ed7;
+      padding: 3px 8px;
+      font-size: 0.76rem;
+      line-height: 1.2;
+      cursor: pointer;
+    }
+    .selected-feature-chip:hover {
+      background: #eef5ff;
+    }
+    .selected-feature-chip .chip-label {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .selected-feature-chip .chip-remove {
+      color: #6c757d;
+      font-weight: 700;
+    }
+    .feat-group {
+      border: 1px solid #e7ebf0;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      background: #fff;
+      overflow: hidden;
+    }
+    .feat-group[open] {
+      border-color: #cfe0ff;
+    }
+    .feat-group-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 10px;
+      background: #f8fafc;
+      border-bottom: 1px solid #e7ebf0;
+      cursor: pointer;
+      list-style: none;
+    }
+    .feat-group-head::-webkit-details-marker { display: none; }
+    .feat-group-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #212529;
+    }
+    .feat-group-title::before {
+      content: "▸";
+      display: inline-block;
+      width: 14px;
+      color: #6c757d;
+    }
+    .feat-group[open] .feat-group-title::before {
+      content: "▾";
+    }
+    .feat-group-desc {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 400;
+      color: #6c757d;
+      margin-top: 1px;
+    }
+    .feat-group-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .feat-group-actions button {
+      border: 1px solid #ced4da;
+      background: #fff;
+      color: #495057;
+      border-radius: 5px;
+      padding: 2px 7px;
+      font-size: 0.7rem;
+    }
+    .feat-group-body {
+      padding: 6px;
+    }
+    .feat-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 6px 8px;
+      border-radius: 6px;
+      border: 1px solid transparent;
+      margin-bottom: 4px;
+    }
+    .feat-item:hover {
+      background: #f8fbff;
+      border-color: #dbe7ff;
+    }
+    .feat-item .form-check {
+      margin: 0;
+      min-width: 0;
+      flex: 1;
+    }
+    .feat-label {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: #212529;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+    }
+    .feat-meta {
+      display: block;
+      font-size: 0.72rem;
+      color: #6c757d;
+      margin-top: 1px;
+    }
+    .feat-count {
+      font-size: 0.75rem;
+      color: #6c757d;
+      background: #f1f3f5;
+      border-radius: 999px;
+      padding: 2px 8px;
+      flex-shrink: 0;
+    }
+    .feat-empty {
+      font-size: 0.82rem;
+      color: #6c757d;
+      padding: 10px 8px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-primary" href="./index.html">Country Visualizer</a>
+    <div class="navbar-nav ms-auto">
+      <a class="nav-link" href="./index.html">Home</a>
+      <a class="nav-link" href="./app.html">Explorer</a>
+      <a class="nav-link active fw-semibold" href="./cluster.html">Clustering</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Loading spinner -->
+<div id="loading">
+  <div class="text-center">
+    <div class="spinner-border text-primary mb-3" style="width:3rem;height:3rem;"></div>
+    <div class="fw-semibold" id="loading-msg">Loading similarity matrix…</div>
+    <div class="text-muted small mt-1">194 × 194 precomputed TED similarities</div>
+  </div>
+</div>
+
+<!-- App -->
+<div id="app" class="container-fluid py-4 d-none">
+  <div class="container-xl">
+
+    <div class="mb-4">
+      <h2 class="fw-bold mb-1">Wikipedia Country Clustering</h2>
+      <p class="text-muted mb-0">Groups 194 countries by structural similarity of their Wikipedia infoboxes using Tree Edit Distance (TED).</p>
+    </div>
+
+    <!-- Controls card -->
+    <div class="card shadow-sm mb-4">
+      <div class="card-body">
+        <div class="row g-3 align-items-end">
+
+          <!-- Algorithm -->
+          <div class="col-auto">
+            <label class="form-label fw-semibold mb-1 d-block">Algorithm</label>
+            <div class="btn-group" role="group">
+              <input type="radio" class="btn-check" name="algo" id="algo-km" value="kmedoids" checked>
+              <label class="btn btn-outline-primary" for="algo-km">K-Medoids (PAM)</label>
+              <input type="radio" class="btn-check" name="algo" id="algo-hac" value="hac">
+              <label class="btn btn-outline-primary" for="algo-hac">Hierarchical (HAC)</label>
+            </div>
+          </div>
+
+          <!-- k (K-Medoids only) -->
+          <div id="km-k-params" class="col-auto" style="min-width:180px;">
+            <label class="form-label fw-semibold mb-1">
+              Clusters &nbsp;<span class="badge bg-primary" id="k-badge">5</span>
+            </label>
+            <input type="range" class="form-range" id="k-slider" min="2" max="10" value="5">
+            <input type="number" class="form-control form-control-sm mt-1" id="k-input" min="2" max="10" value="5" style="width:90px;" aria-label="Number of clusters">
+          </div>
+
+          <!-- K-Medoids params -->
+          <div id="km-params" class="col-auto">
+            <label class="form-label fw-semibold mb-1">Random Seed</label>
+            <input type="number" class="form-control form-control-sm" id="km-seed" value="42" min="0" style="width:90px;">
+          </div>
+
+          <!-- HAC params -->
+          <div id="hac-params" class="col-auto d-none">
+            <label class="form-label fw-semibold mb-1">Linkage</label>
+            <select class="form-select form-select-sm" id="hac-linkage" style="width:160px;">
+              <option value="ward" selected>Ward's</option>
+              <option value="complete">Complete</option>
+              <option value="average">Average (UPGMA)</option>
+              <option value="single">Single</option>
+            </select>
+          </div>
+
+          <!-- HAC cut distance (replaces k for HAC) -->
+          <div id="hac-cut-params" class="col-auto d-none" style="min-width:220px;">
+            <label class="form-label fw-semibold mb-1 d-flex align-items-center gap-2">
+              Cut distance &nbsp;<span class="badge bg-primary" id="cut-badge">-</span>
+              <span class="badge bg-secondary" id="cut-k-badge">- clusters</span>
+            </label>
+            <input type="range" class="form-range" id="cut-slider" min="0" max="1" step="0.001" value="0.5">
+            <div id="hac-k-hint" class="text-muted small mt-1"></div>
+          </div>
+
+          <!-- Run button -->
+          <div class="col-auto">
+            <button class="btn btn-primary px-4" id="run-btn">
+              <span id="run-spinner" class="spinner-border spinner-border-sm me-1 d-none"></span>
+              Run
+            </button>
+          </div>
+
+          <div class="col-auto">
+            <button class="btn btn-outline-primary" id="show-matrix-btn" type="button">Show Similarity Matrix</button>
+          </div>
+
+        </div>
+
+        <!-- Feature selection -->
+        <hr class="mt-3 mb-2">
+        <div class="row g-2">
+          <div class="col-12">
+            <label class="form-label fw-semibold mb-1">Similarity Basis</label>
+            <div class="d-flex gap-4">
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="feat-mode" id="feat-all" value="all" checked>
+                <label class="form-check-label" for="feat-all">
+                  Full tree <span class="text-muted small">(precomputed matrix)</span>
+                </label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="feat-mode" id="feat-sel" value="selected">
+                <label class="form-check-label" for="feat-sel">
+                  Selected features <span class="text-muted small">(recomputed on demand)</span>
+                </label>
+              </div>
+            </div>
+          </div>
+          <div id="feat-picker" class="col-12 d-none">
+            <div id="preset-btns" class="mb-2 d-none"></div>
+            <div id="preset-description" class="text-muted small mb-2 d-none"></div>
+            <div id="preset-ref-hint" class="small mt-1" style="color:#E65100;"></div>
+            <div class="feat-picker-toolbar">
+              <input
+                type="text"
+                id="feat-search"
+                class="form-control form-control-sm feat-search-input"
+                placeholder="Search features (e.g., population, area, language)..."
+              />
+              <button type="button" class="btn btn-outline-secondary btn-sm" id="feat-expand-all">Expand All</button>
+              <button type="button" class="btn btn-outline-secondary btn-sm" id="feat-collapse-all">Collapse All</button>
+              <button type="button" class="btn btn-outline-primary btn-sm" id="feat-selected-only">Selected Only</button>
+              <button type="button" class="btn btn-outline-primary btn-sm" id="feat-fullscreen">Full Screen</button>
+            </div>
+            <div id="feat-checks" class="feat-list mb-2"></div>
+            <div class="d-flex flex-wrap align-items-center gap-2">
+              <button type="button" class="btn btn-outline-secondary btn-sm" id="feat-all-btn">Select All</button>
+              <button type="button" class="btn btn-outline-secondary btn-sm" id="feat-none-btn">Clear</button>
+              <span class="text-muted small" id="feat-summary"></span>
+              <button type="button" class="btn btn-success btn-sm ms-auto" id="feat-compute-btn" disabled>
+                <span id="feat-spinner" class="spinner-border spinner-border-sm me-1 d-none"></span>
+                <span id="feat-compute-text">Compute Matrix</span>
+              </button>
+              <button type="button" class="btn btn-primary btn-sm" id="feat-run-btn" disabled>
+                Run Clustering
+              </button>
+            </div>
+            <div id="feat-run-hint" class="text-muted small mt-1">Select features and compute matrix before running clustering.</div>
+            <div id="feat-progress" class="mt-2 d-none">
+              <div class="progress mb-1" style="height:5px;">
+                <div class="progress-bar bg-success" id="feat-progress-bar" style="width:0%;"></div>
+              </div>
+              <span class="text-muted" style="font-size:11px;" id="feat-progress-text"></span>
+            </div>
+          </div>
+          <div class="col-12">
+            <label class="form-label fw-semibold mb-1">Find Country Cluster</label>
+            <div class="d-flex flex-wrap align-items-center gap-2">
+              <input id="cluster-country-search" class="form-control form-control-sm" style="max-width:320px;" list="cluster-country-list" placeholder="Type country name..." />
+              <datalist id="cluster-country-list"></datalist>
+              <span class="text-muted small" id="cluster-country-result">Run clustering, then search a country to see its cluster.</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Evaluation reference data selector -->
+    <div class="card shadow-sm mb-3">
+      <div class="card-body py-2">
+        <div class="d-flex flex-wrap align-items-center gap-3">
+          <span class="fw-semibold small">Evaluation Reference Data</span>
+          <select class="form-select form-select-sm" id="ref-data" style="width:220px;">
+          </select>
+          <span class="text-muted small" id="ref-coverage"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats row -->
+    <div class="row g-3 mb-4 d-none" id="stats-row">
+      <div class="col-6 col-sm-3">
+        <div class="stat-box">
+          <div class="stat-value text-primary" id="stat-k">-</div>
+          <div class="stat-label">Clusters</div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-3">
+        <div class="stat-box">
+          <div class="stat-value text-success" id="stat-sil">-</div>
+          <div class="stat-label" id="stat-sil-label">Silhouette Score</div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-3">
+        <div class="stat-box">
+          <div class="stat-value text-warning" id="stat-db">-</div>
+          <div class="stat-label" id="stat-db-label">Davies-Bouldin Score</div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-3">
+        <div class="stat-box">
+          <div class="stat-value text-secondary" id="stat-extra">-</div>
+          <div class="stat-label" id="stat-extra-label">Cost</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- External metrics row (shown only when reference data is selected) -->
+    <div class="row g-3 mb-4 d-none" id="ext-stats-row">
+      <div class="col-12">
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <span class="fw-semibold small">External Evaluation</span>
+          <span class="badge bg-secondary" id="ext-ref-label">-</span>
+        </div>
+      </div>
+      <div class="col-6 col-sm-3">
+        <div class="stat-box">
+          <div class="stat-value text-info" id="stat-purity">-</div>
+          <div class="stat-label">Purity <small class="text-muted">(higher better)</small></div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-3">
+        <div class="stat-box">
+          <div class="stat-value text-primary" id="stat-precision">-</div>
+          <div class="stat-label">Precision <small class="text-muted">(higher better)</small></div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-3">
+        <div class="stat-box">
+          <div class="stat-value text-success" id="stat-recall">-</div>
+          <div class="stat-label">Recall <small class="text-muted">(higher better)</small></div>
+        </div>
+      </div>
+      <div class="col-6 col-sm-3">
+        <div class="stat-box">
+          <div class="stat-value text-warning" id="stat-fmeasure">-</div>
+          <div class="stat-label">F-measure <small class="text-muted">(higher better)</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Results -->
+    <div class="row g-4 d-none" id="results-row">
+
+      <!-- Visualization -->
+      <div class="col-xl-7">
+        <div class="card shadow-sm h-100">
+          <div class="card-header d-flex align-items-center justify-content-between">
+            <span class="fw-semibold" id="viz-title">Visualization</span>
+            <span class="text-muted small" id="viz-subtitle"></span>
+          </div>
+          <div class="card-body p-2" id="viz-area"></div>
+        </div>
+      </div>
+
+      <!-- Cluster list -->
+      <div class="col-xl-5">
+        <div class="card shadow-sm h-100">
+          <div class="card-header d-flex align-items-center justify-content-between">
+            <span class="fw-semibold">Cluster Members</span>
+            <button id="show-true-clusters-btn" class="btn btn-outline-secondary btn-sm d-none">Show True Clusters</button>
+          </div>
+          <div class="card-body p-3" style="overflow-y:auto;max-height:580px;" id="cluster-cards"></div>
+          <div id="cluster-legend" class="px-3 pb-3 d-none border-top pt-3">
+            <div class="fw-semibold small mb-2">Cluster Accuracy Legend</div>
+            <div class="d-flex flex-wrap gap-3">
+              <span>
+                <span style="background:#d4edda;color:#155724;padding:2px 8px;border-radius:12px;font-size:11px;">✓ TP</span>
+                <span class="text-muted small ms-1">Correctly placed</span>
+              </span>
+              <span>
+                <span style="background:#f8d7da;color:#721c24;padding:2px 8px;border-radius:12px;font-size:11px;">✗ FP</span>
+                <span class="text-muted small ms-1">Wrong cluster</span>
+              </span>
+              <span>
+                <span style="background:#fff3cd;color:#856404;padding:2px 8px;border-radius:12px;font-size:11px;">~ FN</span>
+                <span class="text-muted small ms-1">Separated from group</span>
+              </span>
+            </div>
+            <div class="text-muted small mt-2" id="legend-ref-label"></div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /results-row -->
+
+    <!-- Elbow analysis -->
+    <div class="card shadow-sm mt-4 d-none" id="elbow-card">
+      <div class="card-header d-flex align-items-center justify-content-between">
+        <span class="fw-semibold">Elbow Analysis &mdash; k = 2 &hellip; 10</span>
+        <button class="btn btn-outline-secondary btn-sm" id="elbow-btn">
+          <span id="elbow-spinner" class="spinner-border spinner-border-sm me-1 d-none"></span>
+          Run Analysis
+        </button>
+      </div>
+      <div class="card-body">
+        <p class="text-muted small mb-3">Compares K-Medoids and HAC (average linkage) across all values of k. Use these charts to pick the best k for your use case.</p>
+        <div class="row g-3" id="elbow-charts" style="display:none!important">
+          <div class="col-md-6"><div id="elbow-sil"></div></div>
+          <div class="col-md-6"><div id="elbow-db"></div></div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /container-xl -->
+</div><!-- /app -->
+
+<!-- Similarity Matrix Overlay -->
+<div id="matrix-overlay" class="matrix-overlay" aria-hidden="true">
+  <div class="matrix-modal">
+    <div class="matrix-modal-head">
+      <div>
+        <strong>Similarity Matrix</strong>
+        <span class="text-muted small ms-2">Loaded from active matrix</span>
+      </div>
+      <button id="close-matrix-btn" class="btn btn-sm btn-outline-secondary" type="button">Close</button>
+    </div>
+    <div class="matrix-modal-body">
+      <div id="matrix-modal-status" class="text-muted small mb-2">Ready.</div>
+      <div id="matrix-modal-content" class="matrix-scroll"></div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script>
+"use strict";
+
+function applyEmbedMode() {
+  const params = new URLSearchParams(window.location.search);
+  const isEmbed = params.get('embed') === '1';
+  if (!isEmbed) return;
+
+  // Hide standalone navigation/header when rendered inside app.html tab iframe
+  const nav = document.querySelector('nav.navbar');
+  if (nav) nav.style.display = 'none';
+
+  const app = document.getElementById('app');
+  if (app) {
+    app.classList.remove('container-fluid');
+    app.classList.add('container');
+    app.style.paddingTop = '0.5rem';
+  }
+
+  const intro = document.querySelector('#app .container-xl > .mb-4');
+  if (intro) intro.style.display = 'none';
+}
+
+applyEmbedMode();
+
+// ─── State ───────────────────────────────────────────────────────────────────
+let COUNTRIES = [], MATRIX = [], N = 0;
+let FULL_COUNTRIES = [], FULL_MATRIX = [];
+let mdsCoords     = null;   // active MDS projection
+let fullMdsCoords = null;   // MDS on full precomputed matrix (never changes)
+let hacCache      = {};     // linkage -> {merges, n}
+// Feature-based clustering
+let TREES_TOK     = [];     // tokenized trees for TED/similarity recomputation
+let TREES_RAW     = [];     // non-tokenized trees for human-readable stats
+let FEAT_MATRIX   = null;   // feature-specific similarity matrix
+let ACTIVE_MATRIX = null;   // points to MATRIX or FEAT_MATRIX
+let ACTIVE_ATTRS  = null;   // Set of selected attribute labels, or null in full-tree mode
+let selectedFeatureUsesExtraCountries = false;
+let LAST_ASSIGNMENTS = null;
+let LAST_CLUSTERS    = null;
+let ALL_FEATURES     = [];
+let FEATURE_PRESETS  = [];      // loaded from MongoDB feature_presets collection
+let featuresLoaded   = false;   // true once the attr picker is populated
+let featureMatrixReady = false; // selected-features mode gate: must compute before run
+let SELECTED_FEATURES = new Set();
+let SHOW_SELECTED_FEATURES_ONLY = false;
+let EXPANDED_FEATURE_GROUPS = new Set();
+
+// Feature picker hygiene: keep every nonempty feature, but route noisy or
+// ultra-rare attributes into "Other Useful Fields" instead of hiding them.
+const FEATURE_MIN_COVERAGE = 10;
+const FEATURE_EXCLUDE_REGEX = [
+  /^president_of_/,
+  /^speaker_of_/,
+  /^chair(man|woman)?_of_/,
+  /^vice_?president/,
+  /treaty/,
+  /declaration/,
+  /constitution/,
+  /coup/,
+  /republic/,
+  /^from_/,
+  /^recognized_by_/,
+  /^recognised_by_/,
+  /independence/,
+];
+
+function isFeatureAllowed(label, count) {
+  const raw = String(label || '').trim();
+  return Boolean(raw);
+}
+
+function filterFeaturesForPicker(features) {
+  return (features || [])
+    .filter(f => isFeatureAllowed(f.label, f.count))
+    .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
+}
+let treesLoaded      = false;   // true once full tree data is loaded
+let ATTR_FREQ        = {};      // label → count across all tokenized trees
+
+const PERCENTILE_ATTRS = new Set([
+  'total', 'density', 'estimate', 'census',
+  'water', 'pop_density', 'population',
+  'total_area', 'land', 'land_area', 'area'
+]);
+let ATTR_PERCENTILE_VALS = {};  // attr → sorted numeric values across all countries
+
+function attrWeight(label) {
+  const coverage = (ATTR_FREQ[label] || 0) / N;
+  return Math.max(0.01, coverage);
+}
+
+const PALETTE = [
+  ...d3.schemeTableau10,
+  "#e377c2","#17becf","#bcbd22","#9467bd","#8c564b"
+];
+const col   = i => PALETTE[i % PALETTE.length];
+const dname = i => COUNTRIES[i].replace(/_/g, ' ');
+
+function setActiveCountryList(countries) {
+  COUNTRIES = countries.slice();
+  N = COUNTRIES.length;
+  const kSlider = document.getElementById('k-slider');
+  const kInput  = document.getElementById('k-input');
+  const maxK    = Math.max(2, N);
+  if (kSlider) kSlider.max = String(maxK);
+  if (kInput)  kInput.max  = String(maxK);
+  syncKControls(kInput?.value || kSlider?.value || 5, true);
+  populateCountrySearchList();
+}
+
+// Reference datasets are loaded only from MongoDB via /api/reference_groups.
+// Shape: { [id]: { label: string, map: { [countryName]: groupName } } }
+const GROUND_TRUTH_DATA = {};
+
+function populateRefDropdown() {
+  const sel = document.getElementById('ref-data');
+  if (!sel) return;
+  const current = sel.value;
+  sel.innerHTML = '<option value="">None — internal metrics only</option>';
+  Object.entries(GROUND_TRUTH_DATA).forEach(([key, gt]) => {
+    const opt = document.createElement('option');
+    opt.value = key;
+    opt.textContent = gt.label;
+    sel.appendChild(opt);
+  });
+  sel.value = [...sel.options].some(o => o.value === current) ? current : '';
+}
+
+async function loadReferenceGroups() {
+  Object.keys(GROUND_TRUTH_DATA).forEach(key => delete GROUND_TRUTH_DATA[key]);
+  populateRefDropdown();
+
+  try {
+    const res = await fetch(`${DB_API}/api/reference_groups`);
+    if (!res.ok) {
+      console.warn('[loadReferenceGroups] non-OK response', res.status);
+      return;
+    }
+
+    const refs = await res.json();
+    refs.forEach(r => {
+      if (!r || !r._id || !r.groups) return;
+      GROUND_TRUTH_DATA[r._id] = {
+        label: r.label || r._id,
+        map: r.groups,
+      };
+    });
+    populateRefDropdown();
+  } catch (e) {
+    console.warn('[loadReferenceGroups] fetch failed; reference data unavailable:', e);
+  }
+}
+
+async function loadFeaturePresets() {
+  try {
+    const res = await fetch(`${DB_API}/api/feature_presets`);
+    if (!res.ok) return;
+    FEATURE_PRESETS = await res.json();
+    renderPresetButtons();
+  } catch (_) {
+    // MongoDB not running — preset buttons simply won't appear
+  }
+}
+
+function renderPresetButtons() {
+  const container = document.getElementById('preset-btns');
+  if (!container || !FEATURE_PRESETS.length) return;
+
+  container.innerHTML = '<span class="text-muted small me-2">Quick presets:</span>';
+
+  FEATURE_PRESETS.forEach(preset => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'btn btn-sm btn-outline-secondary me-1';
+    btn.dataset.presetId = preset._id;
+    btn.textContent = preset.label;
+    btn.addEventListener('click', () => {
+      SELECTED_FEATURES = new Set(preset.features || []);
+      EXPANDED_FEATURE_GROUPS = featureGroupIdsForLabels(SELECTED_FEATURES);
+      // Highlight active preset button
+      container.querySelectorAll('.btn[data-preset-id]').forEach(b => {
+        b.className = b.dataset.presetId === preset._id
+          ? 'btn btn-sm btn-primary me-1'
+          : 'btn btn-sm btn-outline-secondary me-1';
+      });
+      // Show description
+      const desc = document.getElementById('preset-description');
+      if (desc) { desc.textContent = preset.description; desc.classList.remove('d-none'); }
+      // Show Political-preset warning hint
+      const hint = document.getElementById('preset-ref-hint');
+      if (hint) {
+        if (preset._id === 'political') {
+          hint.textContent = '⚠ Political features do not align with geographic references. For better results, use Income Groups or UN Regions as your Evaluation Reference Data.';
+        } else {
+          hint.textContent = '';
+        }
+      }
+      // Re-render so preset-selected attributes are pinned to the top.
+      const searchInput = document.getElementById('feat-search');
+      renderAttrOptions(searchInput?.value || '');
+      scrollFeatureGroupIntoView([...EXPANDED_FEATURE_GROUPS][0]);
+      updateFeatSummary();
+    });
+    container.appendChild(btn);
+  });
+
+  // Clear preset button
+  const clearBtn = document.createElement('button');
+  clearBtn.type = 'button';
+  clearBtn.className = 'btn btn-sm btn-outline-danger me-1';
+  clearBtn.textContent = 'Clear preset';
+  clearBtn.addEventListener('click', () => {
+    SELECTED_FEATURES = new Set();
+    EXPANDED_FEATURE_GROUPS = new Set();
+    container.querySelectorAll('.btn[data-preset-id]').forEach(b => {
+      b.className = 'btn btn-sm btn-outline-secondary me-1';
+    });
+    const desc = document.getElementById('preset-description');
+    if (desc) { desc.textContent = ''; desc.classList.add('d-none'); }
+    const hint = document.getElementById('preset-ref-hint');
+    if (hint) hint.textContent = '';
+    const searchInput = document.getElementById('feat-search');
+    renderAttrOptions(searchInput?.value || '');
+    updateFeatSummary();
+  });
+  container.appendChild(clearBtn);
+
+  container.classList.remove('d-none');
+}
+
+function normalizeCountryName(s) {
+  return String(s || '').replace(/_/g, ' ').trim().toLowerCase();
+}
+
+function populateCountrySearchList() {
+  const dl = document.getElementById('cluster-country-list');
+  if (!dl) return;
+  dl.innerHTML = COUNTRIES.map(c => `<option value="${c.replace(/_/g, ' ')}"></option>`).join('');
+}
+
+function updateCountryClusterLookup() {
+  const input = document.getElementById('cluster-country-search');
+  const out   = document.getElementById('cluster-country-result');
+  if (!input || !out) return;
+
+  const q = normalizeCountryName(input.value);
+  if (!q) {
+    out.textContent = 'Run clustering, then search a country to see its cluster.';
+    return;
+  }
+  if (!LAST_ASSIGNMENTS) {
+    out.textContent = 'No clustering result yet. Click Run first.';
+    return;
+  }
+
+  const idx = COUNTRIES.findIndex(c => normalizeCountryName(c) === q);
+  if (idx < 0) {
+    out.textContent = `Country "${input.value}" not found.`;
+    return;
+  }
+
+  const clusterIdx = LAST_ASSIGNMENTS[idx];
+  const size = LAST_CLUSTERS?.[clusterIdx]?.length ?? 0;
+  out.textContent = `${dname(idx)} is in Cluster ${clusterIdx + 1}${size ? ` (${size} countries)` : ''}.`;
+}
+
+function matrixCellColor(i, j) {
+  return i === j ? '#d9f7d9' : '#ffffff';
+}
+
+function renderMatrixOverlay() {
+  const content = document.getElementById('matrix-modal-content');
+  const status  = document.getElementById('matrix-modal-status');
+  if (!content || !status) return;
+  if (!COUNTRIES.length || !ACTIVE_MATRIX?.length) {
+    status.textContent = 'Similarity matrix not available.';
+    content.innerHTML = '';
+    return;
+  }
+
+  const matrixToShow = ACTIVE_MATRIX;
+  const modeLabel = ACTIVE_ATTRS ? 'Selected-features matrix' : 'Default precomputed matrix';
+  const short = (s, n = 14) => (s.length <= n ? s : `${s.slice(0, n - 3)}...`);
+  const header = COUNTRIES.map(c => `<th>${short(c.replace(/_/g,' '), 13)}</th>`).join('');
+  const rows = COUNTRIES.map((r, i) => {
+    const cells = COUNTRIES.map((_, j) => {
+      const v = Number(matrixToShow[i][j] ?? 0);
+      return `<td style="background:${matrixCellColor(i, j)}" title="${v.toFixed(3)}">${v.toFixed(3)}</td>`;
+    }).join('');
+    return `<tr><td class="matrix-row-h">${short(r.replace(/_/g,' '), 20)}</td>${cells}</tr>`;
+  }).join('');
+
+  content.innerHTML = `
+    <table class="matrix-table">
+      <thead><tr><th class="matrix-row-h matrix-corner">Country</th>${header}</tr></thead>
+      <tbody>${rows}</tbody>
+    </table>
+  `;
+  status.textContent = `Showing ${COUNTRIES.length} × ${COUNTRIES.length} matrix (${modeLabel}). Values are similarity decimals (0 to 1).`;
+}
+
+function openMatrixOverlay() {
+  const overlay = document.getElementById('matrix-overlay');
+  if (!overlay) return;
+  renderMatrixOverlay();
+  overlay.style.display = 'flex';
+  overlay.setAttribute('aria-hidden', 'false');
+}
+
+function closeMatrixOverlay() {
+  const overlay = document.getElementById('matrix-overlay');
+  if (!overlay) return;
+  overlay.style.display = 'none';
+  overlay.setAttribute('aria-hidden', 'true');
+}
+
+// Populate the attr picker UI once ALL_FEATURES is set
+function setupAttrPickerUI() {
+  renderAttrOptions('');
+  const searchInput = document.getElementById('feat-search');
+  if (searchInput) {
+    searchInput.value = '';
+    searchInput.addEventListener('input', () => renderAttrOptions(searchInput.value || ''));
+  }
+  updateFeatSummary();
+}
+
+// Fast path: load only the feature label+count list from DB (no tree data needed)
+async function ensureFeaturesLoaded() {
+  if (featuresLoaded) return;
+  featuresLoaded = true;
+  document.getElementById('feat-checks').innerHTML =
+    '<div class="feat-empty"><span class="spinner-border spinner-border-sm me-2" style="width:1rem;height:1rem;"></span>Loading features…</div>';
+  document.getElementById('feat-compute-btn').disabled = true;
+
+  try {
+    const res = await fetch(`${DB_API}/api/features`);
+    if (res.ok) {
+      const data = await res.json();
+      if (data && data.length) {
+        ALL_FEATURES = filterFeaturesForPicker(data); // server-sorted, then cleaned for UI
+        setupAttrPickerUI();
+        console.log(JSON.stringify(ALL_FEATURES));
+        await loadFeaturePresets();
+        return;
+      }
+    }
+  } catch (_) {}
+
+  // Fallback: load full trees and derive frequencies locally
+  await loadAllTrees();
+  treesLoaded = true;
+  buildAttrPicker();
+  await loadFeaturePresets();
+}
+
+// Slow path: load full tree data — only needed when actually computing a feature matrix
+async function ensureTreesLoaded() {
+  if (treesLoaded) return;
+  treesLoaded = true;
+  await loadAllTrees();
+}
+
+//Fetches the precomputed similarity matrix JSON and country list, then kicks off all initialization.
+// ─── Load data ────────────────────────────────────────────────────────────────
+async function loadData() {
+  // Invalidate all caches so the updated TED formula is always used.
+  FEAT_MATRIX          = null;
+  hacCache             = {};
+  fullMdsCoords        = null;
+  ATTR_PERCENTILE_VALS = {};
+
+  // Try MongoDB first (served by Flask API); fall back to JSON file
+  let data;
+  try {
+    const res = await fetch(`${DB_API}/api/matrix/full`);
+    if (res.ok) {
+      data = await res.json();
+      document.getElementById('loading-msg').textContent = 'Matrix loaded from database…';
+    }
+  } catch (_) { /* API not running — fall through to JSON file */ }
+
+  if (!data) {
+    const resp = await fetch('../data/similarity_matrix.json');
+    data = await resp.json();
+  }
+
+  // FULL_COUNTRIES = data.countries;
+  // FULL_MATRIX    = data.matrix;
+  // MATRIX         = FULL_MATRIX;
+  // setActiveCountryList(FULL_COUNTRIES);
+  // ACTIVE_MATRIX = MATRIX;
+
+  // Prefer country ordering from MongoDB "countries" collection (/api/trees).
+// Then align/reindex the full matrix to that country list.
+let mongoCountries = [];
+try {
+  const treesRes = await fetch(`${DB_API}/api/trees`);
+  if (treesRes.ok) {
+    const docs = await treesRes.json();
+    mongoCountries = (docs || []).map(d => d?.name || d?.country_name).filter(Boolean);
+  }
+} catch (_) {
+  // API unavailable; keep matrix-provided country order
+}
+
+const matrixCountries = data.countries || [];
+const matrixValues = data.matrix || [];
+
+if (mongoCountries.length) {
+  const idxByNorm = new Map(matrixCountries.map((name, i) => [normalizeCountryName(name), i]));
+  const orderedMongo = [...new Set(mongoCountries)];
+
+  // Keep ALL Mongo countries in active list.
+  FULL_COUNTRIES = orderedMongo;
+  FULL_MATRIX = FULL_COUNTRIES.map(a =>
+    FULL_COUNTRIES.map(b => {
+      const i = idxByNorm.get(normalizeCountryName(a));
+      const j = idxByNorm.get(normalizeCountryName(b));
+      if (i != null && j != null) return Number(matrixValues?.[i]?.[j] ?? (i === j ? 1 : 0));
+      return normalizeCountryName(a) === normalizeCountryName(b) ? 1 : 0;
+    })
+  );
+} else {
+  FULL_COUNTRIES = matrixCountries;
+  FULL_MATRIX    = matrixValues;
+}
+
+MATRIX = FULL_MATRIX;
+setActiveCountryList(FULL_COUNTRIES);
+ACTIVE_MATRIX = MATRIX;
+
+  // Try loading cached MDS coords from DB — skip recomputing if available
+  let mdsFromDB = false;
+  try {
+    const mdsRes = await fetch(`${DB_API}/api/mds`);
+    if (mdsRes.ok) {
+      const mdsData = await mdsRes.json();
+      if (mdsData && mdsData.x && mdsData.x.length === N) {
+        fullMdsCoords = { x: mdsData.x, y: mdsData.y };
+        mdsCoords     = fullMdsCoords;
+        mdsFromDB     = true;
+      }
+    }
+  } catch (_) {}
+
+  if (!mdsFromDB) {
+    document.getElementById('loading-msg').textContent = 'Computing MDS projection…';
+    await tick();
+    fullMdsCoords = classicalMDS();
+    mdsCoords     = fullMdsCoords;
+    // Save to DB so next refresh is instant (fire and forget)
+    fetch(`${DB_API}/api/mds`, {
+      method:  'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body:    JSON.stringify({ x: Array.from(fullMdsCoords.x), y: Array.from(fullMdsCoords.y) }),
+    }).catch(() => {});
+  }
+
+  await loadReferenceGroups();   // reference dropdown is populated only from DB
+  document.getElementById('loading').style.display = 'none';
+  document.getElementById('app').classList.remove('d-none');
+  run();
+}
+
+function showClusterBootError(err) {
+  const loading = document.getElementById('loading');
+  const app = document.getElementById('app');
+  const msg = (err && err.message) ? err.message : String(err || 'Unknown error');
+  if (loading) {
+    loading.innerHTML = `
+      <div class="text-center" style="max-width:760px;padding:16px;">
+        <div class="fw-bold text-danger mb-2">Failed to load clustering page</div>
+        <div class="text-muted small mb-2">Please refresh the page. If this keeps happening, check browser console/network.</div>
+        <pre style="white-space:pre-wrap;text-align:left;background:#fff3f3;border:1px solid #f5c2c7;border-radius:6px;padding:10px;color:#842029;">${msg.replace(/[<>&]/g, s => ({'<':'&lt;','>':'&gt;','&':'&amp;'}[s]))}</pre>
+      </div>
+    `;
+  }
+  if (app) app.classList.remove('d-none');
+}
+
+// Yield to the browser so the loading message updates
+function tick() {
+  return new Promise(r => setTimeout(r, 0));
+}
+
+function clampK(v) {
+  const slider = document.getElementById('k-slider');
+  const minK = +(slider?.min || 2);
+  const maxK = +(slider?.max || Math.max(2, N || 2));
+  const n = Math.round(Number(v));
+  if (!Number.isFinite(n)) return minK;
+  return Math.max(minK, Math.min(maxK, n));
+}
+
+function syncKControls(v, writeInput = true) {
+  const k = clampK(v);
+  const slider = document.getElementById('k-slider');
+  const input  = document.getElementById('k-input');
+  const badge  = document.getElementById('k-badge');
+  if (slider) slider.value = String(k);
+  if (writeInput && input) input.value = String(k);
+  if (badge) badge.textContent = String(k);
+  return k;
+}
+
+// ─── Distance helper ──────────────────────────────────────────────────────────
+function dist(i, j) { return 1 - ACTIVE_MATRIX[i][j]; }
+
+// ─── K-Medoids (PAM) ─────────────────────────────────────────────────────────
+function kmedoids(k, seed, maxIter = 100) {
+  // Seeded PRNG (mulberry32)
+  let s = (seed >>> 0) + 1;
+  const rand = () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+
+  // Pick k initial medoids by sampling without replacement
+  const pool = Array.from({length: N}, (_, i) => i);
+  for (let i = N - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+  let medoids = pool.slice(0, k);
+
+  const assign = (meds) => Array.from({length: N}, (_, i) => {
+    let best = 0, bd = Infinity;
+    for (let m = 0; m < k; m++) { const d = dist(i, meds[m]); if (d < bd) { bd = d; best = m; } }
+    return best;
+  });
+
+  const totalCost = (meds, asgn) => asgn.reduce((s, m, i) => s + dist(i, meds[m]), 0);
+
+  let asgn = assign(medoids);
+  let cost = totalCost(medoids, asgn);
+  let iterations = 0;
+  const medSet = new Set(medoids);
+
+  for (let iter = 0; iter < maxIter; iter++) {
+    iterations++;
+    let improved = false;
+    outer: for (let m = 0; m < k; m++) {
+      for (let c = 0; c < N; c++) {
+        if (medSet.has(c)) continue;
+        const nm = medoids.map((v, i) => i === m ? c : v);
+        const na = assign(nm);
+        const nc = totalCost(nm, na);
+        if (nc < cost - 1e-9) {
+          medoids = nm; asgn = na; cost = nc;
+          medSet.clear(); medoids.forEach(x => medSet.add(x));
+          improved = true; break outer;
+        }
+      }
+    }
+    if (!improved) break;
+  }
+
+  const clusters = Array.from({length: k}, () => []);
+  asgn.forEach((m, i) => clusters[m].push(i));
+  return { medoids, assignments: asgn, clusters, cost, iterations };
+}
+
+
+// The main HAC algorithm. 
+// Takes all 194 countries, each as their own cluster, and repeatedly merges the two closest ones until one cluster remains.
+//  Records every merge (which two clusters merged, at what distance). Stores the result in hacCache so it doesn't recompute if you pick the same linkage again.
+
+// ─── HAC (Lance-Williams) ─────────────────────────────────────────────────────
+function computeHAC(linkage) {
+  if (hacCache[linkage]) return hacCache[linkage];
+
+  const MAX = 2 * N;
+  const d   = new Float32Array(MAX * MAX);
+  for (let i = 0; i < N; i++)
+    for (let j = 0; j < N; j++)
+      d[i * MAX + j] = 1 - ACTIVE_MATRIX[i][j];
+
+  const sizes  = new Int32Array(MAX);
+  for (let i = 0; i < N; i++) sizes[i] = 1;
+
+  const active = new Set(Array.from({length: N}, (_, i) => i));
+  const merges = [];
+  let nextId = N;
+
+  for (let step = 0; step < N - 1; step++) {
+    const arr = [...active];
+    let minD = Infinity, bestA = -1, bestB = -1;
+    for (let i = 0; i < arr.length; i++)
+      for (let j = i + 1; j < arr.length; j++) {
+        const dd = d[arr[i] * MAX + arr[j]];
+        if (dd < minD) { minD = dd; bestA = arr[i]; bestB = arr[j]; }
+      }
+
+    const id = nextId++, sA = sizes[bestA], sB = sizes[bestB];
+    sizes[id] = sA + sB;
+
+    for (const c of active) {
+      if (c === bestA || c === bestB) continue;
+      const dAC = d[bestA * MAX + c], dBC = d[bestB * MAX + c];
+      let nd;
+      if      (linkage === 'single')   nd = Math.min(dAC, dBC);
+      else if (linkage === 'complete') nd = Math.max(dAC, dBC);
+      else if (linkage === 'ward') {
+        const sC = sizes[c];
+        nd = ((sA + sC) * dAC + (sB + sC) * dBC - sC * d[bestA * MAX + bestB]) / (sA + sB + sC);
+      }
+      else                             nd = (sA * dAC + sB * dBC) / (sA + sB); // average
+      d[id * MAX + c] = d[c * MAX + id] = nd;
+    }
+
+    merges.push({ step, cluster_a: bestA, cluster_b: bestB, new_id: id, distance: minD, size: sA + sB });
+    active.delete(bestA); active.delete(bestB); active.add(id);
+  }
+
+  hacCache[linkage] = { merges, n: N };
+  return hacCache[linkage];
+}
+
+async function ensureHAC(linkage) {
+  if (hacCache[linkage]) return hacCache[linkage];
+
+  if (ACTIVE_MATRIX === MATRIX) {
+    try {
+      const res = await fetch(`${DB_API}/api/hac?linkage=${encodeURIComponent(linkage)}`);
+      if (res.ok) {
+        const cached = await res.json();
+        if (cached && cached.merges && cached.n === N) {
+          hacCache[linkage] = cached;
+          return cached;
+        }
+      }
+    } catch (_) {}
+  }
+
+  const result = computeHAC(linkage);
+  if (ACTIVE_MATRIX === MATRIX) {
+    fetch(`${DB_API}/api/hac`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ linkage, merges: result.merges, n: result.n }),
+    }).catch(() => {});
+  }
+  return result;
+}
+
+//Given the merge history, cuts the dendrogram to produce exactly k clusters. 
+// It replays the merges one by one and stops after n - k merges.
+function hacCut(result, k) {
+  const { merges, n } = result;
+  const stop = n - k;
+  const members = Object.fromEntries(Array.from({length: n}, (_, i) => [i, [i]]));
+  const active  = new Set(Array.from({length: n}, (_, i) => i));
+  let cutDist = 0;
+
+  for (let i = 0; i < stop; i++) {
+    const m = merges[i];
+    members[m.new_id] = [...members[m.cluster_a], ...members[m.cluster_b]];
+    active.delete(m.cluster_a); active.delete(m.cluster_b); active.add(m.new_id);
+    cutDist = m.distance;
+  }
+
+  const asgn = new Array(n).fill(0);
+  const clusters = [];
+  [...active].sort((a, b) => a - b).forEach((cid, ci) => {
+    clusters.push(members[cid]);
+    members[cid].forEach(i => asgn[i] = ci);
+  });
+  return { assignments: asgn, clusters, cutDistance: cutDist };
+}
+//Same idea but instead of stopping at a fixed k, it stops when the next merge would exceed the threshold distance.
+//  This is what the slider controls.
+function hacCutByDistance(result, threshold) {
+  const { merges, n } = result;
+  const members = Object.fromEntries(Array.from({length: n}, (_, i) => [i, [i]]));
+  const active  = new Set(Array.from({length: n}, (_, i) => i));
+
+  for (const m of merges) {
+    if (m.distance > threshold) break;
+    members[m.new_id] = [...members[m.cluster_a], ...members[m.cluster_b]];
+    active.delete(m.cluster_a); active.delete(m.cluster_b); active.add(m.new_id);
+  }
+
+  const asgn = new Array(n).fill(0);
+  const clusters = [];
+  [...active].sort((a, b) => a - b).forEach((cid, ci) => {
+    clusters.push(members[cid]);
+    members[cid].forEach(i => asgn[i] = ci);
+  });
+  return { assignments: asgn, clusters, cutDistance: threshold };
+}
+
+// Looks at all merge distances in order, finds the biggest jump between two consecutive merges, and returns the midpoint of that jump as the suggested best cut distance.
+function findLargestGapCut(hacRes) {
+  const dists = hacRes.merges.map(m => m.distance);
+  let maxGap = -1, bestIdx = dists.length - 1;
+  for (let i = 1; i < dists.length; i++) {
+    const gap = dists[i] - dists[i - 1];
+    if (gap > maxGap) { maxGap = gap; bestIdx = i; }
+  }
+  // Place cut midway between the two merges bracketing the largest gap
+  return (dists[bestIdx - 1] + dists[bestIdx]) / 2;
+}
+//Sets up the cut slider range based on the HAC result, then calls findLargestGapCut() to auto-set the slider to the best starting position.
+function findCutForK(hacRes, targetK) {
+  const dists = hacRes.merges.map(m => m.distance);
+  for (let i = 0; i < dists.length; i++) {
+    if (hacCutByDistance(hacRes, dists[i]).clusters.length <= targetK) {
+      if (i === 0) return dists[0] * 0.5;
+      return (dists[i - 1] + dists[i]) / 2;
+    }
+  }
+  return dists[dists.length - 1];
+}
+
+function initCutSlider(linkage) {
+  const hacRes = hacCache[linkage] || computeHAC(linkage);
+  const maxD   = hacRes.merges[hacRes.merges.length - 1]?.distance || 1;
+  const slider = document.getElementById('cut-slider');
+  slider.max   = maxD.toFixed(6);
+  slider.step  = (maxD / 1000).toFixed(6);
+
+  const best       = findLargestGapCut(hacRes);
+  const suggestedK = hacCutByDistance(hacRes, best).clusters.length;
+
+  if (suggestedK > 20) {
+    const fallbackK   = 7;
+    const fallbackCut = findCutForK(hacRes, fallbackK);
+    slider.value = fallbackCut.toFixed(6);
+    updateCutBadges(hacRes, fallbackCut);
+    updateKHint(hacRes, fallbackCut, suggestedK);
+  } else {
+    slider.value = best.toFixed(6);
+    updateCutBadges(hacRes, best);
+    updateKHint(hacRes, best, null);
+  }
+}
+//Updates the two small badges next to the slider — 
+// the current distance value and how many clusters that distance produces.
+function updateCutBadges(hacRes, threshold) {
+  document.getElementById('cut-badge').textContent = (+threshold).toFixed(3);
+  const k = hacCutByDistance(hacRes, +threshold).clusters.length;
+  document.getElementById('cut-k-badge').textContent = `${k} cluster${k !== 1 ? 's' : ''}`;
+}
+
+function updateKHint(hacRes, currentThreshold, fallbackFromK = null) {
+  const hint = document.getElementById('hac-k-hint');
+  if (!hint) return;
+  const optimalCut = findLargestGapCut(hacRes);
+  const optimalK   = hacCutByDistance(hacRes, optimalCut).clusters.length;
+  const currentK   = hacCutByDistance(hacRes, +currentThreshold).clusters.length;
+  let msg = '';
+  if (fallbackFromK != null) {
+    msg = `Note: Largest-gap rule produced k=${fallbackFromK} (too many). Defaulted to k=7 for multi-dimensional features.`;
+    hint.style.color = '#E65100';
+  } else if (currentK === optimalK) {
+    msg = `Suggested optimal k: ${optimalK}`;
+    hint.style.color = '';
+  } else {
+    msg = `Current: ${currentK} clusters  |  Suggested optimal: ${optimalK} clusters`;
+    hint.style.color = '#E65100';
+  }
+  hint.textContent = msg;
+}
+
+// ─── Evaluation ───────────────────────────────────────────────────────────────
+function silhouette(asgn) {
+  const k = Math.max(...asgn) + 1;
+  const clusters = Array.from({length: k}, () => []);
+  asgn.forEach((c, i) => clusters[c].push(i));
+  let total = 0;
+  for (let i = 0; i < N; i++) {
+    const ci = asgn[i], same = clusters[ci].filter(j => j !== i);
+    if (!same.length) continue;
+    const a = same.reduce((s, j) => s + dist(i, j), 0) / same.length;
+    let b = Infinity;
+    for (let c = 0; c < k; c++) {
+      if (c === ci || !clusters[c].length) continue;
+      const avg = clusters[c].reduce((s, j) => s + dist(i, j), 0) / clusters[c].length;
+      if (avg < b) b = avg;
+    }
+    const denom = Math.max(a, b);
+    total += denom > 0 ? (b - a) / denom : 0;
+  }
+  return total / N;
+}
+
+function daviesBouldin(asgn) {
+  const k = Math.max(...asgn) + 1;
+  const clusters = Array.from({length: k}, () => []);
+  asgn.forEach((c, i) => clusters[c].push(i));
+
+  const medoids = clusters.map(members => {
+    if (members.length === 1) return members[0];
+    let best = members[0], bestSum = Infinity;
+    for (const p of members) {
+      const s = members.reduce((sum, q) => sum + (p !== q ? dist(p, q) : 0), 0);
+      if (s < bestSum) { bestSum = s; best = p; }
+    }
+    return best;
+  });
+
+  const scatter = clusters.map((members, c) => {
+    if (members.length <= 1) return 0;
+    const m = medoids[c];
+    return members.filter(j => j !== m).reduce((s, j) => s + dist(m, j), 0) / (members.length - 1);
+  });
+
+  let db = 0;
+  for (let i = 0; i < k; i++) {
+    let maxR = 0;
+    for (let j = 0; j < k; j++) {
+      if (i === j) continue;
+      const inter = dist(medoids[i], medoids[j]);
+      if (inter === 0) continue;
+      maxR = Math.max(maxR, (scatter[i] + scatter[j]) / inter);
+    }
+    db += maxR;
+  }
+  return db / k;
+}
+
+// ─── Classical MDS ────────────────────────────────────────────────────────────
+function adjustedSilhouetteScore(rawSilhouette) {
+  if (!Number.isFinite(rawSilhouette)) return 0;
+  return Math.max(0, Math.min(1, (rawSilhouette + 1) / 2));
+}
+
+function adjustedDaviesBouldinScore(rawDaviesBouldin) {
+  if (!Number.isFinite(rawDaviesBouldin) || rawDaviesBouldin < 0) return 0;
+  return 1 / (1 + rawDaviesBouldin);
+}
+
+function classicalMDS() {
+  // Squared distance matrix
+  const D2 = Array.from({length: N}, (_, i) => Array.from({length: N}, (_, j) => dist(i,j) ** 2));
+
+  const rowMeans  = D2.map(row => row.reduce((s, x) => s + x, 0) / N);
+  const colMeans  = Array.from({length: N}, (_, j) => D2.reduce((s, row) => s + row[j], 0) / N);
+  const totalMean = rowMeans.reduce((s, x) => s + x, 0) / N;
+
+  // Double-center -> B matrix
+  const B = D2.map((row, i) => row.map((v, j) => -0.5 * (v - rowMeans[i] - colMeans[j] + totalMean)));
+
+  const matVec = (M, v) => M.map(row => row.reduce((s, m, j) => s + m * v[j], 0));
+  const norm   = v => { const n = Math.sqrt(v.reduce((s, x) => s + x*x, 0)); return n > 0 ? v.map(x => x/n) : v; };
+
+  function powerIter(M, iters = 300) {
+    // deterministic start: use row sums
+    let v = norm(M.map(row => row.reduce((s, x) => s + x, 0)));
+    for (let i = 0; i < iters; i++) v = norm(matVec(M, v));
+    const Bv  = matVec(M, v);
+    const lam = v.reduce((s, vi, i) => s + vi * Bv[i], 0);
+    return { v, lam };
+  }
+
+  // First eigenvector
+  const { v: v1, lam: l1 } = powerIter(B);
+  // Deflate
+  const B2 = B.map((row, i) => row.map((b, j) => b - l1 * v1[i] * v1[j]));
+  const { v: v2, lam: l2 } = powerIter(B2);
+
+  return {
+    x: v1.map(vi => vi * Math.sqrt(Math.max(0, l1))),
+    y: v2.map(vi => vi * Math.sqrt(Math.max(0, l2)))
+  };
+}
+
+// ─── Render: MDS scatter plot ─────────────────────────────────────────────────
+function renderScatter(asgn, medoids) {
+  const W = document.getElementById('viz-area').clientWidth || 680;
+  const H = 575, mg = {top:15, right:15, bottom:30, left:30};
+  const iw = W - mg.left - mg.right, ih = H - mg.top - mg.bottom;
+  const { x, y } = mdsCoords;
+
+  // Display-only transform: push cluster centers apart while preserving
+  // local within-cluster geometry so clusters are visually easier to separate.
+  const CLUSTER_SEPARATION = 1.55;
+  const k = Math.max(...asgn) + 1;
+  const centroids = Array.from({ length: k }, () => ({ x: 0, y: 0, n: 0 }));
+  for (let i = 0; i < N; i++) {
+    const c = asgn[i];
+    centroids[c].x += x[i];
+    centroids[c].y += y[i];
+    centroids[c].n += 1;
+  }
+  centroids.forEach(c => {
+    if (c.n > 0) {
+      c.x /= c.n;
+      c.y /= c.n;
+    }
+  });
+
+  const xDisp = new Array(N);
+  const yDisp = new Array(N);
+  for (let i = 0; i < N; i++) {
+    const c = centroids[asgn[i]];
+    const dx = x[i] - c.x;
+    const dy = y[i] - c.y;
+    xDisp[i] = c.x * CLUSTER_SEPARATION + dx;
+    yDisp[i] = c.y * CLUSTER_SEPARATION + dy;
+  }
+
+  document.getElementById('viz-area').innerHTML = `
+    <div class="viz-toolbar">
+      <button type="button" class="btn btn-outline-secondary btn-sm" id="scatter-zoom-in">Zoom In</button>
+      <button type="button" class="btn btn-outline-secondary btn-sm" id="scatter-zoom-out">Zoom Out</button>
+      <button type="button" class="btn btn-outline-secondary btn-sm" id="scatter-zoom-reset">Reset</button>
+      <button type="button" class="btn btn-outline-primary btn-sm" id="scatter-fullscreen">Full Screen</button>
+      <button type="button" class="btn btn-outline-secondary btn-sm active" id="scatter-toggle-hulls">Cluster Areas</button>
+      <button type="button" class="btn btn-outline-secondary btn-sm active" id="scatter-toggle-medoids">Medoids</button>
+      <button type="button" class="btn btn-outline-secondary btn-sm" id="scatter-toggle-labels">Labels</button>
+      <span class="viz-zoom-readout" id="scatter-zoom-readout">100%</span>
+      <span class="text-muted small ms-1">Scroll to zoom, drag to pan. Labels appear as you zoom in.</span>
+    </div>
+    <div class="cluster-overview" id="scatter-cluster-overview"></div>
+  `;
+  const svg = d3.select('#viz-area').append('svg')
+    .attr('width', '100%')
+    .attr('height', H)
+    .attr('viewBox', `0 0 ${W} ${H}`)
+    .attr('preserveAspectRatio', 'xMidYMid meet');
+  const g   = svg.append('g').attr('transform', `translate(${mg.left},${mg.top})`);
+
+  const xs = d3.scaleLinear().domain(d3.extent(xDisp)).range([0, iw]).nice();
+  const ys = d3.scaleLinear().domain(d3.extent(yDisp)).range([ih, 0]).nice();
+  const xAxis = g.append('g').attr('transform', `translate(0,${ih})`);
+  const yAxis = g.append('g');
+  const clipId = `scatter-clip-${Date.now()}`;
+  svg.append('defs').append('clipPath').attr('id', clipId)
+    .append('rect').attr('x', mg.left).attr('y', mg.top).attr('width', iw).attr('height', ih);
+  const plot = g.append('g').attr('clip-path', `url(#${clipId})`);
+  const hullLayer = plot.append('g');
+  const pointLayer = plot.append('g');
+  const medoidLayer = plot.append('g');
+  const labelLayer = plot.append('g');
+
+  // Axis labels
+  xAxis.call(d3.axisBottom(xs).ticks(5).tickFormat(() => ''))
+    .call(axis => axis.select('.domain').attr('stroke', '#ccc'));
+  yAxis.call(d3.axisLeft(ys).ticks(5).tickFormat(() => ''))
+    .call(axis => axis.select('.domain').attr('stroke', '#ccc'));
+
+  // Human-readable axis labels
+  g.append('text')
+    .attr('x', iw / 2)
+    .attr('y', ih + 24)
+    .attr('text-anchor', 'middle')
+    .attr('font-size', '11px')
+    .attr('fill', '#666')
+    .text('Dimension 1 (unitless similarity-map axis)');
+
+  g.append('text')
+    .attr('transform', `translate(${-20},${ih / 2}) rotate(-90)`)
+    .attr('text-anchor', 'middle')
+    .attr('font-size', '11px')
+    .attr('fill', '#666')
+    .text('Dimension 2 (unitless similarity-map axis)');
+
+  const tooltip = d3.select('body').selectAll('#scat-tip').data([1]).join('div')
+    .attr('id','scat-tip')
+    .style('position','fixed').style('background','white').style('border','1px solid #ccc')
+    .style('padding','6px 10px').style('border-radius','6px').style('font-size','12px')
+    .style('pointer-events','none').style('display','none').style('z-index','999').style('box-shadow','0 2px 8px rgba(0,0,0,.15)');
+
+  const isMed = new Set(medoids);
+  const clusterSizes = d3.rollup(d3.range(N), v => v.length, i => asgn[i]);
+  const medoidByCluster = new Map((medoids || []).map((idx, ci) => [ci, idx]));
+  let showHulls = true;
+  let showMedoids = true;
+  let forceLabels = false;
+
+  const clusterOverview = document.getElementById('scatter-cluster-overview');
+  if (clusterOverview) {
+    clusterOverview.innerHTML = d3.range(k).map(ci => {
+      const med = medoidByCluster.get(ci);
+      return `
+        <button type="button" class="cluster-pill" data-cluster="${ci}" style="color:${col(ci)}">
+          Cluster ${ci + 1}: ${clusterSizes.get(ci) || 0}
+          ${med != null ? ` · medoid ${dname(med)}` : ''}
+        </button>`;
+    }).join('');
+  }
+
+  function pointTooltip(i) {
+    const ci = asgn[i];
+    const medoid = medoidByCluster.get(ci);
+    const sim = medoid != null ? Number(ACTIVE_MATRIX?.[i]?.[medoid]) : null;
+    const distance = Number.isFinite(sim) ? (1 - sim).toFixed(3) : 'n/a';
+    const simText = Number.isFinite(sim) ? sim.toFixed(3) : 'n/a';
+    const role = isMed.has(i) ? 'medoid' : 'country';
+    return `
+      <strong>${dname(i)}</strong><br>
+      Cluster ${ci + 1} · ${clusterSizes.get(ci) || 0} countries<br>
+      Role: ${role}<br>
+      Medoid: ${medoid != null ? dname(medoid) : 'n/a'}<br>
+      Similarity to medoid: ${simText}<br>
+      Distance to medoid: ${distance}
+    `;
+  }
+
+  function hullPathForCluster(ci, zx = xs, zy = ys) {
+    const pts = d3.range(N)
+      .filter(i => asgn[i] === ci)
+      .map(i => [zx(xDisp[i]), zy(yDisp[i])]);
+    if (pts.length < 3) return '';
+    const hull = d3.polygonHull(pts);
+    return hull ? `M${hull.map(p => p.join(',')).join('L')}Z` : '';
+  }
+
+  const hulls = hullLayer.selectAll('path').data(d3.range(k)).join('path')
+    .attr('d', ci => hullPathForCluster(ci))
+    .attr('fill', ci => col(ci))
+    .attr('fill-opacity', 0.09)
+    .attr('stroke', ci => col(ci))
+    .attr('stroke-opacity', 0.5)
+    .attr('stroke-width', 1.2)
+    .attr('stroke-linejoin', 'round')
+    .attr('pointer-events', 'none');
+
+  const medoidHalos = medoidLayer.selectAll('circle').data(medoids || []).join('circle')
+    .attr('cx', i => xs(xDisp[i]))
+    .attr('cy', i => ys(yDisp[i]))
+    .attr('r', 15)
+    .attr('fill', 'none')
+    .attr('stroke', i => col(asgn[i]))
+    .attr('stroke-width', 2.2)
+    .attr('stroke-dasharray', '4,3')
+    .attr('pointer-events', 'none');
+
+  const medoidLabels = medoidLayer.selectAll('text').data(medoids || []).join('text')
+    .attr('x', i => xs(xDisp[i]) + 12)
+    .attr('y', i => ys(yDisp[i]) - 12)
+    .attr('font-size', '10px')
+    .attr('font-weight', 700)
+    .attr('fill', i => col(asgn[i]))
+    .attr('paint-order', 'stroke')
+    .attr('stroke', 'white')
+    .attr('stroke-width', 3)
+    .attr('pointer-events', 'none')
+    .text(i => `medoid: ${dname(i)}`);
+
+  const circles = pointLayer.selectAll('circle').data(d3.range(N)).join('circle')
+    .attr('cx', i => xs(xDisp[i])).attr('cy', i => ys(yDisp[i]))
+    .attr('r',  i => isMed.has(i) ? 9 : 4.5)
+    .attr('fill',   i => col(asgn[i]))
+    .attr('stroke', i => isMed.has(i) ? '#222' : 'white')
+    .attr('stroke-width', i => isMed.has(i) ? 2 : 0.8)
+    .attr('opacity', 0.88)
+    .on('mouseover', (ev, i) => tooltip.style('display','block')
+      .html(pointTooltip(i)))
+    .on('mousemove', ev => tooltip.style('left',(ev.clientX+14)+'px').style('top',(ev.clientY-10)+'px'))
+    .on('mouseout',  ()  => tooltip.style('display','none'));
+
+  const labels = labelLayer.selectAll('text').data(d3.range(N)).join('text')
+    .attr('x', i => xs(xDisp[i]) + 7)
+    .attr('y', i => ys(yDisp[i]) + 3)
+    .attr('font-size', '10px')
+    .attr('font-weight', i => isMed.has(i) ? 700 : 500)
+    .attr('fill', i => col(asgn[i]))
+    .attr('paint-order', 'stroke')
+    .attr('stroke', 'white')
+    .attr('stroke-width', 3)
+    .attr('pointer-events', 'none')
+    .style('display', 'none')
+    .text(i => dname(i));
+
+  const zoomSurface = plot.insert('rect', ':first-child')
+    .attr('x', 0).attr('y', 0).attr('width', iw).attr('height', ih)
+    .attr('fill', 'transparent')
+    .style('cursor', 'grab');
+
+  function redrawZoom(ev) {
+    const t = ev.transform;
+    const zx = t.rescaleX(xs);
+    const zy = t.rescaleY(ys);
+    xAxis.call(d3.axisBottom(zx).ticks(5).tickFormat(() => ''))
+      .call(axis => axis.select('.domain').attr('stroke', '#ccc'));
+    yAxis.call(d3.axisLeft(zy).ticks(5).tickFormat(() => ''))
+      .call(axis => axis.select('.domain').attr('stroke', '#ccc'));
+    circles
+      .attr('cx', i => zx(xDisp[i]))
+      .attr('cy', i => zy(yDisp[i]))
+      .attr('r', i => (isMed.has(i) ? 9 : 4.5) / Math.sqrt(Math.max(1, t.k * 0.35)));
+    hulls
+      .attr('d', ci => hullPathForCluster(ci, zx, zy))
+      .style('display', showHulls ? null : 'none');
+    medoidHalos
+      .attr('cx', i => zx(xDisp[i]))
+      .attr('cy', i => zy(yDisp[i]))
+      .attr('r', 15 / Math.sqrt(Math.max(1, t.k * 0.25)))
+      .style('display', showMedoids ? null : 'none');
+    medoidLabels
+      .attr('x', i => zx(xDisp[i]) + 12)
+      .attr('y', i => zy(yDisp[i]) - 12)
+      .style('display', showMedoids ? null : 'none');
+    labels
+      .attr('x', i => zx(xDisp[i]) + 8)
+      .attr('y', i => zy(yDisp[i]) + 3)
+      .style('display', forceLabels || t.k >= 2.2 ? null : 'none');
+    const readout = document.getElementById('scatter-zoom-readout');
+    if (readout) readout.textContent = `${Math.round(t.k * 100)}%`;
+  }
+
+  const zoom = d3.zoom()
+    .scaleExtent([0.8, 18])
+    .translateExtent([[-iw, -ih], [iw * 2, ih * 2]])
+    .extent([[0, 0], [iw, ih]])
+    .on('zoom', redrawZoom);
+  svg.call(zoom);
+  zoomSurface.on('mousedown', () => zoomSurface.style('cursor', 'grabbing'))
+    .on('mouseup mouseleave', () => zoomSurface.style('cursor', 'grab'));
+  document.getElementById('scatter-zoom-in')?.addEventListener('click', () => svg.transition().duration(160).call(zoom.scaleBy, 1.6));
+  document.getElementById('scatter-zoom-out')?.addEventListener('click', () => svg.transition().duration(160).call(zoom.scaleBy, 0.625));
+  document.getElementById('scatter-zoom-reset')?.addEventListener('click', () => svg.transition().duration(180).call(zoom.transform, d3.zoomIdentity));
+  document.getElementById('scatter-fullscreen')?.addEventListener('click', () => {
+    const card = document.getElementById('viz-area')?.closest('.card');
+    if (!document.fullscreenElement) card?.requestFullscreen?.();
+    else document.exitFullscreen?.();
+  });
+  document.getElementById('scatter-toggle-hulls')?.addEventListener('click', (ev) => {
+    showHulls = !showHulls;
+    ev.currentTarget.classList.toggle('active', showHulls);
+    hulls.style('display', showHulls ? null : 'none');
+  });
+  document.getElementById('scatter-toggle-medoids')?.addEventListener('click', (ev) => {
+    showMedoids = !showMedoids;
+    ev.currentTarget.classList.toggle('active', showMedoids);
+    medoidHalos.style('display', showMedoids ? null : 'none');
+    medoidLabels.style('display', showMedoids ? null : 'none');
+  });
+  document.getElementById('scatter-toggle-labels')?.addEventListener('click', (ev) => {
+    forceLabels = !forceLabels;
+    ev.currentTarget.classList.toggle('active', forceLabels);
+    labels.style('display', forceLabels ? null : 'none');
+  });
+  document.querySelectorAll('#scatter-cluster-overview .cluster-pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const ci = Number(btn.dataset.cluster);
+      const members = d3.range(N).filter(i => asgn[i] === ci);
+      if (!members.length) return;
+      const minX = d3.min(members, i => xs(xDisp[i]));
+      const maxX = d3.max(members, i => xs(xDisp[i]));
+      const minY = d3.min(members, i => ys(yDisp[i]));
+      const maxY = d3.max(members, i => ys(yDisp[i]));
+      const boxW = Math.max(24, maxX - minX);
+      const boxH = Math.max(24, maxY - minY);
+      const scale = Math.min(10, Math.max(1.4, 0.74 / Math.max(boxW / iw, boxH / ih)));
+      const cx = (minX + maxX) / 2;
+      const cy = (minY + maxY) / 2;
+      const transform = d3.zoomIdentity
+        .translate(iw / 2 - scale * cx, ih / 2 - scale * cy)
+        .scale(scale);
+      svg.transition().duration(260).call(zoom.transform, transform);
+    });
+  });
+
+  // Compact in-plot legend (countries vs medoids)
+  const legend = g.append('g').attr('transform', 'translate(8, 8)');
+  legend.append('rect')
+    .attr('x', 0).attr('y', 0).attr('width', 170).attr('height', 52)
+    .attr('rx', 8)
+    .attr('fill', '#ffffff')
+    .attr('stroke', '#d9dee6');
+  legend.append('text')
+    .attr('x', 10).attr('y', 16)
+    .attr('font-size', '11px')
+    .attr('font-weight', '600')
+    .attr('fill', '#333')
+    .text('Legend');
+  legend.append('circle')
+    .attr('cx', 16).attr('cy', 32).attr('r', 4.5)
+    .attr('fill', '#6c757d').attr('stroke', 'white').attr('stroke-width', 0.8);
+  legend.append('text')
+    .attr('x', 28).attr('y', 35)
+    .attr('font-size', '10px')
+    .attr('fill', '#555')
+    .text('Country');
+  legend.append('circle')
+    .attr('cx', 96).attr('cy', 32).attr('r', 8)
+    .attr('fill', '#6c757d').attr('stroke', '#222').attr('stroke-width', 2);
+  legend.append('text')
+    .attr('x', 110).attr('y', 35)
+    .attr('font-size', '10px')
+    .attr('fill', '#555')
+    .text('Medoid');
+}
+
+// ─── Render: dendrogram ───────────────────────────────────────────────────────
+function renderDendrogram(hacResult, cut, cutLineAt) {
+  const { merges } = hacResult;
+  const { assignments: asgn, clusters, cutDistance } = cut;
+
+  // Leaf order: group by cluster for visual clarity
+  const leafOrder = [];
+  for (const cl of clusters) for (const idx of cl) leafOrder.push(idx);
+  const posOf = new Array(N);
+  leafOrder.forEach((idx, p) => posOf[idx] = p);
+
+  // y positions: leaves by posOf, internals by average of children
+  const nodeY = new Array(2 * N).fill(0);
+  for (let i = 0; i < N; i++) nodeY[i] = posOf[i];
+  merges.forEach(m => { nodeY[m.new_id] = (nodeY[m.cluster_a] + nodeY[m.cluster_b]) / 2; });
+
+  // x = merge distance; leaves at 0
+  const nodeX = new Array(2 * N).fill(0);
+  merges.forEach(m => { nodeX[m.new_id] = m.distance; });
+
+  // Cluster color for each node (−1 if mixed)
+  const nodeClr = new Array(2 * N).fill(-1);
+  for (let i = 0; i < N; i++) nodeClr[i] = asgn[i];
+  merges.forEach(m => {
+    const ca = nodeClr[m.cluster_a], cb = nodeClr[m.cluster_b];
+    nodeClr[m.new_id] = (ca !== -1 && ca === cb) ? ca : -1;
+  });
+
+  const leafH = 11, mg = {top:22, right:165, bottom:10, left:50};
+  const W = 900, w = W - mg.left - mg.right, H = N * leafH;
+  const maxD = merges[merges.length - 1]?.distance || 1;
+  const xS = d3.scaleLinear().domain([0, maxD]).range([w, 0]); // leaves right
+  const yS = d3.scaleLinear().domain([0, N - 1]).range([0, H]);
+
+  document.getElementById('viz-area').innerHTML =
+    '<div id="dend-scroll" style="overflow-y:auto;max-height:590px;"></div>';
+  const svg = d3.select('#dend-scroll').append('svg')
+    .attr('width', W).attr('height', H + mg.top + mg.bottom);
+  const g = svg.append('g').attr('transform', `translate(${mg.left},${mg.top})`);
+
+  // Draw merge elbows
+  merges.forEach(m => {
+    const xP  = xS(m.distance);
+    const yA  = yS(nodeY[m.cluster_a]), yB = yS(nodeY[m.cluster_b]);
+    const xA  = xS(nodeX[m.cluster_a]), xB = xS(nodeX[m.cluster_b]);
+    const clr = nodeClr[m.new_id] >= 0 ? col(nodeClr[m.new_id]) : '#ccc';
+    const w1  = nodeClr[m.new_id] >= 0 ? 1.4 : 1.0;
+
+    g.append('line').attr('x1',xA).attr('y1',yA).attr('x2',xP).attr('y2',yA).attr('stroke',clr).attr('stroke-width',w1);
+    g.append('line').attr('x1',xB).attr('y1',yB).attr('x2',xP).attr('y2',yB).attr('stroke',clr).attr('stroke-width',w1);
+    g.append('line').attr('x1',xP).attr('y1',yA).attr('x2',xP).attr('y2',yB).attr('stroke',clr).attr('stroke-width',w1);
+  });
+
+  // Cut line
+  const linePos = cutLineAt != null ? cutLineAt : cutDistance;
+  if (linePos > 0) {
+    const xC = xS(linePos);
+    g.append('line').attr('x1',xC).attr('y1',0).attr('x2',xC).attr('y2',H)
+      .attr('stroke','#e74c3c').attr('stroke-dasharray','5,3').attr('stroke-width',1.5);
+    g.append('text').attr('x',xC+3).attr('y',12).attr('fill','#e74c3c')
+      .attr('font-size','9px').text(`k=${clusters.length} cut`);
+  }
+
+  // Country name labels
+  leafOrder.forEach((idx, p) => {
+    g.append('text').attr('x', w + 6).attr('y', yS(p) + 3.5)
+      .attr('fill', col(asgn[idx])).attr('font-size','9px').attr('dominant-baseline','middle')
+      .text(dname(idx));
+  });
+
+  // Distance axis
+  g.append('g').call(d3.axisTop(xS).ticks(6).tickFormat(d3.format('.2f')))
+    .call(a => a.select('.domain').attr('stroke','#aaa'))
+    .call(a => a.selectAll('text').attr('font-size','8px'));
+  g.append('text').attr('x', w/2).attr('y', -14)
+    .attr('text-anchor','middle').attr('font-size','9px').attr('fill','#666').text('Distance (1 − similarity)');
+}
+
+// ─── Cluster feature profile ──────────────────────────────────────────────────
+function clusterFeatureProfile(members) {
+  if (!TREES_RAW.length) return null;
+
+  // In feature mode use only the selected attrs; in full-tree mode scan everything
+  let attrsToCheck;
+  if (ACTIVE_ATTRS && ACTIVE_ATTRS.size) {
+    attrsToCheck = [...ACTIVE_ATTRS];
+  } else {
+    const attrSet = new Set();
+    members.forEach(idx => (TREES_RAW[idx].children || []).forEach(c => attrSet.add(nodeLabel(c))));
+    attrsToCheck = [...attrSet];
+  }
+
+  const results = [];
+  for (const attr of attrsToCheck) {
+    const present = members.filter(idx =>
+      (TREES_RAW[idx].children || []).some(c => nodeLabel(c) === attr)
+    );
+    if (!present.length) continue;
+
+    // Collect leaf values from this subtree across present cluster members
+    const freq = new Map();
+    for (const idx of present) {
+      const child = (TREES_RAW[idx].children || []).find(c => nodeLabel(c) === attr);
+      const collect = n => {
+        if (isLeaf(n)) freq.set(nodeLabel(n), (freq.get(nodeLabel(n)) || 0) + 1);
+        else (n.children || []).forEach(collect);
+      };
+      collect(child);
+    }
+
+    const topVals = [...freq.entries()]
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 3)
+      .map(([v]) => v.replace(/_/g, ' '));
+
+    results.push({
+      attr,
+      count: present.length,
+      pct:   Math.round(present.length / members.length * 100),
+      topVals
+    });
+  }
+
+  const sorted = results.sort((a, b) => b.pct - a.pct);
+  // In full-tree mode cap at 10 rows to keep the cards readable
+  return ACTIVE_ATTRS ? sorted : sorted.slice(0, 10);
+}
+
+// ─── Render: cluster cards ────────────────────────────────────────────────────
+const _STATUS_CFG = {
+  tp:      { bg: '#d4edda', fg: '#155724', icon: '✓ ' },
+  fp:      { bg: '#f8d7da', fg: '#721c24', icon: '✗ ' },
+  fn:      { bg: '#fff3cd', fg: '#856404', icon: '~ ' },
+  unknown: { bg: null,      fg: null,      icon: ''   },
+};
+
+function _chipStyle(idx, ci, med, statusResult) {
+  const c = col(ci);
+  if (!statusResult) {
+    return {
+      bg:      `${c}22`,
+      fg:      c,
+      border:  med ? `border-color:${c};` : '',
+      icon:    '',
+      tooltip: '',
+    };
+  }
+  const { statusMap, clusterMajority, refGroupDominant, refLabels } = statusResult;
+  const status = statusMap.get(idx) || 'unknown';
+  const cfg    = _STATUS_CFG[status];
+  const refGroup = refLabels[idx];
+  const majority = clusterMajority[ci];
+
+  let tooltip = '';
+  if (status === 'tp') {
+    tooltip = `Correctly placed — Reference: ${refGroup}`;
+  } else if (status === 'fp') {
+    tooltip = `Wrong cluster — Reference: ${refGroup}, Cluster majority: ${majority}`;
+  } else if (status === 'fn') {
+    const domCluster = refGroupDominant.get(refGroup);
+    tooltip = `Separated from group — Reference: ${refGroup}, Most of group is in Cluster ${domCluster + 1}`;
+  } else {
+    tooltip = 'No reference data';
+  }
+
+  return {
+    bg:      cfg.bg  || `${c}22`,
+    fg:      cfg.fg  || c,
+    border:  med ? `border-color:${cfg.fg || c};` : '',
+    icon:    cfg.icon,
+    tooltip,
+  };
+}
+
+let _clusterViewState = 'algo'; // 'algo' | 'true'
+let _lastRenderArgs   = null;
+
+function renderClusters(asgn, clusters, medoids, statusResult) {
+  _lastRenderArgs = { asgn, clusters, medoids, statusResult };
+  _clusterViewState = 'algo';
+  _updateToggleBtn();
+  _renderAlgoClusters(asgn, clusters, medoids, statusResult);
+}
+
+function computeClusterStats(members) {
+  const hdiVals = [], gdpVals = [];
+  members.forEach(idx => {
+    const tree = TREES_RAW[idx];
+    if (!tree) return;
+    const hdiNode = (tree.children || []).find(c => nodeLabel(c) === 'hdi');
+    if (hdiNode) {
+      const collect = n => {
+        if (isLeaf(n)) { const v = parseNumericValue(nodeLabel(n)); if (v != null && v > 0 && v <= 1) hdiVals.push(v); }
+        (n.children || []).forEach(collect);
+      };
+      collect(hdiNode);
+    }
+    const gdpNode = (tree.children || []).find(c => nodeLabel(c) === 'per_capita');
+    if (gdpNode) {
+      const collect = n => {
+        if (isLeaf(n)) { const v = parseNumericValue(nodeLabel(n)); if (v != null && v > 100 && v < 200000) gdpVals.push(v); }
+        (n.children || []).forEach(collect);
+      };
+      collect(gdpNode);
+    }
+  });
+  const avgHdi = hdiVals.length ? (hdiVals.reduce((s,v) => s+v, 0) / hdiVals.length).toFixed(3) : null;
+  const avgGdp = gdpVals.length ? Math.round(gdpVals.reduce((s,v) => s+v, 0) / gdpVals.length).toLocaleString() : null;
+  const minGdp = gdpVals.length ? Math.round(Math.min(...gdpVals)).toLocaleString() : null;
+  const maxGdp = gdpVals.length ? Math.round(Math.max(...gdpVals)).toLocaleString() : null;
+  return { avgHdi, avgGdp, minGdp, maxGdp, hdiCount: hdiVals.length, gdpCount: gdpVals.length };
+}
+
+function _renderAlgoClusters(asgn, clusters, medoids, statusResult) {
+  const medSet = new Set(medoids || []);
+  document.getElementById('cluster-cards').innerHTML = clusters.map((members, ci) => {
+    const c      = col(ci);
+    const medoid = medoids ? dname(medoids[ci]) : null;
+    const chips  = members.map(idx => {
+      const med  = medSet.has(idx);
+      const s    = _chipStyle(idx, ci, med, statusResult);
+      const attr = s.tooltip ? ` title="${s.tooltip}"` : '';
+      return `<span class="cluster-chip${med?' medoid-chip':''}"
+        style="background:${s.bg};color:${s.fg};${s.border}"${attr}>${s.icon}${dname(idx)}${med?' ★':''}
+      </span>`;
+    }).join('');
+
+    // Economic stats — only in selected-features mode (ACTIVE_ATTRS set) when trees are loaded
+    const statsHtml = (ACTIVE_ATTRS && TREES_RAW.length) ? (() => {
+      const { avgHdi, avgGdp, minGdp, maxGdp } = computeClusterStats(members);
+      if (!avgHdi && !avgGdp) return '';
+      return `<div class="cluster-stats mt-2 pt-2 border-top">
+        <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#6c757d;margin-bottom:4px;">Cluster Statistics</div>
+        <div style="font-size:11px;">
+          ${avgHdi ? `<span>Avg HDI: <b>${avgHdi}</b></span>` : ''}
+          ${avgGdp ? `<span class="ms-3">Avg GDP/capita: <b>$${avgGdp}</b> <span class="text-muted">($${minGdp} – $${maxGdp})</span></span>` : ''}
+        </div>
+      </div>`;
+    })() : '';
+
+    const profile = clusterFeatureProfile(members);
+    const profileHtml = profile && profile.length ? `
+      <div class="mt-2 pt-2 border-top">
+        <div style="font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#6c757d;margin-bottom:4px;">
+          Shared features
+        </div>
+        ${profile.map(f => `
+          <div style="font-size:11px;margin-top:3px;display:flex;align-items:baseline;gap:5px;flex-wrap:wrap;">
+            <span style="background:${c}22;color:${c};border:1px solid ${c}44;border-radius:4px;padding:0 5px;font-weight:700;white-space:nowrap;">
+              ${f.pct}%
+            </span>
+            <span style="font-weight:600;">${f.attr.replace(/_/g,' ')}</span>
+            ${f.topVals.length ? `<span class="text-muted" style="font-size:10px;">— ${f.topVals.join(', ')}</span>` : ''}
+          </div>`).join('')}
+      </div>` : '';
+
+    return `
+      <div class="mb-3 pb-3 border-bottom">
+        <div class="d-flex align-items-center gap-2 mb-1">
+          <span style="width:10px;height:10px;border-radius:50%;background:${c};display:inline-block;flex-shrink:0;"></span>
+          <strong style="color:${c}">Cluster ${ci + 1}</strong>
+          <span class="text-muted" style="font-size:11px;">${members.length} countries</span>
+          ${medoid ? `<span class="badge" style="background:${c}22;color:${c};border:1px solid ${c}44;font-size:10px;font-weight:600;">medoid: ${medoid}</span>` : ''}
+        </div>
+        <div>${chips}</div>
+        ${statsHtml}
+        ${profileHtml}
+      </div>`;
+  }).join('');
+}
+
+function _renderTrueClusters(statusResult) {
+  if (!statusResult) return;
+  const { statusMap, refLabels, refGroupDominant } = statusResult;
+
+  // Group countries by reference label
+  const groups = new Map();
+  for (let i = 0; i < COUNTRIES.length; i++) {
+    const lbl = refLabels[i];
+    if (!lbl) continue;
+    if (!groups.has(lbl)) groups.set(lbl, []);
+    groups.get(lbl).push(i);
+  }
+
+  document.getElementById('cluster-cards').innerHTML =
+    [...groups.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([lbl, members], gi) => {
+      const c = col(gi);
+      const tpCount = members.filter(i => statusMap.get(i) === 'tp').length;
+      const chips = members.map(i => {
+        const status = statusMap.get(i) || 'unknown';
+        const cfg    = _STATUS_CFG[status];
+        const bg     = cfg.bg || `${c}22`;
+        const fg     = cfg.fg || c;
+        const s      = _STATUS_CFG[status];
+        const tooltip = status === 'tp'
+          ? `Correctly placed in cluster`
+          : status === 'fn'
+            ? `Separated — most of ${lbl} is in Cluster ${refGroupDominant.get(lbl) + 1}`
+            : `In wrong cluster`;
+        return `<span class="cluster-chip" style="background:${bg};color:${fg};" title="${tooltip}">${s.icon}${dname(i)}</span>`;
+      }).join('');
+
+      return `
+        <div class="mb-3 pb-3 border-bottom">
+          <div class="d-flex align-items-center gap-2 mb-1">
+            <span style="width:10px;height:10px;border-radius:50%;background:${c};display:inline-block;flex-shrink:0;"></span>
+            <strong style="color:${c}">${lbl}</strong>
+            <span class="text-muted" style="font-size:11px;">${members.length} countries</span>
+            <span class="badge" style="background:#d4edda;color:#155724;font-size:10px;">${tpCount}/${members.length} correct</span>
+          </div>
+          <div>${chips}</div>
+        </div>`;
+    }).join('');
+}
+
+function _updateToggleBtn() {
+  const btn = document.getElementById('show-true-clusters-btn');
+  if (!btn) return;
+  btn.textContent = _clusterViewState === 'algo' ? 'Show True Clusters' : 'Show Algorithm Clusters';
+}
+
+function _bindToggleBtn() {
+  const btn = document.getElementById('show-true-clusters-btn');
+  if (!btn || btn._bound) return;
+  btn._bound = true;
+  btn.addEventListener('click', () => {
+    if (!_lastRenderArgs) return;
+    const { asgn, clusters, medoids, statusResult } = _lastRenderArgs;
+    if (_clusterViewState === 'algo') {
+      _clusterViewState = 'true';
+      _renderTrueClusters(statusResult);
+    } else {
+      _clusterViewState = 'algo';
+      _renderAlgoClusters(asgn, clusters, medoids, statusResult);
+    }
+    _updateToggleBtn();
+  });
+}
+
+// ─── Save clustering run to MongoDB via Flask API ────────────────────────────
+const DB_API = 'http://localhost:5050';
+
+async function saveClusteringRun(algorithm, assignments, internalMetrics, externalMetrics) {
+  const algo     = document.querySelector('input[name="algo"]:checked').value;
+  const featMode = document.querySelector('input[name="feat-mode"]:checked')?.value || 'all';
+
+  const parameters = { feature_mode: featMode };
+  if (algo === 'kmedoids') {
+    parameters.k    = +document.getElementById('k-slider').value;
+    parameters.seed = +document.getElementById('km-seed').value || 42;
+  } else {
+    parameters.linkage       = document.getElementById('hac-linkage').value;
+    parameters.cut_distance  = +document.getElementById('cut-slider').value;
+  }
+
+  const metrics = { ...internalMetrics };
+  if (externalMetrics) {
+    metrics.purity    = externalMetrics.purity;
+    metrics.precision = externalMetrics.precision;
+    metrics.recall    = externalMetrics.recall;
+    metrics.f_measure = externalMetrics.fmeasure;
+    metrics.reference = document.getElementById('ref-data').value;
+  }
+
+  try {
+    // Convert array [clusterId, ...] → {countryName: clusterId} for readable MongoDB docs
+    const assignmentsDict = Array.isArray(assignments)
+      ? Object.fromEntries(COUNTRIES.map((name, i) => [name, assignments[i]]))
+      : assignments;
+    await fetch(`${DB_API}/api/clustering`, {
+      method:  'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body:    JSON.stringify({ algorithm, parameters, assignments: assignmentsDict, metrics }),
+    });
+  } catch (_) {
+    // API not running — silently skip, clustering still works
+  }
+}
+
+async function saveFeatureMatrix(selectedAttrs, countries, matrix) {
+  try {
+    const res = await fetch(`${DB_API}/api/matrix`, {
+      method:  'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body:    JSON.stringify({
+        type:       'feature',
+        attributes: selectedAttrs,
+        countries:  countries,
+        matrix:     matrix,
+      }),
+    });
+    return res.ok;
+  } catch (_) { /* API not running — skip silently */ }
+}
+
+// ─── Main run ─────────────────────────────────────────────────────────────────
+async function run() {
+  const btn = document.getElementById('run-btn');
+  const featRunBtn = document.getElementById('feat-run-btn');
+  const sp  = document.getElementById('run-spinner');
+  btn.disabled = true;
+  if (featRunBtn) featRunBtn.disabled = true;
+  sp.classList.remove('d-none');
+  await tick();
+
+  const algo = document.querySelector('input[name="algo"]:checked').value;
+  const k    = +document.getElementById('k-slider').value;
+
+  let asgn, clusters, medoids = null, extraVal, extraLabel;
+
+  if (algo === 'kmedoids') {
+    const seed = +document.getElementById('km-seed').value || 42;
+    const res  = kmedoids(k, seed);
+    asgn = res.assignments; clusters = res.clusters; medoids = res.medoids;
+    extraVal   = res.cost.toFixed(2); extraLabel = 'Total Cost';
+    document.getElementById('viz-title').textContent    = 'Country Cluster Map (2D)';
+    renderScatter(asgn, medoids);
+  } else {
+    const linkage  = document.getElementById('hac-linkage').value;
+    if (!hacCache[linkage]) {
+      document.getElementById('loading-msg').textContent = `Computing HAC (${linkage})…`;
+      document.getElementById('loading').style.display = 'flex';
+      await tick();
+      await ensureHAC(linkage);
+      initCutSlider(linkage);
+      document.getElementById('loading').style.display = 'none';
+    }
+    const hacRes    = hacCache[linkage];
+    const threshold = +document.getElementById('cut-slider').value;
+    const cut       = hacCutByDistance(hacRes, threshold);
+    asgn = cut.assignments; clusters = cut.clusters;
+    extraVal   = threshold.toFixed(3); extraLabel = 'Cut Distance';
+    document.getElementById('viz-title').textContent    = `Dendrogram (${linkage} linkage)`;
+    document.getElementById('viz-subtitle').textContent = 'Leaves colored by cluster. Red dashed line = cut.';
+    renderDendrogram(hacRes, cut, threshold);
+  }
+
+  // Evaluation
+  const silRaw = silhouette(asgn);
+  const dbRaw  = daviesBouldin(asgn);
+  const sil = adjustedSilhouetteScore(silRaw);
+  const db  = adjustedDaviesBouldinScore(dbRaw);
+
+  LAST_ASSIGNMENTS = asgn;
+  LAST_CLUSTERS = clusters;
+  updateCountryClusterLookup();
+
+  document.getElementById('stat-k').textContent          = k;
+  document.getElementById('stat-sil').textContent        = sil.toFixed(3);
+  document.getElementById('stat-db').textContent         = db.toFixed(3);
+  document.getElementById('stat-sil-label').title        = `Raw silhouette: ${silRaw.toFixed(3)}. Adjusted = (raw + 1) / 2.`;
+  document.getElementById('stat-db-label').title         = `Raw Davies-Bouldin: ${dbRaw.toFixed(3)}. Adjusted = 1 / (1 + raw).`;
+  document.getElementById('stat-extra').textContent      = extraVal;
+  document.getElementById('stat-extra-label').textContent = extraLabel;
+
+  document.getElementById('stats-row').classList.remove('d-none');
+  document.getElementById('results-row').classList.remove('d-none');
+  document.getElementById('elbow-card').classList.remove('d-none');
+
+  // ── External metrics ────────────────────────────────────────────────────────
+  const refKey = document.getElementById('ref-data').value;
+  const extRow = document.getElementById('ext-stats-row');
+  if (refKey && GROUND_TRUTH_DATA[refKey]) {
+    const refLabels = getRefLabels(refKey);
+    const ext = computeExternalMetrics(asgn, refLabels);
+    if (ext) {
+      document.getElementById('ext-ref-label').textContent =
+        GROUND_TRUTH_DATA[refKey].label + ` — ${ext.covered}/${ext.total} countries matched`;
+      document.getElementById('stat-purity').textContent    = ext.purity.toFixed(3);
+      document.getElementById('stat-precision').textContent = ext.precision.toFixed(3);
+      document.getElementById('stat-recall').textContent    = ext.recall.toFixed(3);
+      document.getElementById('stat-fmeasure').textContent  = ext.fmeasure.toFixed(3);
+      extRow.classList.remove('d-none');
+    }
+  } else {
+    extRow.classList.add('d-none');
+  }
+
+  const statusResult = computePerCountryStatus(asgn, clusters);
+  renderClusters(asgn, clusters, medoids, statusResult);
+  _bindToggleBtn();
+
+  // Legend + toggle button visibility
+  const legend    = document.getElementById('cluster-legend');
+  const toggleBtn = document.getElementById('show-true-clusters-btn');
+  const legendRef = document.getElementById('legend-ref-label');
+  const refKeyNow = document.getElementById('ref-data').value;
+  if (refKeyNow && GROUND_TRUTH_DATA[refKeyNow] && statusResult) {
+    legend.classList.remove('d-none');
+    toggleBtn.classList.remove('d-none');
+    legendRef.textContent = `Reference: ${GROUND_TRUTH_DATA[refKeyNow]?.label || refKeyNow} — Cluster majority = most common reference group in that cluster`;
+  } else {
+    legend.classList.add('d-none');
+    toggleBtn.classList.add('d-none');
+  }
+
+  // Save run to MongoDB (fire-and-forget — does not block the UI)
+  const refKey2  = document.getElementById('ref-data').value;
+  const extFinal = (refKey2 && GROUND_TRUTH_DATA[refKey2]) ? computeExternalMetrics(asgn, getRefLabels(refKey2)) : null;
+  saveClusteringRun(algo, asgn, {
+    silhouette: sil,
+    davies_bouldin: db,
+    raw_silhouette: silRaw,
+    raw_davies_bouldin: dbRaw,
+  }, extFinal);
+
+  sp.classList.add('d-none');
+  updateRunButtonState();
+}
+
+// ─── Elbow analysis ──────────────────────────────────────────────────────────
+async function runElbow() {
+  const btn = document.getElementById('elbow-btn');
+  const sp  = document.getElementById('elbow-spinner');
+  btn.disabled = true; sp.classList.remove('d-none');
+  await tick();
+
+  const ks = d3.range(2, 11);
+  const kmSil = [], kmDB = [], hacSil = [], hacDB = [];
+  const kmPrecision = [], kmRecall = [], kmFmeasure = [];
+  const hacPrecision = [], hacRecall = [], hacFmeasure = [];
+
+  const hacRes    = await ensureHAC('average');
+  const refKey    = document.getElementById('ref-data').value;
+  const refLabels = (refKey && GROUND_TRUTH_DATA[refKey]) ? getRefLabels(refKey) : null;
+
+  for (const k of ks) {
+    const km  = kmedoids(k, 42);
+    kmSil.push(adjustedSilhouetteScore(silhouette(km.assignments)));
+    kmDB.push(adjustedDaviesBouldinScore(daviesBouldin(km.assignments)));
+
+    const cut = hacCut(hacRes, k);
+    hacSil.push(adjustedSilhouetteScore(silhouette(cut.assignments)));
+    hacDB.push(adjustedDaviesBouldinScore(daviesBouldin(cut.assignments)));
+
+    const kmExt  = refLabels ? computeExternalMetrics(km.assignments,  refLabels) : null;
+    const hacExt = refLabels ? computeExternalMetrics(cut.assignments, refLabels) : null;
+    kmPrecision.push (kmExt  ? kmExt.precision  : null);
+    kmRecall.push    (kmExt  ? kmExt.recall     : null);
+    kmFmeasure.push  (kmExt  ? kmExt.fmeasure   : null);
+    hacPrecision.push(hacExt ? hacExt.precision : null);
+    hacRecall.push   (hacExt ? hacExt.recall    : null);
+    hacFmeasure.push (hacExt ? hacExt.fmeasure  : null);
+    await tick();
+  }
+
+  renderElbowChart('#elbow-sil', ks, [
+    { label: 'K-Medoids', values: kmSil,  color: '#4e79a7' },
+    { label: 'HAC (avg)', values: hacSil, color: '#f28e2b' },
+  ], 'Silhouette Score');
+  renderElbowChart('#elbow-db', ks, [
+    { label: 'K-Medoids', values: kmDB,  color: '#4e79a7' },
+    { label: 'HAC (avg)', values: hacDB, color: '#f28e2b' },
+  ], 'Davies-Bouldin Score');
+
+  // Remove any previously rendered external charts / note
+  const elbowCharts = document.getElementById('elbow-charts');
+  elbowCharts.querySelector('#elbow-ext-pr-wrap')?.remove();
+  elbowCharts.querySelector('#elbow-ext-fm-wrap')?.remove();
+  elbowCharts.querySelector('#elbow-ext-note')?.remove();
+
+  if (refLabels) {
+    const prWrap = document.createElement('div');
+    prWrap.className = 'col-md-6'; prWrap.id = 'elbow-ext-pr-wrap';
+    prWrap.innerHTML = '<div id="elbow-ext-pr"></div>';
+    elbowCharts.appendChild(prWrap);
+
+    const fmWrap = document.createElement('div');
+    fmWrap.className = 'col-md-6'; fmWrap.id = 'elbow-ext-fm-wrap';
+    fmWrap.innerHTML = '<div id="elbow-ext-fm"></div>';
+    elbowCharts.appendChild(fmWrap);
+
+    renderElbowChart('#elbow-ext-pr', ks, [
+      { label: 'KM Precision',  values: kmPrecision.map(v => v ?? 0),  color: '#4e79a7', dash: '' },
+      { label: 'KM Recall',     values: kmRecall.map(v => v ?? 0),     color: '#4e79a7', dash: '5,3' },
+      { label: 'HAC Precision', values: hacPrecision.map(v => v ?? 0), color: '#f28e2b', dash: '' },
+      { label: 'HAC Recall',    values: hacRecall.map(v => v ?? 0),    color: '#f28e2b', dash: '5,3' },
+    ], 'Precision & Recall  (higher = better)');
+
+    renderElbowChart('#elbow-ext-fm', ks, [
+      { label: 'K-Medoids', values: kmFmeasure.map(v => v ?? 0),  color: '#4e79a7' },
+      { label: 'HAC (avg)', values: hacFmeasure.map(v => v ?? 0), color: '#f28e2b' },
+    ], 'F-measure  (higher = better)');
+  } else {
+    const note = document.createElement('div');
+    note.id = 'elbow-ext-note'; note.className = 'col-12';
+    note.innerHTML = '<p class="text-muted small mt-1">Select a reference dataset above to see Precision, Recall, and F-measure in the elbow analysis.</p>';
+    elbowCharts.appendChild(note);
+  }
+
+  elbowCharts.style.removeProperty('display');
+  btn.disabled = false; sp.classList.add('d-none');
+}
+
+function renderElbowChart(selector, ks, series, title) {
+  const el = document.querySelector(selector);
+  const W  = Math.max(460, el.clientWidth || 460);
+  const H  = 360, mg = { top: 42, right: 28, bottom: 110, left: 86 };
+  const iw = W - mg.left - mg.right, ih = H - mg.top - mg.bottom;
+
+  d3.select(selector).html('');
+  const svg = d3.select(selector).append('svg')
+    .attr('width', '100%')
+    .attr('height', 'auto')
+    .attr('viewBox', `0 0 ${W} ${H}`)
+    .attr('preserveAspectRatio', 'xMinYMin meet')
+    .style('display', 'block');
+  const g   = svg.append('g').attr('transform', `translate(${mg.left},${mg.top})`);
+
+  const xS = d3.scaleLinear().domain([d3.min(ks), d3.max(ks)]).range([0, iw]);
+  const allVals = series.flatMap(s => s.values);
+  const minVal = Math.min(...allVals);
+  const maxVal = Math.max(...allVals);
+  const span = Math.max(1e-9, maxVal - minVal);
+  const yS = d3.scaleLinear().domain([
+    minVal - span * 0.12,
+    maxVal + span * 0.12
+  ]).range([ih, 0]).nice();
+
+  // Ultra-clean formatter + explicit ticks (min / mid / max) for readability
+  const yFmt = v => {
+    const abs = Math.abs(v);
+    if (abs >= 100) return d3.format('.0f')(v);
+    if (abs >= 10)  return d3.format('.1f')(v);
+    if (abs >= 1)   return d3.format('.2f')(v);
+    return d3.format('.3f')(v);
+  };
+  const yTicks = [
+    yS.domain()[0],
+    (yS.domain()[0] + yS.domain()[1]) / 2,
+    yS.domain()[1]
+  ];
+
+  // Axes
+  g.append('g').attr('transform',`translate(0,${ih})`).call(d3.axisBottom(xS).tickValues(ks).tickFormat(d => `${d}`))
+    .call(a => a.selectAll('text').attr('font-size','10px'));
+
+  // Single Y-axis render: labels + grid together (prevents duplicate/overlapping labels)
+  g.append('g')
+    .call(d3.axisLeft(yS).tickValues(yTicks).tickFormat(yFmt).tickSize(-iw))
+    .call(a => {
+      a.selectAll('.tick line').attr('stroke', '#eef1f6');
+      a.selectAll('text').attr('font-size', '10px').attr('dx', '-0.25em');
+      a.select('.domain').attr('stroke', '#cfd6e4');
+    });
+
+  // Axis labels
+  g.append('text')
+    .attr('x', iw / 2)
+    .attr('y', ih + 40)
+    .attr('text-anchor', 'middle')
+    .attr('font-size', '11px')
+    .attr('fill', '#555')
+    .text('Number of clusters (k)');
+
+  g.append('text')
+    .attr('transform', 'rotate(-90)')
+    .attr('x', -ih / 2)
+    .attr('y', -50)
+    .attr('text-anchor', 'middle')
+    .attr('font-size', '11px')
+    .attr('fill', '#555')
+    .text('Metric value');
+
+  // Title
+  g.append('text').attr('x', iw/2).attr('y', -18)
+    .attr('text-anchor','middle').attr('font-size','11px').attr('font-weight','600').text(title);
+
+  const line = d3.line().x((_,i) => xS(ks[i])).y(v => yS(v)).curve(d3.curveMonotoneX);
+
+  // Clickable coordinate readout
+  const coordBox = g.append('g')
+    .attr('transform', `translate(${iw - 6}, -22)`)
+    .style('display', 'none');
+  coordBox.append('rect')
+    .attr('x', -210)
+    .attr('y', -10)
+    .attr('width', 210)
+    .attr('height', 18)
+    .attr('rx', 4)
+    .attr('fill', '#ffffff')
+    .attr('stroke', '#cfd6e4');
+  const coordText = coordBox.append('text')
+    .attr('x', -202)
+    .attr('y', 3)
+    .attr('font-size', '10px')
+    .attr('fill', '#2c3e50');
+
+  // Draw series
+  series.forEach(({label, values, color, dash}, si) => {
+    g.append('path').datum(values).attr('d', line(values))
+      .attr('fill','none').attr('stroke', color).attr('stroke-width', 2.2)
+      .attr('stroke-dasharray', dash || '');
+
+    g.selectAll(null).data(values).join('circle')
+      .attr('cx', (_,i) => xS(ks[i])).attr('cy', v => yS(v))
+      .attr('r', 4.5).attr('fill', color).attr('stroke','white').attr('stroke-width',1.5);
+
+    g.selectAll(null).data(values).join('circle')
+      .attr('cx', (_,i) => xS(ks[i])).attr('cy', v => yS(v))
+      .attr('r', 8)
+      .attr('fill', 'transparent')
+      .style('cursor', 'pointer')
+      .on('click', (_, v) => {
+        const i = values.indexOf(v);
+        coordText.text(`${label}: (k=${ks[i]}, y=${yFmt(v)})`);
+        coordBox.style('display', null);
+      });
+  });
+
+  // Legend below chart (prevents overlap/crowding with plot and ticks)
+  const legend = g.append('g').attr('transform', `translate(0, ${ih + 62})`);
+  const cols = Math.min(series.length, 2);
+  const colW = iw / cols;
+  series.forEach(({ label, color, dash }, i) => {
+    const col = i % cols;
+    const row = Math.floor(i / cols);
+    const x = col * colW + 6;
+    const y = row * 18;
+    legend.append('line')
+      .attr('x1', x)
+      .attr('y1', y)
+      .attr('x2', x + 18)
+      .attr('y2', y)
+      .attr('stroke', color)
+      .attr('stroke-width', 2.2)
+      .attr('stroke-dasharray', dash || '');
+    legend.append('circle')
+      .attr('cx', x + 9)
+      .attr('cy', y)
+      .attr('r', 3.5)
+      .attr('fill', color);
+    legend.append('text')
+      .attr('x', x + 24)
+      .attr('y', y + 3)
+      .attr('font-size', '10px')
+      .attr('fill', '#444')
+      .text(label);
+  });
+}
+
+// ─── External evaluation metrics ─────────────────────────────────────────────
+function getRefLabels(refKey) {
+  const gt = GROUND_TRUTH_DATA[refKey];
+  if (!gt) return null;
+  return COUNTRIES.map(name => {
+    if (gt.map[name]) return gt.map[name];
+    const spaced = name.replace(/_/g, ' ');
+    if (gt.map[spaced]) return gt.map[spaced];
+    const underscored = name.replace(/ /g, '_');
+    if (gt.map[underscored]) return gt.map[underscored];
+    return null;
+  });
+}
+
+function computeExternalMetrics(assignments, refLabels) {
+  // Build index arrays ignoring countries with unknown ground truth
+  const known = [];
+  for (let i = 0; i < N; i++) {
+    if (refLabels[i] !== null) known.push(i);
+  }
+  const n = known.length;
+  if (n < 2) return null;
+
+  // ── Purity ──────────────────────────────────────────────────────────────────
+  const k = Math.max(...known.map(i => assignments[i])) + 1;
+  const clusters = Array.from({length: k}, () => []);
+  known.forEach(i => clusters[assignments[i]].push(i));
+
+  let puritySum = 0;
+  for (const members of clusters) {
+    const freq = new Map();
+    members.forEach(i => {
+      const lbl = refLabels[i];
+      freq.set(lbl, (freq.get(lbl) || 0) + 1);
+    });
+    puritySum += Math.max(...freq.values(), 0);
+  }
+  const purity = puritySum / n;
+
+  // ── Pairwise Precision / Recall / F-measure ──────────────────────────────────
+  // For every pair (a,b) with known labels:
+  //   TP: same cluster  AND same reference class
+  //   FP: same cluster  AND different reference class
+  //   FN: diff cluster  AND same reference class
+  let TP = 0, FP = 0, FN = 0;
+  for (let a = 0; a < known.length; a++) {
+    for (let b = a + 1; b < known.length; b++) {
+      const ia = known[a], ib = known[b];
+      const sameCluster = assignments[ia] === assignments[ib];
+      const sameClass   = refLabels[ia]   === refLabels[ib];
+      if      ( sameCluster &&  sameClass) TP++;
+      else if ( sameCluster && !sameClass) FP++;
+      else if (!sameCluster &&  sameClass) FN++;
+    }
+  }
+  const precision = TP + FP > 0 ? TP / (TP + FP) : 0;
+  const recall    = TP + FN > 0 ? TP / (TP + FN) : 0;
+  const fmeasure  = precision + recall > 0
+    ? 2 * precision * recall / (precision + recall) : 0;
+
+  return { purity, precision, recall, fmeasure, covered: n, total: N };
+}
+
+// ─── Per-country TP/FP/FN status ─────────────────────────────────────────────
+function computePerCountryStatus(asgn, clusters) {
+  const refKey = document.getElementById('ref-data').value;
+  if (!refKey || !GROUND_TRUTH_DATA[refKey]) return null;
+
+  const refLabels = getRefLabels(refKey);
+  if (!refLabels) return null;
+
+  // For each cluster, find the majority reference group
+  const clusterMajority = clusters.map(members => {
+    const freq = new Map();
+    members.forEach(i => {
+      const lbl = refLabels[i];
+      if (lbl) freq.set(lbl, (freq.get(lbl) || 0) + 1);
+    });
+    if (!freq.size) return null;
+    return [...freq.entries()].sort((a, b) => b[1] - a[1])[0][0];
+  });
+
+  // Initial pass: TP if in majority cluster, FP otherwise
+  const statusMap = new Map();
+  for (let i = 0; i < COUNTRIES.length; i++) {
+    const myCluster = asgn[i];
+    const myRef     = refLabels[i];
+    const majority  = clusterMajority[myCluster];
+
+    if (!myRef) { statusMap.set(i, 'unknown'); continue; }
+    statusMap.set(i, myRef === majority ? 'tp' : 'fp');
+  }
+
+  // Find the dominant cluster for each reference group
+  const refGroupClusters = new Map();
+  for (let i = 0; i < COUNTRIES.length; i++) {
+    const lbl = refLabels[i];
+    if (!lbl) continue;
+    if (!refGroupClusters.has(lbl)) refGroupClusters.set(lbl, new Map());
+    const cf = refGroupClusters.get(lbl);
+    cf.set(asgn[i], (cf.get(asgn[i]) || 0) + 1);
+  }
+  const refGroupDominant = new Map();
+  refGroupClusters.forEach((cf, lbl) => {
+    refGroupDominant.set(lbl, [...cf.entries()].sort((a, b) => b[1] - a[1])[0][0]);
+  });
+
+  // Override FP → FN when country is not in the dominant cluster of its ref group
+  for (let i = 0; i < COUNTRIES.length; i++) {
+    const myRef = refLabels[i];
+    if (!myRef) continue;
+    const dominant = refGroupDominant.get(myRef);
+    if (asgn[i] !== dominant && statusMap.get(i) === 'fp') {
+      statusMap.set(i, 'fn');
+    }
+  }
+
+  return { statusMap, clusterMajority, refGroupDominant, refLabels };
+}
+
+// ─── TED helpers (for feature-based clustering) ───────────────────────────────
+function isLeaf(node) { return !node.children || node.children.length === 0; }
+function nodeLabel(node) { return String(node.label || ''); }
+
+function parseNumericValue(raw) {
+  if (raw == null) return null;
+  const text = String(raw).trim();
+  if (!text) return null;
+  const cleaned = text.replace(/,/g, '').match(/[-+]?\d*\.?\d+(?:[eE][-+]?\d+)?%?/);
+  if (!cleaned) return null;
+  const token = cleaned[0];
+  const value = Number.parseFloat(token.endsWith('%') ? token.slice(0, -1) : token);
+  return Number.isFinite(value) ? value : null;
+}
+
+function numericLeafUpdateCost(la, lb) {
+  const a = parseNumericValue(la), b = parseNumericValue(lb);
+  if (a == null || b == null) return null;
+  return Math.max(0, Math.min(1, Math.abs(a - b) / Math.max(Math.abs(a), Math.abs(b), 1)));
+}
+
+function cloneSerializable(node) {
+  return { label: nodeLabel(node), children: (node.children || []).map(cloneSerializable) };
+}
+function serializeNode(node) { return JSON.stringify(cloneSerializable(node)); }
+
+function collectSubtreeSerials(node, out = new Set()) {
+  out.add(serializeNode(node));
+  (node.children || []).forEach(c => collectSubtreeSerials(c, out));
+  return out;
+}
+
+function subtreeSize(node) {
+  return 1 + (node.children || []).reduce((s, c) => s + subtreeSize(c), 0);
+}
+
+function sortTree(node) {
+  const sorted = (node.children || []).slice().sort((a, b) => nodeLabel(a).localeCompare(nodeLabel(b)));
+  return { ...node, children: sorted.map(sortTree) };
+}
+
+function makeTedContext(src, tgt) {
+  const srcSubs = collectSubtreeSerials(src);
+  const tgtSubs = collectSubtreeSerials(tgt);
+  const cache   = new Map();
+
+  const costDel = (n, depth) => {
+    const base = tgtSubs.has(serializeNode(n)) ? 1 : subtreeSize(n);
+    const w    = (depth === 1) ? attrWeight(nodeLabel(n)) : 1.0;
+    return base * w;
+  };
+  const costIns = (n, depth) => {
+    const base = srcSubs.has(serializeNode(n)) ? 1 : subtreeSize(n);
+    const w    = (depth === 1) ? attrWeight(nodeLabel(n)) : 1.0;
+    return base * w;
+  };
+  function costUpd(a, b, depth, parentAttr) {
+    if (nodeLabel(a) === nodeLabel(b)) return 0;
+    if (isLeaf(a) && isLeaf(b)) {
+      if (parentAttr && PERCENTILE_ATTRS.has(parentAttr)) {
+        const va = parseNumericValue(nodeLabel(a));
+        const vb = parseNumericValue(nodeLabel(b));
+        if (va != null && vb != null) {
+          const rankA = percentileRank(parentAttr, va);
+          const rankB = percentileRank(parentAttr, vb);
+          if (rankA != null && rankB != null) return Math.abs(rankA - rankB);
+        }
+      }
+      const nc = numericLeafUpdateCost(nodeLabel(a), nodeLabel(b));
+      return nc != null ? nc : 1;
+    }
+    return costDel(a, depth) + costIns(b, depth);
+  }
+  function ted(a, b, depth = 0, parentAttr = null) {
+    const key = serializeNode(a) + '|' + serializeNode(b) + '|' + (parentAttr || '');
+    if (cache.has(key)) return cache.get(key);
+    let result;
+    if (nodeLabel(a) !== nodeLabel(b) && !(isLeaf(a) && isLeaf(b))) {
+      result = costDel(a, depth) + costIns(b, depth);
+    } else {
+      const ac = a.children || [], bc = b.children || [];
+      const m = ac.length, n = bc.length;
+      const dp = Array.from({length: m+1}, () => new Array(n+1).fill(0));
+      // When at depth=1, children are attribute values — pass attribute label as parentAttr
+      const childParentAttr = (depth === 1) ? nodeLabel(a) : parentAttr;
+      dp[0][0] = costUpd(a, b, depth, parentAttr);
+      for (let i = 1; i <= m; i++) dp[i][0] = dp[i-1][0] + costDel(ac[i-1], depth + 1);
+      for (let j = 1; j <= n; j++) dp[0][j] = dp[0][j-1] + costIns(bc[j-1], depth + 1);
+      for (let i = 1; i <= m; i++)
+        for (let j = 1; j <= n; j++)
+          dp[i][j] = Math.min(
+            dp[i-1][j-1] + ted(ac[i-1], bc[j-1], depth + 1, childParentAttr),
+            dp[i-1][j]   + costDel(ac[i-1], depth + 1),
+            dp[i][j-1]   + costIns(bc[j-1], depth + 1)
+          );
+      result = dp[m][n];
+    }
+    cache.set(key, result);
+    return result;
+  }
+  return { ted };
+}
+
+function computeTedSim(t1, t2) {
+  t1 = sortTree(t1);
+  t2 = sortTree(t2);
+  const { ted } = makeTedContext(t1, t2);
+  const size1  = subtreeSize(t1);
+  const size2  = subtreeSize(t2);
+  const tedVal = ted(t1, t2);
+  const denom  = size1 + size2 - tedVal;
+  return denom > 0 ? Math.max(0, 1 - tedVal / denom) : 1;
+}
+
+// ─── Feature-based clustering helpers ────────────────────────────────────────
+function filterTree(tree, selectedSet) {
+  return {
+    label: nodeLabel(tree) || 'root',
+    children: (tree.children || []).filter(c => selectedSet.has(nodeLabel(c)))
+  };
+}
+
+function _buildAttrFreq() {
+  ATTR_FREQ = {};
+  TREES_TOK.forEach(tree =>
+    (tree.children || []).forEach(child => {
+      const lbl = nodeLabel(child);
+      ATTR_FREQ[lbl] = (ATTR_FREQ[lbl] || 0) + 1;
+    })
+  );
+}
+
+function buildPercentileLookup() {
+  ATTR_PERCENTILE_VALS = {};
+  for (const attr of PERCENTILE_ATTRS) {
+    const vals = [];
+    TREES_TOK.forEach(tree => {
+      const child = (tree.children || []).find(c => nodeLabel(c) === attr);
+      if (!child) return;
+      const collect = n => {
+        if (isLeaf(n)) {
+          const v = parseNumericValue(nodeLabel(n));
+          if (v != null) vals.push(v);
+        }
+        (n.children || []).forEach(collect);
+      };
+      collect(child);
+    });
+    ATTR_PERCENTILE_VALS[attr] = vals.sort((a, b) => a - b);
+  }
+}
+
+function percentileRank(attr, value) {
+  const sorted = ATTR_PERCENTILE_VALS[attr];
+  if (!sorted || !sorted.length) return null;
+  let lo = 0, hi = sorted.length;
+  while (lo < hi) {
+    const mid = (lo + hi) >> 1;
+    if (sorted[mid] < value) lo = mid + 1;
+    else hi = mid;
+  }
+  return lo / sorted.length;
+}
+
+async function loadAllTrees() {
+  // Try loading all trees in one request from MongoDB via Flask API
+  try {
+    const res = await fetch(`${DB_API}/api/trees`);
+    if (res.ok) {
+      const docs = await res.json();
+      // const byName = Object.fromEntries(docs.map(d => [d.name, d]));
+      const byName = Object.fromEntries(
+  docs.map(d => [d?.name || d?.country_name, d]).filter(([k]) => Boolean(k))
+);
+      TREES_TOK = COUNTRIES.map(name => sortTree(byName[name]?.tokenized_tree?.tree || { label: name, children: [] }));
+      TREES_RAW = COUNTRIES.map(name => sortTree(byName[name]?.display_tree?.tree   || { label: name, children: [] }));
+      _buildAttrFreq();
+      buildPercentileLookup();
+      _logGovNodes();
+      return;
+    }
+  } catch (_) { /* API not running — fall through to individual files */ }
+
+  // Fallback: fetch individual JSON files
+  const [tokData, rawData] = await Promise.all([
+    Promise.all(COUNTRIES.map(name => fetch(`../data/trees_tokens/${name}.json`).then(r => r.json()))),
+    Promise.all(COUNTRIES.map(name => fetch(`../data/trees/${name}.json`).then(r => r.json())))
+  ]);
+  TREES_TOK = tokData.map(d => sortTree(d.tree));
+  TREES_RAW = rawData.map(d => sortTree(d.tree));
+  _buildAttrFreq();
+  buildPercentileLookup();
+  _logGovNodes();
+}
+
+async function loadSelectedFeatureTreesFromMongo() {
+  const res = await fetch(`${DB_API}/api/trees`);
+  if (!res.ok) throw new Error('Could not load country trees from MongoDB.');
+
+  const docs = await res.json();
+  // const byName = Object.fromEntries(docs.map(d => [d.name, d]));
+  // const dbCountries = docs.map(d => d.name).filter(Boolean);
+
+  const byName = Object.fromEntries(
+  docs.map(d => [d?.name || d?.country_name, d]).filter(([k]) => Boolean(k))
+);
+const dbCountries = docs.map(d => d?.name || d?.country_name).filter(Boolean);
+  const baseCountries = FULL_COUNTRIES.length ? FULL_COUNTRIES : COUNTRIES;
+  const baseSet = new Set(baseCountries);
+  const extraCountries = dbCountries
+    .filter(name => name && !baseSet.has(name))
+    .sort((a, b) => a.localeCompare(b));
+
+  selectedFeatureUsesExtraCountries = extraCountries.length > 0;
+  setActiveCountryList([...baseCountries, ...extraCountries]);
+
+  TREES_TOK = COUNTRIES.map(name => sortTree(byName[name]?.tokenized_tree?.tree || { label: name, children: [] }));
+  TREES_RAW = COUNTRIES.map(name => sortTree(byName[name]?.display_tree?.tree   || { label: name, children: [] }));
+  treesLoaded = true;
+  _buildAttrFreq();
+  buildPercentileLookup();
+}
+
+function _logGovNodes() {
+  const check = name => {
+    const i = COUNTRIES.indexOf(name);
+    if (i === -1) { console.log(`${name}: not found in COUNTRIES`); return; }
+    const tree   = TREES_TOK[i];
+    const govNode = (tree.children || []).find(c => nodeLabel(c) === 'government');
+    console.log(`${name} government tokens:`, JSON.stringify(govNode, null, 2));
+  };
+  check('Lebanon');
+  check('France');
+  check('Saudi_Arabia');
+}
+
+function buildAttrPicker() {
+  const freq = new Map();
+  TREES_TOK.forEach(tree =>
+    (tree.children || []).forEach(child => {
+      const lbl = nodeLabel(child);
+      freq.set(lbl, (freq.get(lbl) || 0) + 1);
+    })
+  );
+  ALL_FEATURES = [...freq.entries()]
+    .map(([label, count]) => ({ label, count }))
+    .filter(({ label, count }) => isFeatureAllowed(label, count))
+    .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
+  setupAttrPickerUI();
+  console.log(JSON.stringify(ALL_FEATURES));
+
+  // Debug: confirm COUNTRIES is populated and check name format
+  console.log('COUNTRIES.length:', COUNTRIES.length, '| sample:', COUNTRIES.slice(90, 95));
+
+  // Check government tokenization for selected countries
+  const countriesToCheck = ['Lebanon', 'France', 'Saudi_Arabia', 'United_States', 'China'];
+
+  countriesToCheck.forEach(name => {
+    const idx = COUNTRIES.indexOf(name);
+    console.log(`indexOf('${name}') =`, idx);
+    if (idx < 0) return;
+
+    const tree = TREES_TOK[idx];
+    const govNode = (tree.children || [])
+      .find(c => nodeLabel(c) === 'government');
+    const legNode = (tree.children || [])
+      .find(c => nodeLabel(c) === 'legislature');
+
+    console.log(`=== ${name} ===`);
+    console.log('government:', JSON.stringify(govNode));
+    console.log('legislature:', JSON.stringify(legNode));
+  });
+}
+
+const FEATURE_GROUPS = [
+  {
+    id: 'economy',
+    title: 'Economy & Income',
+    desc: 'GDP, income, inequality, and money-related indicators.',
+    match: /gdp|ppp|nominal|capita|gini|income|currency|debt|exports?|imports?|econom|budget|revenue|trillion|billion/,
+  },
+  {
+    id: 'development',
+    title: 'Development & Quality of Life',
+    desc: 'Human development, health, education, and welfare indicators.',
+    match: /hdi|life|literacy|education|school|health|fertility|mortality|unemployment|poverty/,
+  },
+  {
+    id: 'population',
+    title: 'Population & Demographics',
+    desc: 'Population, density, ethnic groups, religion, and census fields.',
+    match: /population|estimate|census|density|ethnic|religion|demonym|age|birth|urban|rural/,
+  },
+  {
+    id: 'geography',
+    title: 'Geography & Territory',
+    desc: 'Area, land, water, capital city, borders, and location fields.',
+    match: /area|land|water|capital|largest_city|city|border|coast|region|territory|coordinates|location|island/,
+  },
+  {
+    id: 'government',
+    title: 'Government & Institutions',
+    desc: 'Political system, legislature, houses, courts, and public institutions.',
+    match: /government|legislature|house|senate|assembly|court|justice|minister|parliament|president|monarch|king|queen|federal|republic/,
+  },
+  {
+    id: 'language',
+    title: 'Language & Culture',
+    desc: 'Official languages, national languages, scripts, and cultural fields.',
+    match: /language|languages|script|culture|official_language|regional_language|national_language/,
+  },
+  {
+    id: 'time',
+    title: 'Time & Standards',
+    desc: 'Time zones, DST, date formats, codes, and technical identifiers.',
+    match: /time|summer_dst|utc|date|format|code|iso|tld|calling|driving/,
+  },
+  {
+    id: 'other',
+    title: 'Other Useful Fields',
+    desc: 'Less common, noisy, historical, or uncategorized fields.',
+    match: /.*/,
+  },
+];
+
+const FEATURE_HINTS = [
+  [/gdp_ppp/, 'Purchasing-power GDP estimate label/value.'],
+  [/gdp_nominal/, 'Nominal GDP estimate label/value.'],
+  [/per_capita/, 'Per-person economic output.'],
+  [/gini/, 'Income inequality score.'],
+  [/hdi/, 'Human Development Index value.'],
+  [/government/, 'Country government/system description.'],
+  [/legislature/, 'Legislative body name.'],
+  [/official_languages?/, 'Official language tokens.'],
+  [/regional_languages?/, 'Regional or recognized language tokens.'],
+  [/religion/, 'Religious composition tokens.'],
+  [/ethnic/, 'Ethnic group composition tokens.'],
+  [/density/, 'Population density values.'],
+  [/water/, 'Water-area percentage/value.'],
+  [/area|land|total/, 'Area, land, or total-measure values.'],
+  [/capital|largest_city/, 'Capital or largest-city values.'],
+  [/estimate|census|population/, 'Population estimate or census values.'],
+  [/summer_dst|time/, 'Time zone or daylight-saving tokens.'],
+];
+
+function isOtherFeature(feature) {
+  const label = String(feature?.label ?? feature ?? '').toLowerCase();
+  const count = Number(feature?.count ?? FEATURE_MIN_COVERAGE);
+  return count < FEATURE_MIN_COVERAGE || FEATURE_EXCLUDE_REGEX.some(rx => rx.test(label));
+}
+
+function getFeatureGroup(feature) {
+  if (isOtherFeature(feature)) return FEATURE_GROUPS[FEATURE_GROUPS.length - 1];
+  const clean = String(feature?.label ?? feature ?? '').toLowerCase();
+  return FEATURE_GROUPS.find(group => group.match.test(clean)) || FEATURE_GROUPS[FEATURE_GROUPS.length - 1];
+}
+
+function describeFeature(label) {
+  const clean = String(label || '').toLowerCase();
+  const found = FEATURE_HINTS.find(([rx]) => rx.test(clean));
+  return found ? found[1] : 'Top-level country attribute from the tokenized infobox.';
+}
+
+function prettyFeatureLabel(label) {
+  return String(label || '').replace(/_/g, ' ');
+}
+
+function featureGroupIdsForLabels(labels) {
+  const wanted = new Set(labels || []);
+  return new Set(
+    ALL_FEATURES
+      .filter(feature => wanted.has(feature.label))
+      .map(feature => getFeatureGroup(feature).id)
+  );
+}
+
+function scrollFeatureGroupIntoView(groupId) {
+  if (!groupId) return;
+  requestAnimationFrame(() => {
+    const groupEl = document.querySelector(`#feat-checks .feat-group[data-group="${groupId}"]`);
+    groupEl?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+}
+
+function renderSelectedFeaturePanel(selected) {
+  const selectedItems = ALL_FEATURES
+    .filter(feature => selected.has(feature.label))
+    .sort((a, b) => prettyFeatureLabel(a.label).localeCompare(prettyFeatureLabel(b.label)));
+
+  if (!selectedItems.length) return '';
+
+  return `
+    <div class="selected-feature-panel">
+      <div class="selected-feature-head">
+        <strong>Selected features</strong>
+        <span class="feat-count">${selectedItems.length}</span>
+        <button type="button" data-clear-selected-top>Clear selected</button>
+      </div>
+      <div class="selected-feature-chips">
+        ${selectedItems.map(({ label }) => {
+          const display = prettyFeatureLabel(label);
+          return `<button type="button" class="selected-feature-chip" data-remove-selected="${label}" title="Remove ${display}">
+            <span class="chip-label">${display}</span>
+            <span class="chip-remove">x</span>
+          </button>`;
+        }).join('')}
+      </div>
+    </div>`;
+}
+
+function renderAttrOptions(query = '', forcedSelected = null) {
+  const container = document.getElementById('feat-checks');
+  if (!container) return;
+
+  if (forcedSelected) SELECTED_FEATURES = new Set(forcedSelected);
+  const selected = new Set(SELECTED_FEATURES);
+
+  const q = String(query || '').trim().toLowerCase();
+  const normalizeFeatureSearchLabel = (label) => String(label || '').replace(/_/g, ' ').toLowerCase();
+  const searchRank = (label) => {
+    if (!q) return 0;
+    const n = normalizeFeatureSearchLabel(label);
+    if (n === q) return 0;            // exact match first
+    if (n.startsWith(q)) return 1;    // then prefix matches
+    const wordPrefix = ` ${q}`;
+    if (n.includes(wordPrefix)) return 2; // word-boundary-ish match
+    if (n.includes(q)) return 3;      // then generic substring
+    return 99;
+  };
+
+  let visibleBase = !q
+    ? ALL_FEATURES
+    : ALL_FEATURES.filter(f => searchRank(f.label) < 99);
+  if (SHOW_SELECTED_FEATURES_ONLY) {
+    visibleBase = visibleBase.filter(f => selected.has(f.label));
+  }
+
+  // UX: keep selected attributes (e.g., preset picks) pinned first,
+  // so users immediately see what got selected.
+  const visible = [...visibleBase].sort((a, b) => {
+    const aSel = selected.has(a.label) ? 1 : 0;
+    const bSel = selected.has(b.label) ? 1 : 0;
+    if (aSel !== bSel) return bSel - aSel;
+    if (q) {
+      const ra = searchRank(a.label);
+      const rb = searchRank(b.label);
+      if (ra !== rb) return ra - rb;
+    }
+    if (a.count !== b.count) return b.count - a.count;
+    return a.label.localeCompare(b.label);
+  });
+
+  const selectedPanel = renderSelectedFeaturePanel(selected);
+  if (!visible.length) {
+    container.innerHTML = selectedPanel + (SHOW_SELECTED_FEATURES_ONLY
+      ? '<div class="feat-empty">No selected features match the current search.</div>'
+      : '<div class="feat-empty">No features match your search.</div>');
+    bindSelectedFeaturePanel(container);
+    return;
+  }
+
+  const grouped = new Map(FEATURE_GROUPS.map(group => [group.id, []]));
+  visible.forEach(feature => grouped.get(getFeatureGroup(feature).id).push(feature));
+
+  const orderedGroups = q
+    ? [...FEATURE_GROUPS].sort((ga, gb) => {
+        const aItems = grouped.get(ga.id) || [];
+        const bItems = grouped.get(gb.id) || [];
+        const aBest = aItems.length ? Math.min(...aItems.map(item => searchRank(item.label))) : Infinity;
+        const bBest = bItems.length ? Math.min(...bItems.map(item => searchRank(item.label))) : Infinity;
+        if (aBest !== bBest) return aBest - bBest;
+        const aTop = aItems.length ? aItems[0].count : -1;
+        const bTop = bItems.length ? bItems[0].count : -1;
+        if (aTop !== bTop) return bTop - aTop;
+        return ga.title.localeCompare(gb.title);
+      })
+    : FEATURE_GROUPS;
+
+  container.innerHTML = selectedPanel + orderedGroups
+    .map(group => {
+      const items = grouped.get(group.id) || [];
+      if (!items.length) return '';
+      const checkedInGroup = items.filter(f => selected.has(f.label)).length;
+      const openAttr = q || SHOW_SELECTED_FEATURES_ONLY || EXPANDED_FEATURE_GROUPS.has(group.id) ? ' open' : '';
+      return `
+        <details class="feat-group" data-group="${group.id}"${openAttr}>
+          <summary class="feat-group-head">
+            <div>
+              <span class="feat-group-title">${group.title} <span class="text-muted">(${items.length})</span></span>
+              <span class="feat-group-desc">${group.desc}</span>
+            </div>
+            <div class="feat-group-actions">
+              <span class="feat-count" title="Selected in this group">${checkedInGroup}/${items.length}</span>
+              <button type="button" data-feat-group-select="${group.id}">Select</button>
+              <button type="button" data-feat-group-clear="${group.id}">Clear</button>
+            </div>
+          </summary>
+          <div class="feat-group-body">
+            ${items.map(({ label, count }) => {
+              const display = prettyFeatureLabel(label);
+              return `<div class="feat-item">
+                <div class="form-check">
+                  <input class="form-check-input feat-attr-cb" type="checkbox" id="attr-${label}" value="${label}" data-group="${group.id}" ${selected.has(label) ? 'checked' : ''}>
+                  <label class="form-check-label feat-label" for="attr-${label}" title="${display}">
+                    ${display}
+                    <span class="feat-meta">${describeFeature(label)}</span>
+                  </label>
+                </div>
+                <span class="feat-count" title="Countries containing this feature">${count}</span>
+              </div>`;
+            }).join('')}
+          </div>
+        </details>`;
+    })
+    .join('');
+
+  bindSelectedFeaturePanel(container);
+  container.querySelectorAll('.feat-group').forEach(groupEl => {
+    groupEl.addEventListener('toggle', () => {
+      if (groupEl.open) EXPANDED_FEATURE_GROUPS.add(groupEl.dataset.group);
+      else EXPANDED_FEATURE_GROUPS.delete(groupEl.dataset.group);
+    });
+  });
+  container.querySelectorAll('.feat-attr-cb').forEach(cb =>
+    cb.addEventListener('change', () => {
+      if (cb.checked) SELECTED_FEATURES.add(cb.value);
+      else SELECTED_FEATURES.delete(cb.value);
+      EXPANDED_FEATURE_GROUPS.add(cb.dataset.group);
+      updateFeatSummary();
+      renderAttrOptions(document.getElementById('feat-search')?.value || '');
+    })
+  );
+  container.querySelectorAll('[data-feat-group-select]').forEach(btn => {
+    btn.addEventListener('click', (ev) => {
+      ev.preventDefault();
+      ev.stopPropagation();
+      visible
+        .filter(feature => getFeatureGroup(feature).id === btn.dataset.featGroupSelect)
+        .forEach(feature => SELECTED_FEATURES.add(feature.label));
+      EXPANDED_FEATURE_GROUPS.add(btn.dataset.featGroupSelect);
+      updateFeatSummary();
+      renderAttrOptions(document.getElementById('feat-search')?.value || '');
+      scrollFeatureGroupIntoView(btn.dataset.featGroupSelect);
+    });
+  });
+  container.querySelectorAll('[data-feat-group-clear]').forEach(btn => {
+    btn.addEventListener('click', (ev) => {
+      ev.preventDefault();
+      ev.stopPropagation();
+      visible
+        .filter(feature => getFeatureGroup(feature).id === btn.dataset.featGroupClear)
+        .forEach(feature => SELECTED_FEATURES.delete(feature.label));
+      EXPANDED_FEATURE_GROUPS.add(btn.dataset.featGroupClear);
+      updateFeatSummary();
+      renderAttrOptions(document.getElementById('feat-search')?.value || '');
+      scrollFeatureGroupIntoView(btn.dataset.featGroupClear);
+    });
+  });
+}
+
+function bindSelectedFeaturePanel(container) {
+  container.querySelectorAll('[data-remove-selected]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      SELECTED_FEATURES.delete(btn.dataset.removeSelected);
+      updateFeatSummary();
+      renderAttrOptions(document.getElementById('feat-search')?.value || '');
+    });
+  });
+  const clearBtn = container.querySelector('[data-clear-selected-top]');
+  if (clearBtn) {
+    clearBtn.addEventListener('click', () => {
+      SELECTED_FEATURES.clear();
+      updateFeatSummary();
+      renderAttrOptions(document.getElementById('feat-search')?.value || '');
+    });
+  }
+}
+
+function updateFeatSummary() {
+  const checked = [...SELECTED_FEATURES];
+  document.getElementById('feat-compute-btn').disabled = checked.length === 0;
+  // Attribute selection changed: selected-feature matrix is now stale.
+  featureMatrixReady = false;
+  updateRunButtonState();
+  if (!checked.length) {
+    document.getElementById('feat-summary').textContent = 'Select at least one attribute.';
+    return;
+  }
+  const label = `${checked.length} attribute${checked.length > 1 ? 's' : ''} selected`;
+  if (TREES_TOK.length > 0) {
+    const sel = new Set(checked);
+    const cov = TREES_TOK.filter(t => (t.children || []).some(c => sel.has(nodeLabel(c)))).length;
+    document.getElementById('feat-summary').textContent = `${label} — ${cov}/${N} countries have data`;
+  } else {
+    document.getElementById('feat-summary').textContent = label;
+  }
+}
+
+function updateRunButtonState() {
+  const mode = document.querySelector('input[name="feat-mode"]:checked')?.value || 'all';
+  const globalRun = document.getElementById('run-btn');
+  const featRun   = document.getElementById('feat-run-btn');
+  const hint      = document.getElementById('feat-run-hint');
+  const globalRunWrap = globalRun?.closest('.col-auto');
+
+  if (mode === 'selected') {
+    const allowed = featureMatrixReady;
+    if (globalRunWrap) globalRunWrap.classList.add('d-none');
+    if (globalRun) globalRun.disabled = true;
+    if (featRun) {
+      featRun.disabled = !allowed;
+      featRun.classList.toggle('d-none', false);
+    }
+    if (hint) {
+      hint.textContent = allowed
+        ? 'Matrix ready. You can now run clustering.'
+        : 'Please click Compute Matrix first, then run clustering.';
+      hint.classList.toggle('text-success', allowed);
+      hint.classList.toggle('text-muted', !allowed);
+    }
+  } else {
+    if (globalRunWrap) globalRunWrap.classList.remove('d-none');
+    if (globalRun) globalRun.disabled = false;
+    if (featRun) featRun.classList.add('d-none');
+    if (hint) {
+      hint.textContent = 'Select features and compute matrix before running clustering.';
+      hint.classList.remove('text-success');
+      hint.classList.add('text-muted');
+    }
+  }
+}
+
+async function computeFeatureMatrix(selectedSet) {
+  const mat      = Array.from({length: N}, () => new Array(N).fill(1));
+  const progBar  = document.getElementById('feat-progress-bar');
+  const progText = document.getElementById('feat-progress-text');
+  for (let i = 0; i < N; i++) {
+    const ti = filterTree(TREES_TOK[i], selectedSet);
+    for (let j = i + 1; j < N; j++) {
+      const sim = computeTedSim(ti, filterTree(TREES_TOK[j], selectedSet));
+      mat[i][j] = mat[j][i] = sim;
+    }
+    // Yield after every country so the browser repaints the progress bar
+    const pct = ((i + 1) / N * 100).toFixed(1);
+    progBar.style.width  = pct + '%';
+    progText.textContent = `${i + 1} / ${N} countries processed (${pct}%)`;
+    await tick();
+  }
+  return mat;
+}
+
+// ─── UI wiring ────────────────────────────────────────────────────────────────
+document.getElementById('k-slider').addEventListener('input', function () {
+  syncKControls(this.value, true);
+});
+
+bindIfExists('k-input', 'input', function () {
+  syncKControls(this.value, false);
+});
+
+bindIfExists('k-input', 'change', function () {
+  syncKControls(this.value, true);
+});
+
+document.querySelectorAll('input[name="algo"]').forEach(r =>
+  r.addEventListener('change', function () {
+    const isHAC = this.value === 'hac';
+    document.getElementById('km-k-params').classList.toggle('d-none',   isHAC);
+    document.getElementById('km-params').classList.toggle('d-none',     isHAC);
+    document.getElementById('hac-params').classList.toggle('d-none',    !isHAC);
+    document.getElementById('hac-cut-params').classList.toggle('d-none', !isHAC);
+    if (isHAC) {
+      const linkage = document.getElementById('hac-linkage').value;
+      ensureHAC(linkage).then(() => initCutSlider(linkage));
+    }
+  })
+);
+
+function bindIfExists(id, event, handler) {
+  const el = document.getElementById(id);
+  if (el) el.addEventListener(event, handler);
+}
+
+bindIfExists('hac-linkage', 'change', function () {
+  initCutSlider(this.value);
+});
+
+bindIfExists('cut-slider', 'input', function () {
+  const linkageEl = document.getElementById('hac-linkage');
+  if (!linkageEl) return;
+  const linkage = linkageEl.value;
+  const hacRes  = hacCache[linkage];
+  if (hacRes) {
+    updateCutBadges(hacRes, +this.value);
+    updateKHint(hacRes, +this.value);
+  }
+});
+
+bindIfExists('run-btn', 'click', run);
+bindIfExists('elbow-btn', 'click', runElbow);
+bindIfExists('ref-data', 'change', () => {
+  if (!document.getElementById('stats-row').classList.contains('d-none')) run();
+});
+bindIfExists('show-matrix-btn', 'click', openMatrixOverlay);
+bindIfExists('close-matrix-btn', 'click', closeMatrixOverlay);
+bindIfExists('matrix-overlay', 'click', (e) => {
+  if (e.target.id === 'matrix-overlay') closeMatrixOverlay();
+});
+bindIfExists('cluster-country-search', 'input', updateCountryClusterLookup);
+bindIfExists('feat-expand-all', 'click', () => {
+  EXPANDED_FEATURE_GROUPS = new Set(FEATURE_GROUPS.map(group => group.id));
+  document.querySelectorAll('#feat-checks .feat-group').forEach(group => { group.open = true; });
+});
+bindIfExists('feat-collapse-all', 'click', () => {
+  EXPANDED_FEATURE_GROUPS = new Set();
+  document.querySelectorAll('#feat-checks .feat-group').forEach(group => { group.open = false; });
+});
+bindIfExists('feat-selected-only', 'click', (ev) => {
+  SHOW_SELECTED_FEATURES_ONLY = !SHOW_SELECTED_FEATURES_ONLY;
+  ev.currentTarget.classList.toggle('active', SHOW_SELECTED_FEATURES_ONLY);
+  ev.currentTarget.textContent = SHOW_SELECTED_FEATURES_ONLY ? 'Show All' : 'Selected Only';
+  renderAttrOptions(document.getElementById('feat-search')?.value || '');
+});
+bindIfExists('feat-fullscreen', 'click', () => {
+  const picker = document.getElementById('feat-picker');
+  if (!document.fullscreenElement) picker?.requestFullscreen?.();
+  else document.exitFullscreen?.();
+});
+
+// Feature mode toggle
+document.querySelectorAll('input[name="feat-mode"]').forEach(r =>
+  r.addEventListener('change', async function () {
+    document.getElementById('feat-picker').classList.toggle('d-none', this.value !== 'selected');
+    if (this.value === 'selected') {
+      featureMatrixReady = false;
+      await ensureFeaturesLoaded();  // fast: just label+count from DB
+      if (!FEATURE_PRESETS.length) await loadFeaturePresets();
+      updateRunButtonState();
+    } else {
+      setActiveCountryList(FULL_COUNTRIES);
+      MATRIX = FULL_MATRIX;
+      selectedFeatureUsesExtraCountries = false;
+      if (ACTIVE_MATRIX !== MATRIX) {
+        ACTIVE_MATRIX = MATRIX;
+        ACTIVE_ATTRS  = null;
+        hacCache      = {};
+        mdsCoords     = fullMdsCoords;
+        // Auto-compute best HAC cut for the full matrix
+        const currentLinkage = document.getElementById('hac-linkage').value;
+        await ensureHAC(currentLinkage);
+        initCutSlider(currentLinkage);
+        run();
+      }
+      updateRunButtonState();
+    }
+  })
+);
+
+document.getElementById('feat-all-btn').addEventListener('click', () => {
+  SELECTED_FEATURES = new Set(ALL_FEATURES.map(({ label }) => label));
+  renderAttrOptions(document.getElementById('feat-search')?.value || '');
+  updateFeatSummary();
+});
+
+document.getElementById('feat-none-btn').addEventListener('click', () => {
+  SELECTED_FEATURES = new Set();
+  renderAttrOptions(document.getElementById('feat-search')?.value || '');
+  updateFeatSummary();
+});
+
+document.getElementById('feat-compute-btn').addEventListener('click', async () => {
+  try {
+    await loadSelectedFeatureTreesFromMongo();
+  } catch (err) {
+    console.warn(err);
+    await ensureTreesLoaded();
+  }
+  const checked = [...SELECTED_FEATURES];
+  if (!checked.length) return;
+  const selectedSet = new Set(checked);
+
+  const btn  = document.getElementById('feat-compute-btn');
+  const sp   = document.getElementById('feat-spinner');
+  const prog = document.getElementById('feat-progress');
+  btn.disabled = true;
+  sp.classList.remove('d-none');
+  prog.classList.remove('d-none');
+  document.getElementById('feat-progress-bar').style.width = '0%';
+  document.getElementById('feat-progress-text').textContent = 'Checking cache…';
+  await tick();
+
+  // Check MongoDB for an already-computed matrix with the same features
+  let loadedFromCache = false;
+  try {
+    const sortedAttrs = [...selectedSet].sort().join(',');
+    const res = await fetch(`${DB_API}/api/matrix/lookup?attrs=${encodeURIComponent(sortedAttrs)}`);
+    if (res.ok) {
+      const cached = await res.json();
+      if (cached && cached.matrix && cached.countries) {
+        // Reorder rows/cols to match current COUNTRIES order
+        const cachedIndex = name => cached.countries.indexOf(name);
+        const cacheCoversCurrentCountries = COUNTRIES.every(name => cachedIndex(name) >= 0);
+        if (cacheCoversCurrentCountries) {
+          FEAT_MATRIX = COUNTRIES.map(a =>
+            COUNTRIES.map(b => {
+              const i = cachedIndex(a), j = cachedIndex(b);
+              return cached.matrix[i][j];
+            })
+          );
+          loadedFromCache = true;
+          document.getElementById('feat-progress-text').textContent = 'Loaded from cache!';
+        }
+      }
+    }
+  } catch (_) { /* API not running — fall through to compute */ }
+
+  if (!loadedFromCache) {
+    document.getElementById('feat-progress-text').textContent = 'Computing…';
+    await tick();
+    FEAT_MATRIX = await computeFeatureMatrix(selectedSet);
+    // Save to MongoDB so next time it's instant
+    document.getElementById('feat-progress-text').textContent = 'Saving matrix cache...';
+    const saved = await saveFeatureMatrix([...selectedSet], COUNTRIES, FEAT_MATRIX);
+    document.getElementById('feat-progress-text').textContent = saved
+      ? 'Saved to cache.'
+      : 'Computed, but cache save failed.';
+  }
+
+  ACTIVE_MATRIX = FEAT_MATRIX;
+  ACTIVE_ATTRS  = selectedSet;
+  hacCache      = {};
+  featureMatrixReady = true;
+  updateRunButtonState();
+
+  document.getElementById('feat-progress-text').textContent = 'Computing MDS…';
+  await tick();
+  mdsCoords = classicalMDS();
+
+  // Auto-compute best HAC cut for the new feature matrix
+  const currentLinkage = document.getElementById('hac-linkage').value;
+  computeHAC(currentLinkage);
+  initCutSlider(currentLinkage);
+
+  sp.classList.add('d-none');
+  prog.classList.add('d-none');
+  btn.disabled = false;
+
+  run();
+});
+
+bindIfExists('feat-run-btn', 'click', run);
+
+// ─── Boot ─────────────────────────────────────────────────────────────────────
+// Sync control visibility with whichever algo radio is checked on load
+(function initAlgoUI() {
+  const algo = document.querySelector('input[name="algo"]:checked').value;
+  const isHAC = algo === 'hac';
+  document.getElementById('km-k-params').classList.toggle('d-none',    isHAC);
+  document.getElementById('km-params').classList.toggle('d-none',      isHAC);
+  document.getElementById('hac-params').classList.toggle('d-none',     !isHAC);
+  document.getElementById('hac-cut-params').classList.toggle('d-none', !isHAC);
+})();
+
+loadData().catch(showClusterBootError);
+updateRunButtonState();
+</script>
+</body>
+</html>

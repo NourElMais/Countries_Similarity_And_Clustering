@@ -1,0 +1,281 @@
+{
+  "country_name": "Namibia",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "afrikaans",
+        "children": [
+          {
+            "label": "Republiek van Namibië",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "german",
+        "children": [
+          {
+            "label": "Republik Namibia",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "khoekhoegowab",
+        "children": [
+          {
+            "label": "Republiki Namibiab dib",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "oshiwambo",
+        "children": [
+          {
+            "label": "Orepublika yaNamibia",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "otjiherero",
+        "children": [
+          {
+            "label": "Orepublika yaNamibia",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "rukwangali",
+        "children": [
+          {
+            "label": "Republika zaNamibia",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "setswana",
+        "children": [
+          {
+            "label": "Rephaboliki ya Namibia",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "silozi",
+        "children": [
+          {
+            "label": "Namibia ye Lukuluhile",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Windhoek",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognised_national_languages",
+        "children": [
+          {
+            "label": "Afrikaans German Khoekhoegowab Oshiwambo Otjiherero RuKwangali Setswana siLozi",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognised_regional_languages",
+        "children": [
+          {
+            "label": "ǃKung Gciriku Thimbukushu",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "93.2% Indigenous African 3.6% Coloured and Basters 1.8% White 1.4% Asian / other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "87.9% Christianity 43.7% Lutheranism 22.8% Catholicism 17.0% Anglicanism 4.4% other Christian 10.5% other 1.6% no religion",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary semi-presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Peter Shivute",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "National Council",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "constitution",
+        "children": [
+          {
+            "label": "9 February 1990",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "825,615 km 2 (318,772 sq mi) ( 34th )",
+            "children": []
+          },
+          {
+            "label": "$37.73 billion ( 145th )",
+            "children": []
+          },
+          {
+            "label": "$14.21 billion ( 145th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "Negligible",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "3,022,401 ( 136th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "3.7/km 2 (9.6/sq mi)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$12,370 ( 117th )",
+            "children": []
+          },
+          {
+            "label": "$4,660 ( 120th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "59.1 high inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.665 medium ( 136th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

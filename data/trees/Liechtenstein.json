@@ -1,0 +1,200 @@
+{
+  "country_name": "Liechtenstein",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Vaduz",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_municipality",
+        "children": [
+          {
+            "label": "Schaan 47°10′00′′N 9°30′35′′E / 47.16667°N 9.50972°E / 47.16667; 9.50972",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "German",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "nationality",
+        "children": [
+          {
+            "label": "66.2 % Liechtensteiners 9.5 % Swiss 5.8 % Austrians 4.2 % Germans 3.1 % Italians 1.9 % Portuguese 1.6 % Turks 1.1 % Albanians 1.0 % Spaniards 5.6 % other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "79.4 % Christianity 69.6 % Catholicism ( official ) 9.8 % other Christian 9.6 % no religion 6.0 % Islam 5.0 % other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary semi- constitutional monarchy with elements of a direct democracy",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "monarch",
+        "children": [
+          {
+            "label": "Hans-Adam II",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "regent_and_heir_apparent",
+        "children": [
+          {
+            "label": "Alois",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Landtag",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "union_between_vaduz_and_schellenberg",
+        "children": [
+          {
+            "label": "23 January 1719",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "treaty_of_pressburg",
+        "children": [
+          {
+            "label": "12 July 1806",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "160.50 km 2 (61.97 sq mi) ( 190th )",
+            "children": []
+          },
+          {
+            "label": "$7.172 billion ( 169th )",
+            "children": []
+          },
+          {
+            "label": "$8.288 billion ( 155th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "2.7",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "41,232 ( 189th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "249/km 2 (644.9/sq mi) ( 56th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2024 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$210,600",
+            "children": []
+          },
+          {
+            "label": "$207,974",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2023 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.938 very high ( 17th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +02:00 ( CEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

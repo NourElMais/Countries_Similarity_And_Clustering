@@ -1,0 +1,191 @@
+{
+  "country_name": "Gambia",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Banjul",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_metropolitan_area",
+        "children": [
+          {
+            "label": "Serrekunda",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "national_languages",
+        "children": [
+          {
+            "label": "List: Mandinka Pulaar Wolof Serer Jola English Balanta Arabic Jola-Fonyi Mandjak Mankanya Noon Dyula Soninke Fula Karon Kassonke Cangin Gambian Sign Language",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups_population_and_housing_census",
+        "children": [
+          {
+            "label": "34.4% Mandinka 25.0% Fula 15.4% Wolof 9.5% Jola 8.2% Soninke 2.9% Serer 4.6% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "95.7% Islam 4.2% Christianity 0.1% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "speaker_of_the_national_assembly",
+        "children": [
+          {
+            "label": "Fabakary Tombong Jatta",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "chief_justice",
+        "children": [
+          {
+            "label": "Hassan Bubacar Jallow",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "11,300 km 2 (4,400 sq mi) ( 159th )",
+            "children": []
+          },
+          {
+            "label": "$11.050 billion ( 166th )",
+            "children": []
+          },
+          {
+            "label": "$2.670 billion ( 185th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "11.5",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "2,422,712 ( 142th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "227/km 2 (587.9/sq mi) ( 51th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2026 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$3,820 ( 175th )",
+            "children": []
+          },
+          {
+            "label": "$924 ( 180th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2026 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "35.9 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.524 low ( 170th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

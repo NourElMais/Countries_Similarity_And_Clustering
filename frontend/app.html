@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Country Tree + Transformation Visualizer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="./index.html">
+        🌍 Country Visualizer
+      </a>
+      <div class="navbar-nav ms-auto">
+        <a class="nav-link" href="./index.html">Home</a>
+        <a class="nav-link" href="./app.html">Explorer</a>
+      </div>
+    </div>
+  </nav>
+
+  <div id="appShell">
+    <main class="layout">
+      <div class="mode-selector mb-4">
+        <div class="btn-group" role="group" aria-label="Mode selector">
+          <input type="radio" class="btn-check" name="mode" id="explorer-mode" autocomplete="off" checked>
+          <label class="btn btn-outline-primary" for="explorer-mode">Country Explorer</label>
+          <input type="radio" class="btn-check" name="mode" id="similarity-mode" autocomplete="off">
+          <label class="btn btn-outline-primary" for="similarity-mode">Country Similarity</label>
+          <input type="radio" class="btn-check" name="mode" id="clustering-mode" autocomplete="off">
+          <label class="btn btn-outline-primary" for="clustering-mode">Clustering</label>
+        </div>
+      </div>
+    <section id="page-explorer" class="panel page active">
+      <div class="panel-head">
+        <h2>Country Explorer</h2>
+        <div class="controls inline">
+          <label for="countrySelect">Country</label>
+          <input type="text" id="countrySearch" placeholder="Search countries..." />
+          <select id="countrySelect"></select>
+          <label for="viewMode">View</label>
+          <select id="viewMode">
+            <option value="both">Tree & Table</option>
+            <option value="tree">Tree Only</option>
+            <option value="table">Table Only</option>
+            <option value="tokenized-both">Tokenized Tree & Table</option>
+            <option value="tokenized-tree">Tokenized Tree Only</option>
+            <option value="tokenized-table">Tokenized Table Only</option>
+          </select>
+        </div>
+      </div>
+      <div id="explorerContent">
+        <div class="split wide">
+          <article class="card">
+            <div class="card-head">
+              <h3>Node Tree</h3>
+            </div>
+            <div id="countryGraph" class="graph scroll"></div>
+          </article>
+          <article class="card">
+            <div class="card-head">
+              <h3>Node Details</h3>
+            </div>
+            <div id="countryTable" class="scroll"></div>
+          </article>
+        </div>
+      </div>
+      <div id="countryTree" class="sr-only"></div>
+    </section>
+
+    <section id="page-similarity" class="panel page">
+      <div class="panel-head">
+        <h2>Country Similarity</h2>
+        <div class="controls compare-inline">
+          <div>
+            <label for="sourceSelect">Source Country</label>
+            <input type="text" id="sourceSearch" placeholder="Search countries..." />
+            <select id="sourceSelect"></select>
+          </div>
+          <div>
+            <label for="targetSelect">Target Country</label>
+            <input type="text" id="targetSearch" placeholder="Search countries..." />
+            <select id="targetSelect"></select>
+          </div>
+          <div class="btn-group align-end">
+            <button id="compareBtn" type="button" class="btn primary">Compare</button>
+            <button id="toggleDiffBtn" type="button" class="btn" disabled>Show Diff</button>
+          </div>
+        </div>
+        <div class="controls compare-inline compare-advanced-mode">
+          <div>
+            <label for="similarityMode">Similarity Mode</label>
+            <select id="similarityMode">
+              <option value="whole" selected>Whole Tree</option>
+              <option value="selected">Selected Shared Attributes</option>
+            </select>
+          </div>
+        </div>
+        <div id="selectedAttrsControls" class="controls compare-inline compare-advanced" style="display:none;">
+          <div class="shared-attrs-wrap">
+            <label for="sharedAttrsSelect">Shared attributes (top-level)</label>
+            <div id="sharedAttrsSelect" class="multi-dropdown" role="combobox" aria-haspopup="listbox" aria-expanded="false">
+              <button id="sharedAttrsToggle" type="button" class="multi-dropdown-toggle">
+                <span id="sharedAttrsValue">Select shared attributes</span>
+              </button>
+              <div id="sharedAttrsMenu" class="multi-dropdown-menu" role="listbox" aria-multiselectable="true"></div>
+            </div>
+            <small class="helper-text">Shown only if present in both countries.</small>
+            <small id="sharedAttrsStatus" class="status-text"></small>
+          </div>
+          <div class="btn-group align-end"></div>
+        </div>
+      </div>
+
+      <div class="summary-grid">
+        <div class="card highlight" id="similarityCard">
+          <div class="card-head">
+            <h3>Similarity Score</h3>
+          </div>
+          <div id="scoreValue" class="score-value">--</div>
+          <p class="score-sub" id="scoreExplain">Select two countries to compute similarity.</p>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <h3>Metrics</h3>
+          </div>
+          <div class="stats" id="stats"></div>
+        </div>
+      </div>
+
+      <div class="op-filter-row">
+        <label for="opFilter" class="mb-0">Show operations</label>
+        <select id="opFilter">
+          <option value="ALL">All</option>
+          <option value="DEL">Deletes</option>
+          <option value="INS">Inserts</option>
+          <option value="UPD">Updates</option>
+        </select>
+        <label for="treeViewMode" class="mb-0 ms-3">Show trees</label>
+        <select id="treeViewMode">
+          <option value="both">Both</option>
+          <option value="source">Source only</option>
+          <option value="target">Target only</option>
+        </select>
+        <label for="treeDataMode" class="mb-0 ms-3">Tree data</label>
+        <select id="treeDataMode">
+          <option value="display">Readable</option>
+          <option value="tokenized">Tokenized</option>
+        </select>
+      </div>
+
+      <div class="split">
+        <article class="card">
+          <div class="card-head">
+            <h3 id="sourceTitle">Source Tree</h3>
+          </div>
+          <div id="sourceGraph" class="graph scroll"></div>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <h3 id="targetTitle">Target Tree</h3>
+          </div>
+          <div id="targetGraph" class="graph scroll"></div>
+        </article>
+      </div>
+
+      <div class="result-actions">
+        <button id="patchBtn" type="button" class="btn" disabled>Patch Source -> Target</button>
+        <button id="postJsonBtn" type="button" class="btn" disabled>Postprocess JSON</button>
+        <button id="postXmlBtn" type="button" class="btn" disabled>Postprocess XML</button>
+        <button id="postInfoboxBtn" type="button" class="btn" disabled>Postprocess Infobox</button>
+      </div>
+
+      <article class="card" id="patchedCard" style="display:none;">
+        <div class="card-head">
+          <h3>Patched Source</h3>
+          <small>Result of applying the (display) diff to the source tree</small>
+        </div>
+        <div id="patchStatus" class="patch-status">Run patching to verify whether the patched tree matches the target tree.</div>
+        <div id="patchedGraph" class="graph scroll"></div>
+        <div class="postprocess-block">
+          <div class="card-head">
+            <h3>Post-Processed Output</h3>
+            <small>Client-side reconstruction of the patched result</small>
+          </div>
+          <pre id="postprocessContent" class="mono postprocess-view">Generate JSON or XML after patching.</pre>
+        </div>
+      </article>
+
+      <div class="phases">
+        <article class="card">
+          <div class="card-head">
+            <h3>Deletes</h3>
+          </div>
+          <div id="delOps" class="scroll"></div>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <h3>Inserts</h3>
+          </div>
+          <div id="insOps" class="scroll"></div>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <h3>Updates</h3>
+          </div>
+          <div id="updOps" class="scroll"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="page-clustering" class="panel page">
+      <div class="panel-head">
+        <h2>Country Clustering</h2>
+      </div>
+      <article class="card">
+        <div class="card-head">
+        <div style="width:100%;height:78vh;min-height:760px;border:1px solid #e5e7eb;border-radius:10px;overflow:hidden;background:#fff;">
+          <iframe
+            id="clusteringFrame"
+            src="./cluster.html?embed=1"
+            title="Country Clustering"
+            style="width:100%;height:100%;border:0;display:block;"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </article>
+    </section>
+
+    </main>
+  </div>
+
+  <!-- Full-screen diff overlay -->
+  <div id="diffOverlay" class="diff-overlay" style="display:none;">
+    <div class="diff-modal">
+      <div class="diff-modal-head">
+        <h3>Diff (JSON)</h3>
+        <button id="closeDiffBtn" type="button" class="btn">Close</button>
+      </div>
+      <pre id="diffOverlayContent" class="mono"></pre>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="./app.js?v=20260514-2"></script>
+</body>
+</html>

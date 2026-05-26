@@ -1,0 +1,218 @@
+{
+  "country_name": "Monaco",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital",
+        "children": [
+          {
+            "label": "Monaco ( city-state )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "largest_quarter",
+        "children": [
+          {
+            "label": "Monte Carlo",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "French ( Meridional )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "common_languages",
+        "children": [
+          {
+            "label": "Italian Monégasque Ligurian",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "Monégasques French Italians Occitans",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "86.0% Christianity 80.9% Catholicism ( official ) 5.1% other Christian 11.7% no religion 1.7% Judaism 0.4% Islam 0.2% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary semi- constitutional monarchy",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "monarch",
+        "children": [
+          {
+            "label": "Albert II",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "minister_of_state",
+        "children": [
+          {
+            "label": "Christophe Mirmand",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Council",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "house_of_grimaldi_under_the_sovereignty_of_the_republic_of_genoa",
+        "children": [
+          {
+            "label": "8 January 1297",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "from_the_french_empire",
+        "children": [
+          {
+            "label": "17 May 1814",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "francomonegasque_treaty",
+        "children": [
+          {
+            "label": "11 February 1861",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "constitution",
+        "children": [
+          {
+            "label": "5 January 1911",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "2.084 km 2 (0.805 sq mi) ( 194th )",
+            "children": []
+          },
+          {
+            "label": "$8.924 billion ( 165th )",
+            "children": []
+          },
+          {
+            "label": "$10.434 billion",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "negligible",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "38,423 ( 190th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "18,446/km 2 (47,774.9/sq mi) ( 1st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2024 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$270,100",
+            "children": []
+          },
+          {
+            "label": "$315,800",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2024 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +2 ( CEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "country_name": "Dominica",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Roseau",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "vernacular_languages",
+        "children": [
+          {
+            "label": "Dominican Creole French , Kokoy",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "75% African 19% multiracial 4% Kalinago 0.8% European or other 0.2% unspecified",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "94.4% Christianity 3.0% folk religions 1.7% other 0.9% none",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "speaker_of_the_house_of_assembly",
+        "children": [
+          {
+            "label": "Joseph Isaac",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "House of Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "west_indies_associated_states",
+        "children": [
+          {
+            "label": "1 March 1967",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "sovereignty_and_constitution",
+        "children": [
+          {
+            "label": "3 November 1978",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "750 km 2 (290 sq mi) ( 174th )",
+            "children": []
+          },
+          {
+            "label": "$688 million",
+            "children": []
+          },
+          {
+            "label": "$485 million",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1.6",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "72,412 ( 186th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "71,293",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "105/km 2 (271.9/sq mi) ( 95th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2018 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$9,726",
+            "children": []
+          },
+          {
+            "label": "$7,860",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2018 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.761 high ( 98th )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

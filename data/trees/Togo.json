@@ -1,0 +1,227 @@
+{
+  "country_name": "Togo",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Lomé",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "French",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "spoken_languages",
+        "children": [
+          {
+            "label": "List: English French Ewe Gbe Gur Kwa Kabiye Talensi Wasa Aguna Aja Ngangam Ntcham Tammari Tem Ifè Yoruba",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "African (94.4%) Aja , Ewe and Mina (42.4%) Kabye and Tem (25.9%) Akan and Gurma (17.1%) Kposo and Akebu (4.1%) Ana-Ife (3.2%) Other West African groups (1.7%) non-African (5.6%)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "50% Christianity 33% traditional faiths 16% Islam 1% Baháʼí faith",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Parliament",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "National Assembly",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "german_togoland",
+        "children": [
+          {
+            "label": "5 July 1884",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "french_togoland",
+        "children": [
+          {
+            "label": "27 August 1914",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "admission_to_the_uno",
+        "children": [
+          {
+            "label": "20 September 1960",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "6 May 2024",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "56,785 km 2 (21,925 sq mi) ( 123rd )",
+            "children": []
+          },
+          {
+            "label": "$33.050 billion ( 147th )",
+            "children": []
+          },
+          {
+            "label": "$10.020 billion ( 151st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "4.2",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "9,583,381 ( 101st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "8,095,498",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "125.9/km 2 (326.1/sq mi)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$3,470 ( 166th )",
+            "children": []
+          },
+          {
+            "label": "$1,050 ( 171st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "43.1 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.571 medium ( 161st )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

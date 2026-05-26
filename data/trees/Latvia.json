@@ -1,0 +1,218 @@
+{
+  "country_name": "Latvia",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Riga",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Latvian a",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognized_languages",
+        "children": [
+          {
+            "label": "Livonian Latgalian",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "65.5% Latvians 24.1% Russians 2.9% Belarusians 2.9% Ukrainians 1.9% Poles 1.1% Lithuanians 1.6% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "64% Christianity 36% Lutheranism 17% Catholicism 9% Orthodoxy 2% other Christian 35% no religion 1% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "speaker_of_the_saeima",
+        "children": [
+          {
+            "label": "Daiga Mieriņa",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "Saeima",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "declared",
+        "children": [
+          {
+            "label": "18 November 1918",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "recognised",
+        "children": [
+          {
+            "label": "26 January 1921",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "constitution_adopted",
+        "children": [
+          {
+            "label": "7 November 1922",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "restored",
+        "children": [
+          {
+            "label": "21 August 1991",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "64,589 km 2 (24,938 sq mi) ( 122nd )",
+            "children": []
+          },
+          {
+            "label": "$82.400 billion ( 104th )",
+            "children": []
+          },
+          {
+            "label": "$47.880 billion ( 96th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "2.09 (2015)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "1,842,226 ( 146th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "29.6/km 2 (76.7/sq mi) ( 147th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$44,110 ( 51st )",
+            "children": []
+          },
+          {
+            "label": "$25,630 ( 42nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "35.7 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.889 very high ( 41st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +3 ( EEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

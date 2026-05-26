@@ -1,0 +1,245 @@
+{
+  "country_name": "Andorra",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Andorra la Vella",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Catalan 44.1%",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "significant_language",
+        "children": [
+          {
+            "label": "Spanish 40.3%",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "other_languages",
+        "children": [
+          {
+            "label": "13.5% Portuguese 10% French 3% English 6.8% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "34.3% Spaniards 32.1% Andorrans 10% Portuguese 5.6% French 18% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "90.8% Christianity 85.5% Catholicism ( official ) 5.3% other Christian 6.9% no religion 2.3% others",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary parliamentary constitutional co-principality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "coprinces",
+        "children": [
+          {
+            "label": "Josep-Lluís Serrano Pentinat Emmanuel Macron",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "representatives",
+        "children": [
+          {
+            "label": "Eduard Ibáñez Patrice Faure",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "general_syndic",
+        "children": [
+          {
+            "label": "Carles Ensenyat Reig",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "General Council",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "first_pareage",
+        "children": [
+          {
+            "label": "8 September 1278",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "from_the_principality_of_catalonia",
+        "children": [
+          {
+            "label": "1715",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "from_the_french_empire",
+        "children": [
+          {
+            "label": "1814",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "constitution",
+        "children": [
+          {
+            "label": "2 February 1993",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "467.63 km 2 (180.55 sq mi) ( 178th )",
+            "children": []
+          },
+          {
+            "label": "$6.001 billion ( 168th )",
+            "children": []
+          },
+          {
+            "label": "$3.897 billion ( 159th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.26 (121.4 ha )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "89,058 ( 185th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "187.1/km 2 (484.6/sq mi) ( 71st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2024 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$69,146 ( 18th )",
+            "children": []
+          },
+          {
+            "label": "$44,900 ( 24th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2024 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "40.0 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.913 very high ( 32nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC +02:00 ( CEST )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

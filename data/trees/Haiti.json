@@ -1,0 +1,254 @@
+{
+  "country_name": "Haiti",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Port-au-Prince",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "Haitian Creole French",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "95% African 5% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "87.0% Christianity 10.7% no religion 2.1% Haitian Vodou 0.2% other",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary semi-presidential republic",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "National Assembly (vacant)",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "upper_house",
+        "children": [
+          {
+            "label": "Senate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "lower_house",
+        "children": [
+          {
+            "label": "Chamber of Deputies",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "first_empire",
+        "children": [
+          {
+            "label": "22 September 1804",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "southern_republic",
+        "children": [
+          {
+            "label": "17 October 1806",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "northern_state",
+        "children": [
+          {
+            "label": "17 October 1806",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "unification_of_hispaniola",
+        "children": [
+          {
+            "label": "9 February 1822",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "dissolution",
+        "children": [
+          {
+            "label": "27 February 1844",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "second_empire",
+        "children": [
+          {
+            "label": "26 August 1849",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "republic",
+        "children": [
+          {
+            "label": "15 January 1859",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "current_constitution",
+        "children": [
+          {
+            "label": "20 June 2012",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "27,700 km 2 (10,700 sq mi) ( 143rd )",
+            "children": []
+          },
+          {
+            "label": "$38.200 billion ( 144th )",
+            "children": []
+          },
+          {
+            "label": "$33.550 billion ( 107th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "0.7",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "11,470,261 ( 83rd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "417/km 2 (1,080.0/sq mi) ( 32nd )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "$3,040 ( 169th )",
+            "children": []
+          },
+          {
+            "label": "$2,670 ( 141st )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2025 estimate",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "gini",
+        "children": [
+          {
+            "label": "41 medium inequality",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0.554 medium ( 166th )",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "summer_dst",
+        "children": [
+          {
+            "label": "UTC −04:00 ( EDT )",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

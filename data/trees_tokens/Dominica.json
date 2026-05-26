@@ -1,0 +1,503 @@
+{
+  "country_name": "Dominica",
+  "tree": {
+    "label": "country",
+    "children": [
+      {
+        "label": "capital_and_largest_city",
+        "children": [
+          {
+            "label": "Roseau",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Roseau"
+        ]
+      },
+      {
+        "label": "official_languages",
+        "children": [
+          {
+            "label": "English",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "English"
+        ]
+      },
+      {
+        "label": "vernacular_languages",
+        "children": [
+          {
+            "label": "Dominican",
+            "children": []
+          },
+          {
+            "label": "Creole",
+            "children": []
+          },
+          {
+            "label": "French",
+            "children": []
+          },
+          {
+            "label": "Kokoy",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Dominican Creole French , Kokoy"
+        ]
+      },
+      {
+        "label": "ethnic_groups",
+        "children": [
+          {
+            "label": "75",
+            "children": []
+          },
+          {
+            "label": "African",
+            "children": []
+          },
+          {
+            "label": "19",
+            "children": []
+          },
+          {
+            "label": "multiracial",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "Kalinago",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "8",
+            "children": []
+          },
+          {
+            "label": "European",
+            "children": []
+          },
+          {
+            "label": "or",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "unspecified",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "75% African 19% multiracial 4% Kalinago 0.8% European or other 0.2% unspecified"
+        ]
+      },
+      {
+        "label": "religion",
+        "children": [
+          {
+            "label": "94",
+            "children": []
+          },
+          {
+            "label": "4",
+            "children": []
+          },
+          {
+            "label": "Christianity",
+            "children": []
+          },
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "folk",
+            "children": []
+          },
+          {
+            "label": "religions",
+            "children": []
+          },
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "other",
+            "children": []
+          },
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "none",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "94.4% Christianity 3.0% folk religions 1.7% other 0.9% none"
+        ]
+      },
+      {
+        "label": "government",
+        "children": [
+          {
+            "label": "Unitary",
+            "children": []
+          },
+          {
+            "label": "parliamentary",
+            "children": []
+          },
+          {
+            "label": "republic",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Unitary parliamentary republic"
+        ]
+      },
+      {
+        "label": "speaker_of_the_house_of_assembly",
+        "children": [
+          {
+            "label": "Joseph",
+            "children": []
+          },
+          {
+            "label": "Isaac",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "Joseph Isaac"
+        ]
+      },
+      {
+        "label": "legislature",
+        "children": [
+          {
+            "label": "House",
+            "children": []
+          },
+          {
+            "label": "of",
+            "children": []
+          },
+          {
+            "label": "Assembly",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "House of Assembly"
+        ]
+      },
+      {
+        "label": "west_indies_associated_states",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "March",
+            "children": []
+          },
+          {
+            "label": "1967",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1 March 1967"
+        ]
+      },
+      {
+        "label": "sovereignty_and_constitution",
+        "children": [
+          {
+            "label": "3",
+            "children": []
+          },
+          {
+            "label": "November",
+            "children": []
+          },
+          {
+            "label": "1978",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "3 November 1978"
+        ]
+      },
+      {
+        "label": "total",
+        "children": [
+          {
+            "label": "750",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "290",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "174th",
+            "children": []
+          },
+          {
+            "label": "688",
+            "children": []
+          },
+          {
+            "label": "million",
+            "children": []
+          },
+          {
+            "label": "485",
+            "children": []
+          },
+          {
+            "label": "million",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "750 km 2 (290 sq mi) ( 174th )",
+          "$688 million",
+          "$485 million"
+        ]
+      },
+      {
+        "label": "water",
+        "children": [
+          {
+            "label": "1",
+            "children": []
+          },
+          {
+            "label": "6",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "1.6"
+        ]
+      },
+      {
+        "label": "estimate",
+        "children": [
+          {
+            "label": "72",
+            "children": []
+          },
+          {
+            "label": "412",
+            "children": []
+          },
+          {
+            "label": "186th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "72,412 ( 186th )"
+        ]
+      },
+      {
+        "label": "census",
+        "children": [
+          {
+            "label": "71",
+            "children": []
+          },
+          {
+            "label": "293",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "71,293"
+        ]
+      },
+      {
+        "label": "density",
+        "children": [
+          {
+            "label": "105",
+            "children": []
+          },
+          {
+            "label": "km",
+            "children": []
+          },
+          {
+            "label": "2",
+            "children": []
+          },
+          {
+            "label": "271",
+            "children": []
+          },
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "sq",
+            "children": []
+          },
+          {
+            "label": "mi",
+            "children": []
+          },
+          {
+            "label": "95th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "105/km 2 (271.9/sq mi) ( 95th )"
+        ]
+      },
+      {
+        "label": "gdp_ppp",
+        "children": [
+          {
+            "label": "2018",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2018 estimate"
+        ]
+      },
+      {
+        "label": "per_capita",
+        "children": [
+          {
+            "label": "9",
+            "children": []
+          },
+          {
+            "label": "726",
+            "children": []
+          },
+          {
+            "label": "7",
+            "children": []
+          },
+          {
+            "label": "860",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "$9,726",
+          "$7,860"
+        ]
+      },
+      {
+        "label": "gdp_nominal",
+        "children": [
+          {
+            "label": "2018",
+            "children": []
+          },
+          {
+            "label": "estimate",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "2018 estimate"
+        ]
+      },
+      {
+        "label": "hdi",
+        "children": [
+          {
+            "label": "0",
+            "children": []
+          },
+          {
+            "label": "761",
+            "children": []
+          },
+          {
+            "label": "high",
+            "children": []
+          },
+          {
+            "label": "98th",
+            "children": []
+          }
+        ],
+        "raw_values": [
+          "0.761 high ( 98th )"
+        ]
+      }
+    ]
+  }
+}
